@@ -2385,6 +2385,12 @@
    "fecha": "2026-11-28",
    "hora": "17:34",
    "message_id": 363
+  },
+  {
+   "clave": "video-2026-11-28-cf-top3",
+   "fecha": "2026-11-28",
+   "hora": "20:35",
+   "message_id": 364
   }
  ],
  "precioridiculo": [
@@ -4786,6 +4792,13 @@
    "hora": "20:05",
    "message_id": 366,
    "producto_id": "1005012716589473"
+  },
+  {
+   "clave": "oferta-2026-11-28-422",
+   "fecha": "2026-11-28",
+   "hora": "20:35",
+   "message_id": 367,
+   "producto_id": "1005013647889027"
   }
  ],
  "fallos": {}
