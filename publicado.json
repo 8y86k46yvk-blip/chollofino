@@ -2502,6 +2502,19 @@
    "hora": "17:02",
    "message_id": 380,
    "asin": "B0GX2DMTH1"
+  },
+  {
+   "clave": "video-2026-11-29-cf-tarde-alexa-tablet-8",
+   "fecha": "2026-11-29",
+   "hora": "17:32",
+   "message_id": 381
+  },
+  {
+   "clave": "oferta-2026-11-29-399",
+   "fecha": "2026-11-29",
+   "hora": "17:32",
+   "message_id": 382,
+   "asin": "B0FGXYSTLD"
   }
  ],
  "precioridiculo": [
