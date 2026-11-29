@@ -5116,6 +5116,13 @@
    "hora": "19:12",
    "message_id": 390,
    "producto_id": "1005012391769062"
+  },
+  {
+   "clave": "oferta-2026-11-29-455",
+   "fecha": "2026-11-29",
+   "hora": "19:53",
+   "message_id": 391,
+   "producto_id": "1005013417767199"
   }
  ],
  "fallos": {}
