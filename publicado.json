@@ -2481,6 +2481,13 @@
    "hora": "15:51",
    "message_id": 377,
    "asin": "B0825RCRGB"
+  },
+  {
+   "clave": "oferta-2026-11-29-402",
+   "fecha": "2026-11-29",
+   "hora": "16:11",
+   "message_id": 378,
+   "asin": "B01MZDLW9B"
   }
  ],
  "precioridiculo": [
@@ -4986,6 +4993,13 @@
    "hora": "15:41",
    "message_id": 381,
    "producto_id": "1005008327043286"
+  },
+  {
+   "clave": "oferta-2026-11-29-464",
+   "fecha": "2026-11-29",
+   "hora": "16:11",
+   "message_id": 382,
+   "producto_id": "1005013516049972"
   }
  ],
  "fallos": {}
