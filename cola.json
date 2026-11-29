@@ -1,38 +1,6 @@
 {
  "piezas": [
   {
-   "id": "2026-11-21-cf-dia-freidora-bosch",
-   "fecha": "2026-11-21",
-   "hora": "13:30",
-   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-11-21-cf-dia-freidora-bosch.mp4",
-   "titulo": "¿Cuánto cuesta una freidora Bosch de siete litros?",
-   "numeros": [
-    211
-   ]
-  },
-  {
-   "id": "2026-11-21-cf-tarde-logitech-g335",
-   "fecha": "2026-11-21",
-   "hora": "17:30",
-   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-11-21-cf-tarde-logitech-g335.mp4",
-   "titulo": "Regálaselos a quien se pasa horas jugando",
-   "numeros": [
-    205
-   ]
-  },
-  {
-   "id": "2026-11-21-cf-top3",
-   "fecha": "2026-11-21",
-   "hora": "20:30",
-   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-11-21-cf-top3.mp4",
-   "titulo": "Tres chollos por menos de veinte euros",
-   "numeros": [
-    201,
-    207,
-    195
-   ]
-  },
-  {
    "id": "2026-11-22-cf-dia-raclette-cecotec",
    "fecha": "2026-11-22",
    "hora": "13:30",
@@ -254,6 +222,38 @@
     385,
     363,
     372
+   ]
+  },
+  {
+   "id": "2026-11-29-cf-dia-ninja-crispi",
+   "fecha": "2026-11-29",
+   "hora": "13:30",
+   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-11-29-cf-dia-ninja-crispi.mp4",
+   "titulo": "¿Cocinas y luego ensucias otro táper?",
+   "numeros": [
+    398
+   ]
+  },
+  {
+   "id": "2026-11-29-cf-tarde-alexa-tablet-8",
+   "fecha": "2026-11-29",
+   "hora": "17:30",
+   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-11-29-cf-tarde-alexa-tablet-8.mp4",
+   "titulo": "Si ves series en el móvil, ¿conoces esto?",
+   "numeros": [
+    415
+   ]
+  },
+  {
+   "id": "2026-11-29-cf-top3",
+   "fecha": "2026-11-29",
+   "hora": "20:30",
+   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-11-29-cf-top3.mp4",
+   "titulo": "¿Cuánto crees que cuestan estos tres hoy? Top 3 de hoy",
+   "numeros": [
+    411,
+    412,
+    404
    ]
   }
  ]
