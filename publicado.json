@@ -5000,6 +5000,12 @@
    "hora": "16:11",
    "message_id": 382,
    "producto_id": "1005013516049972"
+  },
+  {
+   "clave": "video-2026-11-29-pr-soporte-giratorio",
+   "fecha": "2026-11-29",
+   "hora": "16:31",
+   "message_id": 383
   }
  ],
  "fallos": {}
