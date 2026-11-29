@@ -2433,6 +2433,19 @@
    "hora": "13:10",
    "message_id": 370,
    "asin": "B0H38V8YHY"
+  },
+  {
+   "clave": "video-2026-11-29-cf-dia-ninja-crispi",
+   "fecha": "2026-11-29",
+   "hora": "13:30",
+   "message_id": 371
+  },
+  {
+   "clave": "oferta-2026-11-29-408",
+   "fecha": "2026-11-29",
+   "hora": "13:30",
+   "message_id": 372,
+   "asin": "B07MC3LRPC"
   }
  ],
  "precioridiculo": [
@@ -4903,6 +4916,13 @@
    "hora": "13:00",
    "message_id": 376,
    "producto_id": "1005013588179311"
+  },
+  {
+   "clave": "oferta-2026-11-29-470",
+   "fecha": "2026-11-29",
+   "hora": "13:30",
+   "message_id": 377,
+   "producto_id": "1005013592651604"
   }
  ],
  "fallos": {}
