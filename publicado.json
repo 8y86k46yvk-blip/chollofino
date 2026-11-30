@@ -2646,6 +2646,13 @@
    "fecha": "2026-11-30",
    "hora": "13:35",
    "message_id": 401
+  },
+  {
+   "clave": "oferta-2026-11-30-435",
+   "fecha": "2026-11-30",
+   "hora": "13:45",
+   "message_id": 402,
+   "asin": "B0DTT3GFCK"
   }
  ],
  "precioridiculo": [
