@@ -2695,6 +2695,13 @@
    "hora": "16:16",
    "message_id": 408,
    "asin": "B0DT1H2BF9"
+  },
+  {
+   "clave": "oferta-2026-11-30-428",
+   "fecha": "2026-11-30",
+   "hora": "16:36",
+   "message_id": 409,
+   "asin": "B0DK7DD6ZD"
   }
  ],
  "precioridiculo": [
@@ -5386,6 +5393,12 @@
    "hora": "16:26",
    "message_id": 408,
    "producto_id": "1005013233926799"
+  },
+  {
+   "clave": "video-2026-11-30-pr-pegatinas-navidad",
+   "fecha": "2026-11-30",
+   "hora": "16:36",
+   "message_id": 409
   }
  ],
  "fallos": {}
