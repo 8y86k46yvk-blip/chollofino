@@ -1,38 +1,6 @@
 {
  "piezas": [
   {
-   "id": "2026-11-22-cf-dia-raclette-cecotec",
-   "fecha": "2026-11-22",
-   "hora": "13:30",
-   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-11-22-cf-dia-raclette-cecotec.mp4",
-   "titulo": "Regálasela a quien organiza las cenas de Navidad",
-   "numeros": [
-    221
-   ]
-  },
-  {
-   "id": "2026-11-22-cf-tarde-tocadiscos",
-   "fecha": "2026-11-22",
-   "hora": "17:30",
-   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-11-22-cf-tarde-tocadiscos.mp4",
-   "titulo": "¿Cuánto crees que cuesta este tocadiscos?",
-   "numeros": [
-    234
-   ]
-  },
-  {
-   "id": "2026-11-22-cf-top3",
-   "fecha": "2026-11-22",
-   "hora": "20:30",
-   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-11-22-cf-top3.mp4",
-   "titulo": "¿700 € menos en el día 4? Top 3 de hoy",
-   "numeros": [
-    247,
-    229,
-    220
-   ]
-  },
-  {
    "id": "2026-11-23-cf-dia-ring-videotimbre",
    "fecha": "2026-11-23",
    "hora": "13:30",
@@ -254,6 +222,38 @@
     411,
     412,
     404
+   ]
+  },
+  {
+   "id": "2026-11-30-cf-dia-lefant-m3-max",
+   "fecha": "2026-11-30",
+   "hora": "13:30",
+   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-11-30-cf-dia-lefant-m3-max.mp4",
+   "titulo": "¿Un robot friegasuelos por menos de 300 €? ¿Lo pillarías?",
+   "numeros": [
+    444
+   ]
+  },
+  {
+   "id": "2026-11-30-cf-tarde-chaqueta-helly-hansen",
+   "fecha": "2026-11-30",
+   "hora": "17:30",
+   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-11-30-cf-tarde-chaqueta-helly-hansen.mp4",
+   "titulo": "¿Tienes a alguien que siempre pasa frío?",
+   "numeros": [
+    443
+   ]
+  },
+  {
+   "id": "2026-11-30-cf-top3",
+   "fecha": "2026-11-30",
+   "hora": "20:30",
+   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-11-30-cf-top3.mp4",
+   "titulo": "¿Pagarías 499,90 € por este Xiaomi? Top 3 del Cyber Monday",
+   "numeros": [
+    441,
+    434,
+    437
    ]
   }
  ]
