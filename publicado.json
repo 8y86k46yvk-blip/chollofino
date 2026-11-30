@@ -2757,6 +2757,13 @@
    "hora": "19:38",
    "message_id": 417,
    "asin": "B074L5VNLC"
+  },
+  {
+   "clave": "oferta-2026-11-30-420",
+   "fecha": "2026-11-30",
+   "hora": "19:58",
+   "message_id": 418,
+   "asin": "B0FLDPB191"
   }
  ],
  "precioridiculo": [
@@ -5502,6 +5509,13 @@
    "hora": "19:27",
    "message_id": 416,
    "producto_id": "1005013692459949"
+  },
+  {
+   "clave": "oferta-2026-11-30-478",
+   "fecha": "2026-11-30",
+   "hora": "19:58",
+   "message_id": 417,
+   "producto_id": "1005013430888429"
   }
  ],
  "fallos": {}
