@@ -5765,6 +5765,12 @@
    "hora": "16:25",
    "message_id": 434,
    "producto_id": "1005013234152269"
+  },
+  {
+   "clave": "video-2026-12-01-pr-toallas-paraguas",
+   "fecha": "2026-12-01",
+   "hora": "16:35",
+   "message_id": 435
   }
  ],
  "fallos": {
