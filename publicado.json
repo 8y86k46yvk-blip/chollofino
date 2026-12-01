@@ -2936,6 +2936,13 @@
    "hora": "18:36",
    "message_id": 443,
    "asin": "B0FWK6JVDJ"
+  },
+  {
+   "clave": "oferta-2026-12-01-453",
+   "fecha": "2026-12-01",
+   "hora": "19:06",
+   "message_id": 444,
+   "asin": "B0HLLH7LYC"
   }
  ],
  "precioridiculo": [
@@ -5847,6 +5854,12 @@
    "hora": "18:56",
    "message_id": 440,
    "producto_id": "1005013600610310"
+  },
+  {
+   "clave": "video-2026-12-01-pr-funda-pasaporte",
+   "fecha": "2026-12-01",
+   "hora": "19:06",
+   "message_id": 441
   }
  ],
  "fallos": {
