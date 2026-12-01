@@ -1,38 +1,6 @@
 {
  "piezas": [
   {
-   "id": "2026-11-23-cf-dia-ring-videotimbre",
-   "fecha": "2026-11-23",
-   "hora": "13:30",
-   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-11-23-cf-dia-ring-videotimbre.mp4",
-   "titulo": "¿Llaman a la puerta y no estás?",
-   "numeros": [
-    271
-   ]
-  },
-  {
-   "id": "2026-11-23-cf-tarde-fire-tv-stick",
-   "fecha": "2026-11-23",
-   "hora": "17:30",
-   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-11-23-cf-tarde-fire-tv-stick.mp4",
-   "titulo": "Regálaselo a quien tiene la tele sin apps",
-   "numeros": [
-    157
-   ]
-  },
-  {
-   "id": "2026-11-23-cf-top3",
-   "fecha": "2026-11-23",
-   "hora": "20:30",
-   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-11-23-cf-top3.mp4",
-   "titulo": "730 € menos en el día 5 de la Semana Black Friday",
-   "numeros": [
-    274,
-    269,
-    267
-   ]
-  },
-  {
    "id": "2026-11-24-cf-dia-rowenta-xpert",
    "fecha": "2026-11-24",
    "hora": "13:30",
@@ -254,6 +222,38 @@
     441,
     434,
     437
+   ]
+  },
+  {
+   "id": "2026-12-01-cf-dia-haier-lavasecadora",
+   "fecha": "2026-12-01",
+   "hora": "13:30",
+   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-12-01-cf-dia-haier-lavasecadora.mp4",
+   "titulo": "¿No tienes sitio para una secadora?",
+   "numeros": [
+    457
+   ]
+  },
+  {
+   "id": "2026-12-01-cf-tarde-serum-olay",
+   "fecha": "2026-12-01",
+   "hora": "17:30",
+   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-12-01-cf-tarde-serum-olay.mp4",
+   "titulo": "¿Pagarías 26,90 € por este sérum?",
+   "numeros": [
+    448
+   ]
+  },
+  {
+   "id": "2026-12-01-cf-top3",
+   "fecha": "2026-12-01",
+   "hora": "20:30",
+   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-12-01-cf-top3.mp4",
+   "titulo": "¿Amigo invisible? 3 chollos por menos de 20 €",
+   "numeros": [
+    447,
+    450,
+    449
    ]
   }
  ]
