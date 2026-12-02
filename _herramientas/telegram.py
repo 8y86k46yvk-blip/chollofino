@@ -29,6 +29,13 @@ Qué se publica:
     del día. Una oferta que ya sale sola en un vídeo «chollo» de hoy no se repite, y un
     mismo ASIN no se publica dos veces en 5 días.
 
+Canal grande (2 dic 2026): el canal de chollos que compró Adrian (unos 6.000 miembros) recibe además una copia de
+  todo lo que sale en @chollofino y @precioridiculo (vídeos, ofertas y cupones; no los mensajes sueltos), con una
+  línea arriba que dice la tienda (🟢 Amazon / 🟡 AliExpress o Hacoo, con aviso de envío). Las copias van a una cola
+  (grande_cola en publicado.json) y salen como mucho MAX_GRANDE_POR_VEZ por pase, para no soltar diez de golpe.
+  Los dos canales de siempre funcionan igual que antes. Se enciende poniendo su @ en CANAL_GRANDE (vacío = apagado);
+  el bot tiene que ser administrador del canal con permiso para publicar.
+
 Formato de cola.json: {"piezas": [{"id": "2026-11-11-cf-dia-rowenta", "fecha": "2026-11-11", "hora": "13:30",
   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/<id>.mp4", "titulo": "<gancho>",
   "numeros": [31]}]}. En Precio Ridículo, en vez de "numeros", "texto" (1-2 frases) y, solo en fase 2, "enlace"
@@ -63,6 +70,9 @@ ESPERAR_FOTO_HASTA = 13 * 60  # si el pin aún no está, la oferta espera; desde
 MAX_VIDEOS_POR_VEZ = 2
 DIAS_SIN_REPETIR_ASIN = 5
 ZONA = ZoneInfo("Atlantic/Canary")
+# Canal grande: su @ (o su id -100…, si es privado). Vacío = apagado. La variable de entorno es solo para pruebas.
+CANAL_GRANDE = os.environ.get("TELEGRAM_CANAL_GRANDE", "").strip() or ""
+MAX_GRANDE_POR_VEZ = 3    # copias al canal grande en cada pase de 10 minutos (lo que sobra espera al siguiente)
 TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
 E = lambda s: html.escape(str(s if s is not None else ""), quote=False)  # noqa: E731
 
@@ -302,6 +312,83 @@ def apuntar(estado, canal, clave, ahora, r, extra=None):
     estado.setdefault(canal, []).append(d)
 
 
+# ---------- canal grande (copia de los dos canales) ----------
+
+def etiqueta_grande(canal, nombre_tienda="", ahora=None, con_envio=True):
+    """Primera línea de cada copia en el canal grande: de qué tienda es y, en lo que viene de fuera, aviso de envío."""
+    if canal == "chollofino":
+        return "🟢 <b>AMAZON</b>"
+    t = str(nombre_tienda or "").strip()
+    linea = f"🟡 <b>{E(t.upper() if t and t != 'la tienda' else 'ALIEXPRESS · HACOO')}</b>"
+    if con_envio:
+        linea += "\n📦 <i>Envío desde el extranjero: suele tardar más que Amazon."
+        hoy = (ahora or datetime.datetime.now(ZONA)).date()
+        if (hoy.month == 12) or (hoy.month == 1 and hoy.day <= 5):
+            linea += " Si es para Reyes, pídelo cuanto antes."
+        linea += "</i>"
+    return linea
+
+
+def etiqueta_video_pr(p, por_numero, ahora):
+    productos = [por_numero[n] for n in p.get("numeros", []) if por_numero and n in por_numero]
+    if productos:
+        return etiqueta_grande("precioridiculo", tienda(productos[0]), ahora)
+    con_producto = bool(p.get("enlace"))  # vídeo de Hacoo con enlace; los «consejo» no llevan producto
+    return etiqueta_grande("precioridiculo", "Hacoo" if con_producto else "", ahora, con_envio=con_producto)
+
+
+def a_grande(estado, canal, clave, ahora, r, texto, etiqueta, media=True, texto_corto=None, preview=None):
+    """Tras publicar algo en @chollofino o @precioridiculo, lo deja en la cola del canal grande con la tienda marcada.
+    Las fotos y vídeos se copian del canal de origen (copyMessage, sin volver a subirlos) con el texto nuevo; los
+    mensajes de solo texto se vuelven a mandar. Nunca rompe lo de los canales de siempre: si algo falla, solo avisa."""
+    if not CANAL_GRANDE:
+        return
+    try:
+        k = f"{canal}-{clave}"
+        if ya(estado, "grande", k) or any(x.get("clave") == k for x in estado.get("grande_cola", [])):
+            return
+        cuerpo = f"{etiqueta}\n\n{texto}"
+        if media and visible(cuerpo) > 1024 and texto_corto:  # el pie de foto admite 1024 caracteres
+            cuerpo = f"{etiqueta}\n\n{texto_corto}"
+        item = {"clave": k, "fecha": ahora.date().isoformat(), "hora": ahora.strftime("%H:%M")}
+        if media:
+            datos = {"from_chat_id": CANALES[canal], "message_id": r["result"]["message_id"]}
+            if visible(cuerpo) <= 1024:
+                datos.update(caption=cuerpo, parse_mode="HTML")  # si no cabe, se copia con su texto de siempre
+            item.update(metodo="copyMessage", datos=datos)
+        else:
+            datos = {"text": cuerpo, "parse_mode": "HTML"}
+            if preview:
+                datos["link_preview_options"] = preview
+            item.update(metodo="sendMessage", datos=datos)
+        estado.setdefault("grande_cola", []).append(item)
+    except Exception as e:
+        print(f"   ⚠️ canal grande: no se pudo apuntar {clave} ({type(e).__name__})")
+
+
+def publicar_grande(estado, ahora):
+    """Saca de la cola del canal grande lo de hoy, como mucho MAX_GRANDE_POR_VEZ por pase y en orden de llegada.
+    Lo de días anteriores se tira (los precios cambian) y lo que falla 3 veces se deja."""
+    if not CANAL_GRANDE:
+        return 0
+    hoy, errores = ahora.date().isoformat(), 0
+    cola = [x for x in estado.get("grande_cola", []) if x.get("fecha") == hoy and not ya(estado, "grande", x["clave"])]
+    for x in cola[:MAX_GRANDE_POR_VEZ]:
+        r = api(x["metodo"], chat_id=CANAL_GRANDE, **x["datos"])
+        if r.get("ok"):
+            apuntar(estado, "grande", x["clave"], ahora, r)
+            print(f"✅ grande: {x['clave']}")
+        else:
+            errores += 1
+            fallo(estado, "grande", x["clave"])
+            print(f"❌ grande: {x['clave']}: {r.get('description')}")
+    estado["grande_cola"] = [x for x in estado.get("grande_cola", [])
+                             if x.get("fecha") == hoy and not ya(estado, "grande", x["clave"])]
+    if estado["grande_cola"]:
+        print(f"Canal grande: {len(estado['grande_cola'])} en cola para los próximos pases")
+    return errores
+
+
 # ---------- modos ----------
 
 def comprobar():
@@ -315,7 +402,10 @@ def comprobar():
     bot = yo["result"]
     print(f"✅ Bot: @{bot.get('username')} ({bot.get('first_name')})")
     fallo = 0
-    for canal in CANALES.values():
+    canales = list(CANALES.values()) + ([CANAL_GRANDE] if CANAL_GRANDE else [])
+    if not CANAL_GRANDE:
+        print("ℹ️ Canal grande: apagado (CANAL_GRANDE vacío)")
+    for canal in canales:
         m = api("getChatMember", chat_id=canal, user_id=bot["id"])
         if not m.get("ok"):
             print(f"❌ {canal}: {m.get('description')}")
@@ -334,7 +424,7 @@ def comprobar():
     return fallo
 
 
-def publicar_videos(estado, canal, cola, ahora, crear_texto):
+def publicar_videos(estado, canal, cola, ahora, crear_texto, etiquetar=None):
     hoy, ahora_txt, errores = ahora.date().isoformat(), ahora.strftime("%H:%M"), 0
     pendientes = sorted((p for p in cola.get("piezas", []) if p.get("fecha") == hoy and p.get("url")
                          and p.get("hora", "99:99") <= ahora_txt and not ya(estado, canal, "video-" + p["id"])),
@@ -346,6 +436,8 @@ def publicar_videos(estado, canal, cola, ahora, crear_texto):
         if r.get("ok"):
             apuntar(estado, canal, "video-" + p["id"], ahora, r)
             print(f"✅ {canal}: vídeo {p['id']}")
+            if etiquetar:
+                a_grande(estado, canal, "video-" + p["id"], ahora, r, texto, etiquetar(p))
         else:
             errores += 1
             fallo(estado, canal, "video-" + p["id"])
@@ -422,6 +514,8 @@ def publicar_cupones_pr(estado, cupones_ruta, ahora):
     if r.get("ok"):
         apuntar(estado, "precioridiculo", f"cupones-{hoy.isoformat()}", ahora, r, {"huella": huella})
         print(f"✅ precioridiculo: {len(lista)} cupones")
+        a_grande(estado, "precioridiculo", f"cupones-{hoy.isoformat()}", ahora, r, "\n".join(partes),
+                 etiqueta_grande("precioridiculo", "AliExpress", ahora), media=False, preview={"is_disabled": True})
         return 0
     fallo(estado, "precioridiculo", f"cupones-{hoy.isoformat()}")
     print(f"❌ precioridiculo: cupones: {r.get('description')}")
@@ -471,6 +565,9 @@ def publicar_ofertas(estado, ofertas, cola, ahora):
         if r.get("ok"):
             apuntar(estado, "chollofino", f"oferta-{hoy}-{o['numero']}", ahora, r, {"asin": asin(o)})
             print(f"✅ chollofino: oferta Nº {o['numero']}{'' if con_foto else ' (sin foto de Fino)'}")
+            a_grande(estado, "chollofino", f"oferta-{hoy}-{o['numero']}", ahora, r, texto_oferta(o),
+                     etiqueta_grande("chollofino"), media=con_foto, texto_corto=texto_oferta(o, con_descripcion=False),
+                     preview=None if con_foto else {"url": con_tag(o["enlace"]), "prefer_large_media": True})
         else:
             errores += 1
             fallo(estado, "chollofino", f"oferta-{hoy}-{o['numero']}")
@@ -523,6 +620,9 @@ def publicar_ofertas_pr(estado, ofertas, cola, ahora):
         if r.get("ok"):
             apuntar(estado, "precioridiculo", f"oferta-{hoy}-{o['numero']}", ahora, r, {"producto_id": pid(o)})
             print(f"✅ precioridiculo: oferta Nº {o['numero']}{'' if foto else ' (sin foto)'}")
+            a_grande(estado, "precioridiculo", f"oferta-{hoy}-{o['numero']}", ahora, r, texto_oferta_pr(o),
+                     etiqueta_grande("precioridiculo", tienda(o), ahora), media=bool(foto),
+                     texto_corto=texto_oferta_pr(o, con_descripcion=False), preview={"is_disabled": True})
         else:
             errores += 1
             fallo(estado, "precioridiculo", f"oferta-{hoy}-{o['numero']}")
@@ -550,14 +650,21 @@ def publicar(carpeta, cola_pr_ruta=None, web_pr_ruta=None):
     por_numero_pr = {o.get("numero"): o for o in ofertas_pr if not o.get("ejemplo") and o.get("enlace")}
     print(f"Hora de Canarias: {ahora:%d/%m %H:%M}")
 
-    errores = publicar_videos(estado, "chollofino", cola_cf, ahora, lambda p: texto_video_cf(p, por_numero))
-    errores += publicar_videos(estado, "precioridiculo", cola_pr, ahora, lambda p: texto_video_pr(p, por_numero_pr))
+    errores = publicar_videos(estado, "chollofino", cola_cf, ahora, lambda p: texto_video_cf(p, por_numero),
+                              lambda p: etiqueta_grande("chollofino"))
+    errores += publicar_videos(estado, "precioridiculo", cola_pr, ahora, lambda p: texto_video_pr(p, por_numero_pr),
+                               lambda p: etiqueta_video_pr(p, por_numero_pr, ahora))
     errores += publicar_mensajes(estado, "chollofino", cola_cf, ahora)
     errores += publicar_mensajes(estado, "precioridiculo", cola_pr, ahora)
     if web_pr_ruta:
         errores += publicar_cupones_pr(estado, Path(web_pr_ruta).parent / "cupones.json", ahora)
     errores += publicar_ofertas(estado, ofertas, cola_cf, ahora)
     errores += publicar_ofertas_pr(estado, ofertas_pr, cola_pr, ahora)
+    try:
+        errores += publicar_grande(estado, ahora)
+    except Exception as e:  # el canal grande nunca debe parar los otros dos
+        errores += 1
+        print(f"❌ canal grande: {type(e).__name__}: {e}")
 
     limite = (ahora.date() - datetime.timedelta(days=30)).isoformat()
     hoy = ahora.date().isoformat()
