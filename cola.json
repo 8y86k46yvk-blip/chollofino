@@ -1,38 +1,6 @@
 {
  "piezas": [
   {
-   "id": "2026-11-24-cf-dia-rowenta-xpert",
-   "fecha": "2026-11-24",
-   "hora": "13:30",
-   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-11-24-cf-dia-rowenta-xpert.mp4",
-   "titulo": "¿Un Rowenta sin cable por menos de 90 €?",
-   "numeros": [
-    278
-   ]
-  },
-  {
-   "id": "2026-11-24-cf-tarde-echo-spot",
-   "fecha": "2026-11-24",
-   "hora": "17:30",
-   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-11-24-cf-tarde-echo-spot.mp4",
-   "titulo": "¿Cuánto crees que cuesta este despertador con Alexa?",
-   "numeros": [
-    281
-   ]
-  },
-  {
-   "id": "2026-11-24-cf-top3",
-   "fecha": "2026-11-24",
-   "hora": "20:30",
-   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-11-24-cf-top3.mp4",
-   "titulo": "Tres regalos por menos de 20 €",
-   "numeros": [
-    297,
-    279,
-    292
-   ]
-  },
-  {
    "id": "2026-11-25-cf-dia-freidora-cristal",
    "fecha": "2026-11-25",
    "hora": "13:30",
@@ -254,6 +222,38 @@
     447,
     450,
     449
+   ]
+  },
+  {
+   "id": "2026-12-02-cf-dia-lefant-m210",
+   "fecha": "2026-12-02",
+   "hora": "13:30",
+   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-12-02-cf-dia-lefant-m210.mp4",
+   "titulo": "¿Un robot friegasuelos por menos de 300 €?",
+   "numeros": [
+    483
+   ]
+  },
+  {
+   "id": "2026-12-02-cf-tarde-sony-ch720n",
+   "fecha": "2026-12-02",
+   "hora": "17:30",
+   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-12-02-cf-tarde-sony-ch720n.mp4",
+   "titulo": "Si vas en metro cada día, ¿conoces estos?",
+   "numeros": [
+    482
+   ]
+  },
+  {
+   "id": "2026-12-02-cf-top3",
+   "fecha": "2026-12-02",
+   "hora": "20:30",
+   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-12-02-cf-top3.mp4",
+   "titulo": "¿Pagarías 719,99 € por una cafetera? Top 3 de hoy",
+   "numeros": [
+    481,
+    478,
+    474
    ]
   }
  ]
