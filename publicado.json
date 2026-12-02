@@ -3040,6 +3040,12 @@
    "hora": "13:25",
    "message_id": 458,
    "asin": "B0BWDYY9Y7"
+  },
+  {
+   "clave": "video-2026-12-02-cf-dia-lefant-m210",
+   "fecha": "2026-12-02",
+   "hora": "13:35",
+   "message_id": 459
   }
  ],
  "precioridiculo": [
@@ -6047,6 +6053,13 @@
    "hora": "13:04",
    "message_id": 454,
    "producto_id": "1005013634636347"
+  },
+  {
+   "clave": "oferta-2026-12-02-554",
+   "fecha": "2026-12-02",
+   "hora": "13:35",
+   "message_id": 455,
+   "producto_id": "1005012552856480"
   }
  ],
  "fallos": {
