@@ -6123,6 +6123,13 @@
    "hora": "15:16",
    "message_id": 459,
    "producto_id": "1005013593101377"
+  },
+  {
+   "clave": "oferta-2026-12-02-546",
+   "fecha": "2026-12-02",
+   "hora": "15:46",
+   "message_id": 460,
+   "producto_id": "1005007175350934"
   }
  ],
  "fallos": {
