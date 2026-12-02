@@ -3177,6 +3177,13 @@
    "hora": "20:38",
    "message_id": 478,
    "asin": "B09NB39P2P"
+  },
+  {
+   "clave": "oferta-2026-12-02-474",
+   "fecha": "2026-12-02",
+   "hora": "21:08",
+   "message_id": 479,
+   "asin": "B0H1N7YF14"
   }
  ],
  "precioridiculo": [
@@ -6318,6 +6325,7 @@
   }
  ],
  "fallos": {
-  "chollofino:oferta-2026-12-02-500": 1
+  "chollofino:oferta-2026-12-02-500": 1,
+  "precioridiculo:oferta-2026-12-02-527": 1
  }
 }
