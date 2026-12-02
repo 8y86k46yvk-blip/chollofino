@@ -6151,6 +6151,19 @@
    "hora": "16:16",
    "message_id": 461,
    "producto_id": "1005013632503652"
+  },
+  {
+   "clave": "video-2026-12-02-pr-anillo-flor",
+   "fecha": "2026-12-02",
+   "hora": "16:36",
+   "message_id": 462
+  },
+  {
+   "clave": "oferta-2026-12-02-543",
+   "fecha": "2026-12-02",
+   "hora": "16:36",
+   "message_id": 463,
+   "producto_id": "1005013431016018"
   }
  ],
  "fallos": {
