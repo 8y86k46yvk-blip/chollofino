@@ -3005,6 +3005,27 @@
    "hora": "12:04",
    "message_id": 453,
    "asin": "B0DQWLLM7Z"
+  },
+  {
+   "clave": "oferta-2026-12-02-499",
+   "fecha": "2026-12-02",
+   "hora": "13:04",
+   "message_id": 454,
+   "asin": "B08Z4HCGDH"
+  },
+  {
+   "clave": "oferta-2026-12-02-498",
+   "fecha": "2026-12-02",
+   "hora": "13:04",
+   "message_id": 455,
+   "asin": "B0FT364VHX"
+  },
+  {
+   "clave": "oferta-2026-12-02-497",
+   "fecha": "2026-12-02",
+   "hora": "13:04",
+   "message_id": 456,
+   "asin": "B0DT1BKGGP"
   }
  ],
  "precioridiculo": [
@@ -5999,7 +6020,22 @@
    "hora": "12:44",
    "message_id": 452,
    "producto_id": "1005012476780806"
+  },
+  {
+   "clave": "video-2026-12-02-pr-regalos-semanas",
+   "fecha": "2026-12-02",
+   "hora": "13:04",
+   "message_id": 453
+  },
+  {
+   "clave": "oferta-2026-12-02-555",
+   "fecha": "2026-12-02",
+   "hora": "13:04",
+   "message_id": 454,
+   "producto_id": "1005013634636347"
   }
  ],
- "fallos": {}
+ "fallos": {
+  "chollofino:oferta-2026-12-02-500": 1
+ }
 }
