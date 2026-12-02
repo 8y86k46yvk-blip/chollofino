@@ -3109,6 +3109,12 @@
    "hora": "17:16",
    "message_id": 468,
    "asin": "B0B9HLXLM2"
+  },
+  {
+   "clave": "video-2026-12-02-cf-tarde-sony-ch720n",
+   "fecha": "2026-12-02",
+   "hora": "17:36",
+   "message_id": 469
   }
  ],
  "precioridiculo": [
@@ -6185,6 +6191,13 @@
    "hora": "17:06",
    "message_id": 464,
    "producto_id": "1005013712567176"
+  },
+  {
+   "clave": "oferta-2026-12-02-540",
+   "fecha": "2026-12-02",
+   "hora": "17:36",
+   "message_id": 465,
+   "producto_id": "1005013073621163"
   }
  ],
  "fallos": {
