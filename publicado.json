@@ -5952,8 +5952,5 @@
    "producto_id": "1005013095771317"
   }
  ],
- "fallos": {
-  "precioridiculo:oferta-2026-12-01-527": 3,
-  "precioridiculo:oferta-2026-12-01-520": 1
- }
+ "fallos": {}
 }
