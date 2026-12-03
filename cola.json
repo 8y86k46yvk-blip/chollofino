@@ -1,38 +1,6 @@
 {
  "piezas": [
   {
-   "id": "2026-11-25-cf-dia-freidora-cristal",
-   "fecha": "2026-11-25",
-   "hora": "13:30",
-   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-11-25-cf-dia-freidora-cristal.mp4",
-   "titulo": "¿Harto de abrir la freidora para mirar?",
-   "numeros": [
-    320
-   ]
-  },
-  {
-   "id": "2026-11-25-cf-tarde-kindle-colorsoft",
-   "fecha": "2026-11-25",
-   "hora": "17:30",
-   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-11-25-cf-tarde-kindle-colorsoft.mp4",
-   "titulo": "Regálaselo a quien devora cómics y revistas",
-   "numeros": [
-    328
-   ]
-  },
-  {
-   "id": "2026-11-25-cf-top3",
-   "fecha": "2026-11-25",
-   "hora": "20:30",
-   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-11-25-cf-top3.mp4",
-   "titulo": "¿Cuánto crees que bajan estos tres?",
-   "numeros": [
-    329,
-    321,
-    318
-   ]
-  },
-  {
    "id": "2026-11-26-cf-dia-blink-pack",
    "fecha": "2026-11-26",
    "hora": "13:30",
@@ -254,6 +222,38 @@
     481,
     478,
     474
+   ]
+  },
+  {
+   "id": "2026-12-03-cf-dia-freidora-doble-cesta",
+   "fecha": "2026-12-03",
+   "hora": "13:30",
+   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-12-03-cf-dia-freidora-doble-cesta.mp4",
+   "titulo": "¿Haces la cena por turnos en la freidora?",
+   "numeros": [
+    524
+   ]
+  },
+  {
+   "id": "2026-12-03-cf-tarde-echo-dot-max",
+   "fecha": "2026-12-03",
+   "hora": "17:30",
+   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-12-03-cf-tarde-echo-dot-max.mp4",
+   "titulo": "¿A que no sabes qué más hace este altavoz?",
+   "numeros": [
+    530
+   ]
+  },
+  {
+   "id": "2026-12-03-cf-top3",
+   "fecha": "2026-12-03",
+   "hora": "20:30",
+   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-12-03-cf-top3.mp4",
+   "titulo": "Si odias pagar de más, ¿conoces estos tres?",
+   "numeros": [
+    526,
+    529,
+    510
    ]
   }
  ]
