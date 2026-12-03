@@ -3316,6 +3316,19 @@
    "hora": "17:04",
    "message_id": 498,
    "asin": "B0H2MB3XDV"
+  },
+  {
+   "clave": "video-2026-12-03-cf-tarde-echo-dot-max",
+   "fecha": "2026-12-03",
+   "hora": "17:34",
+   "message_id": 499
+  },
+  {
+   "clave": "oferta-2026-12-03-512",
+   "fecha": "2026-12-03",
+   "hora": "17:34",
+   "message_id": 500,
+   "asin": "B07N6VCRD5"
   }
  ],
  "precioridiculo": [
@@ -6578,6 +6591,13 @@
    "hora": "17:04",
    "message_id": 491,
    "producto_id": "1005013680673870"
+  },
+  {
+   "clave": "oferta-2026-12-03-572",
+   "fecha": "2026-12-03",
+   "hora": "17:34",
+   "message_id": 492,
+   "producto_id": "1005012252654163"
   }
  ],
  "fallos": {}
