@@ -3350,6 +3350,13 @@
    "hora": "18:45",
    "message_id": 503,
    "asin": "B0G34KFT1V"
+  },
+  {
+   "clave": "oferta-2026-12-03-508",
+   "fecha": "2026-12-03",
+   "hora": "19:05",
+   "message_id": 504,
+   "asin": "B0CMGQZKXL"
   }
  ],
  "precioridiculo": [
@@ -6633,6 +6640,19 @@
    "hora": "18:35",
    "message_id": 494,
    "producto_id": "1005009641468675"
+  },
+  {
+   "clave": "video-2026-12-03-pr-lapices-tactiles",
+   "fecha": "2026-12-03",
+   "hora": "19:05",
+   "message_id": 495
+  },
+  {
+   "clave": "oferta-2026-12-03-567",
+   "fecha": "2026-12-03",
+   "hora": "19:05",
+   "message_id": 496,
+   "producto_id": "1005013667345718"
   }
  ],
  "fallos": {}
