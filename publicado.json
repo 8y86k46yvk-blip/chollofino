@@ -6544,6 +6544,12 @@
    "hora": "16:13",
    "message_id": 488,
    "producto_id": "1005013740400037"
+  },
+  {
+   "clave": "video-2026-12-03-pr-soporte-gafas-cara",
+   "fecha": "2026-12-03",
+   "hora": "16:34",
+   "message_id": 489
   }
  ],
  "fallos": {}
