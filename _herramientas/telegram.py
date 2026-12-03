@@ -39,6 +39,8 @@ Canal grande (2 dic 2026): el canal de chollos que compró Adrian (unos 6.000 mi
   Resumen semanal (3 dic 2026): los domingos desde las 20:30, un mensaje solo en el canal grande con los 5 chollos
   de Amazon y los 5 de AliExpress con más descuento de los últimos 7 días que salieron en su canal y siguen en la web
   (como mucho 2 por categoría). Amazon sin precio (se mira el de hoy); AliExpress con el ≈ del día y enlace a la web.
+Temu (3 dic 2026): el código de afiliado de Adrian (TEMU_CODIGO) sale en el canal grande y en @precioridiculo el día
+  del alta y después los miércoles desde las 18:00, con el aviso de publicidad arriba (regla de Temu).
 
 Formato de cola.json: {"piezas": [{"id": "2026-11-11-cf-dia-rowenta", "fecha": "2026-11-11", "hora": "13:30",
   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/<id>.mp4", "titulo": "<gancho>",
@@ -715,6 +717,57 @@ def publicar_resumen_grande(estado, ofertas, ofertas_pr, ahora):
     return 1
 
 
+# Temu (3 dic 2026): Adrian se dio de alta en el programa de afiliados de Temu. Solo cuentan los usuarios que usan
+# la app por primera vez, así que basta con recordarlo una vez por semana (y la primera vez, el mismo día del alta).
+# Reglas de Temu: aviso de publicidad escrito y arriba del todo, nada de promesas que no dependan de nosotros.
+TEMU_CODIGO = "rfb694824"
+TEMU_PRIMERO = "2026-12-03"             # primer mensaje: ese día, en cuanto pase el taller
+TEMU_DIA, TEMU_HORA = 2, "18:00"         # después, los miércoles desde las 18:00
+TEMU_CANALES = {"grande": CANAL_GRANDE, "precioridiculo": CANALES["precioridiculo"]}
+
+
+def texto_temu():
+    return "\n".join([
+        "📢 <b>Publicidad</b> · código de afiliado de Temu", "",
+        "🆕 <b>¿Nunca has comprado en Temu?</b>", "",
+        "1️⃣ Descarga la app de Temu",
+        "2️⃣ Nada más registrarte, pon este código (tócalo y se copia):",
+        f"<code>{E(TEMU_CODIGO)}</code>",
+        "3️⃣ Verás las ofertas de bienvenida para usuarios nuevos que tenga Temu ese día", "",
+        "⏱️ Ponlo en cuanto descargues la app: Temu solo deja usarlo en la primera hora.",
+        "<i>Solo vale si es tu primera vez en Temu. Si lo usas, ganamos una comisión y a ti te cuesta lo mismo.</i>"])
+
+
+def publicar_temu(estado, ahora):
+    """Recordatorio del código de afiliado de Temu en el canal grande y en @precioridiculo: el día del alta y
+    después una vez por semana. Nunca para lo demás: si falla, lo intenta en el pase siguiente (3 veces como mucho)."""
+    minuto = ahora.hour * 60 + ahora.minute
+    if not (INICIO_OFERTAS <= minuto <= FIN_OFERTAS + 15):
+        return 0
+    hoy = ahora.date().isoformat()
+    if hoy == TEMU_PRIMERO:
+        clave = f"temu-{hoy}"
+    elif ahora.weekday() == TEMU_DIA and ahora.strftime("%H:%M") >= TEMU_HORA:
+        a, s, _ = ahora.isocalendar()
+        clave = f"temu-{a}-S{s:02d}"
+    else:
+        return 0
+    errores = 0
+    for canal, chat in TEMU_CANALES.items():
+        if not chat or ya(estado, canal, clave):
+            continue
+        r = api("sendMessage", chat_id=chat, text=texto_temu(), parse_mode="HTML",
+                link_preview_options={"is_disabled": True})
+        if r.get("ok"):
+            apuntar(estado, canal, clave, ahora, r)
+            print(f"✅ {canal}: código de Temu ({clave})")
+        else:
+            errores += 1
+            fallo(estado, canal, clave)
+            print(f"❌ {canal}: código de Temu: {r.get('description')}")
+    return errores
+
+
 def publicar(carpeta, cola_pr_ruta=None, web_pr_ruta=None):
     if not TOKEN:
         print("❌ Falta TELEGRAM_BOT_TOKEN: no se publica nada.")
@@ -748,6 +801,7 @@ def publicar(carpeta, cola_pr_ruta=None, web_pr_ruta=None):
     try:
         errores += publicar_grande(estado, ahora)
         errores += publicar_resumen_grande(estado, ofertas, ofertas_pr, ahora)
+        errores += publicar_temu(estado, ahora)
     except Exception as e:  # el canal grande nunca debe parar los otros dos
         errores += 1
         print(f"❌ canal grande: {type(e).__name__}: {e}")
