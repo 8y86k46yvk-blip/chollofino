@@ -6697,5 +6697,7 @@
    "producto_id": "1005013683249101"
   }
  ],
- "fallos": {}
+ "fallos": {
+  "chollofino:video-2026-12-03-cf-top3": 1
+ }
 }
