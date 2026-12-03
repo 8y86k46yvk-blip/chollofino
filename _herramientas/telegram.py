@@ -36,6 +36,9 @@ Canal grande (2 dic 2026): el canal de chollos que compró Adrian (unos 6.000 mi
   (grande_cola en publicado.json) y salen como mucho MAX_GRANDE_POR_VEZ por pase, para no soltar diez de golpe.
   Los dos canales de siempre funcionan igual que antes. Se enciende poniendo su @ en CANAL_GRANDE (vacío = apagado);
   el bot tiene que ser administrador del canal con permiso para publicar.
+  Resumen semanal (3 dic 2026): los domingos desde las 20:30, un mensaje solo en el canal grande con los 5 chollos
+  de Amazon y los 5 de AliExpress con más descuento de los últimos 7 días que salieron en su canal y siguen en la web
+  (como mucho 2 por categoría). Amazon sin precio (se mira el de hoy); AliExpress con el ≈ del día y enlace a la web.
 
 Formato de cola.json: {"piezas": [{"id": "2026-11-11-cf-dia-rowenta", "fecha": "2026-11-11", "hora": "13:30",
   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/<id>.mp4", "titulo": "<gancho>",
@@ -631,6 +634,87 @@ def publicar_ofertas_pr(estado, ofertas, cola, ahora):
     return errores
 
 
+RESUMEN_DIA, RESUMEN_HORA = 6, "20:30"   # domingo a las 20:30 (hora de Canarias)
+RESUMEN_POR_TIENDA = 5
+
+
+def mejores_de_la_semana(estado, canal, ofertas, ahora, n):
+    """Las n ofertas con más descuento de los últimos 7 días que siguen en la web y salieron en su canal.
+    Como mucho 2 de la misma categoría, para que el resumen sea variado."""
+    hace = (ahora.date() - datetime.timedelta(days=7)).isoformat()
+    salieron = set()
+    for x in estado.get(canal, []):
+        m = re.match(r"oferta-\d{4}-\d{2}-\d{2}-(\d+)$", x.get("clave", ""))
+        if m and x.get("fecha", "") >= hace:
+            salieron.add(int(m.group(1)))
+    validas = [o for o in ofertas if not o.get("ejemplo") and not o.get("solo_web") and o.get("numero") in salieron
+               and str(o.get("fecha", ""))[:10] >= hace and o.get("precio") is not None and dto(o)
+               and str(o.get("enlace", "")).startswith("https://")]
+    validas.sort(key=lambda o: (-dto(o), -(o.get("numero") or 0)))
+    elegidas, por_cat = [], {}
+    for o in validas:
+        c = str(o.get("categoria") or "")
+        if por_cat.get(c, 0) >= 2:
+            continue
+        elegidas.append(o)
+        por_cat[c] = por_cat.get(c, 0) + 1
+        if len(elegidas) == n:
+            break
+    return elegidas
+
+
+def texto_resumen(cf, pr):
+    """Resumen semanal del canal grande. Amazon sin precio (los de hace días ya no valen: se mira el de hoy);
+    AliExpress con el ≈ del día en que salió, enlazando a su ficha en la web (espacio aprobado en Admitad)."""
+    partes = ["🏆 <b>LOS CHOLLOS MÁS BESTIAS DE LA SEMANA</b>", "",
+              "Por si se te escapó alguno 👇 Los precios cambian: mira el de hoy antes de comprar."]
+    i = 0
+    if cf:
+        partes += ["", "🟢 <b>AMAZON</b> · llegan rápido"]
+        for o in cf:
+            i += 1
+            partes.append(f"{i}. <a href=\"{E(con_tag(o['enlace']))}\">{E(corto(o['producto'], 70))}</a>")
+    if pr:
+        partes += ["", "🟡 <b>ALIEXPRESS</b> · envío desde el extranjero"]
+        for o in pr:
+            i += 1
+            f = datetime.date.fromisoformat(str(o["fecha"])[:10])
+            a = "≈" if o.get("aprox") else ""
+            partes.append(f"{i}. <a href=\"{E(enlace_pr(o))}\">{E(corto(o['producto'], 70))}</a>: "
+                          f"{a}{E(euros(o['precio']))} el {f.day}/{f.month} (−{dto(o)} %)")
+    partes += ["", "🔔 Cada día, de 11:00 a 22:30, salen chollos nuevos: activa las notificaciones.",
+               "📲 Pásale el canal a quien le guste ahorrar: t.me/chollosridiculos", "",
+               "<i>#publi · Enlaces de afiliado (los de AliExpress llevan a elprecioridiculo.com, que usa enlaces de "
+               "afiliado). En calidad de Afiliado de Amazon, obtengo ingresos por las compras adscritas que cumplen "
+               "los requisitos aplicables.</i>"]
+    return "\n".join(partes)
+
+
+def publicar_resumen_grande(estado, ofertas, ofertas_pr, ahora):
+    """Domingo por la tarde: un mensaje en el canal grande con lo mejor de la semana de las dos webs (una vez por
+    semana; idea de Adrian del 3 dic 2026 para que el canal enganche y crezca)."""
+    if not CANAL_GRANDE or ahora.weekday() != RESUMEN_DIA or ahora.strftime("%H:%M") < RESUMEN_HORA:
+        return 0
+    a, s, _ = ahora.isocalendar()
+    clave = f"resumen-{a}-S{s:02d}"
+    if ya(estado, "grande", clave):
+        return 0
+    cf = mejores_de_la_semana(estado, "chollofino", [o for o in ofertas if asin(o)], ahora, RESUMEN_POR_TIENDA)
+    pr = mejores_de_la_semana(estado, "precioridiculo", ofertas_pr, ahora, RESUMEN_POR_TIENDA)
+    if len(cf) + len(pr) < 4:
+        print("Resumen semanal: pocas ofertas con descuento esta semana; no se publica.")
+        return 0
+    r = api("sendMessage", chat_id=CANAL_GRANDE, text=texto_resumen(cf, pr), parse_mode="HTML",
+            link_preview_options={"is_disabled": True})
+    if r.get("ok"):
+        apuntar(estado, "grande", clave, ahora, r)
+        print(f"✅ grande: resumen semanal ({len(cf)} de Amazon y {len(pr)} de AliExpress)")
+        return 0
+    fallo(estado, "grande", clave)
+    print(f"❌ grande: resumen semanal: {r.get('description')}")
+    return 1
+
+
 def publicar(carpeta, cola_pr_ruta=None, web_pr_ruta=None):
     if not TOKEN:
         print("❌ Falta TELEGRAM_BOT_TOKEN: no se publica nada.")
@@ -663,6 +747,7 @@ def publicar(carpeta, cola_pr_ruta=None, web_pr_ruta=None):
     errores += publicar_ofertas_pr(estado, ofertas_pr, cola_pr, ahora)
     try:
         errores += publicar_grande(estado, ahora)
+        errores += publicar_resumen_grande(estado, ofertas, ofertas_pr, ahora)
     except Exception as e:  # el canal grande nunca debe parar los otros dos
         errores += 1
         print(f"❌ canal grande: {type(e).__name__}: {e}")
