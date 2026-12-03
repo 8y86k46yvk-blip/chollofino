@@ -29,7 +29,8 @@ Qué se publica:
     del día. Una oferta que ya sale sola en un vídeo «chollo» de hoy no se repite, y un
     mismo ASIN no se publica dos veces en 5 días.
 
-Canal grande (2 dic 2026): el canal de chollos que compró Adrian (unos 6.000 miembros) recibe además una copia de
+Canal grande (2 dic 2026): el canal de chollos que compró Adrian (unos 6.000 miembros; antes «Dop Bets», desde el
+  3 dic 2026 «Chollos Ridículos 🔥 Ofertas Amazon y AliExpress», @chollosridiculos) recibe además una copia de
   todo lo que sale en @chollofino y @precioridiculo (vídeos, ofertas y cupones; no los mensajes sueltos), con una
   línea arriba que dice la tienda (🟢 Amazon / 🟡 AliExpress o Hacoo, con aviso de envío). Las copias van a una cola
   (grande_cola en publicado.json) y salen como mucho MAX_GRANDE_POR_VEZ por pase, para no soltar diez de golpe.
@@ -71,7 +72,7 @@ MAX_VIDEOS_POR_VEZ = 2
 DIAS_SIN_REPETIR_ASIN = 5
 ZONA = ZoneInfo("Atlantic/Canary")
 # Canal grande: su @ (o su id -100…, si es privado). Vacío = apagado. La variable de entorno es solo para pruebas.
-CANAL_GRANDE = os.environ.get("TELEGRAM_CANAL_GRANDE", "").strip() or ""
+CANAL_GRANDE = os.environ.get("TELEGRAM_CANAL_GRANDE", "").strip() or "@chollosridiculos"  # encendido el 3 dic 2026
 MAX_GRANDE_POR_VEZ = 3    # copias al canal grande en cada pase de 10 minutos (lo que sobra espera al siguiente)
 TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
 E = lambda s: html.escape(str(s if s is not None else ""), quote=False)  # noqa: E731
