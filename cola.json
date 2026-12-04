@@ -1,38 +1,6 @@
 {
  "piezas": [
   {
-   "id": "2026-11-26-cf-dia-blink-pack",
-   "fecha": "2026-11-26",
-   "hora": "13:30",
-   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-11-26-cf-dia-blink-pack.mp4",
-   "titulo": "¿Dos cámaras de vigilancia por 24,99 €?",
-   "numeros": [
-    357
-   ]
-  },
-  {
-   "id": "2026-11-26-cf-tarde-soundcore-c50i",
-   "fecha": "2026-11-26",
-   "hora": "17:30",
-   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-11-26-cf-tarde-soundcore-c50i.mp4",
-   "titulo": "¿Con auriculares no oyes lo que pasa a tu alrededor?",
-   "numeros": [
-    352
-   ]
-  },
-  {
-   "id": "2026-11-26-cf-top3",
-   "fecha": "2026-11-26",
-   "hora": "20:30",
-   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-11-26-cf-top3.mp4",
-   "titulo": "Tres regalos de Navidad que hoy salen rebajados",
-   "numeros": [
-    359,
-    355,
-    332
-   ]
-  },
-  {
    "id": "2026-11-27-cf-dia-ring-intercom-fire-tv",
    "fecha": "2026-11-27",
    "hora": "13:30",
@@ -254,6 +222,38 @@
     526,
     529,
     510
+   ]
+  },
+  {
+   "id": "2026-12-04-cf-lovale-beats-studio-buds",
+   "fecha": "2026-12-04",
+   "hora": "13:30",
+   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-12-04-cf-lovale-beats-studio-buds.mp4",
+   "titulo": "¿Beats a menos de la mitad? ¿Dónde está la trampa?",
+   "numeros": [
+    560
+   ]
+  },
+  {
+   "id": "2026-12-04-cf-concurso-plancha-ghd",
+   "fecha": "2026-12-04",
+   "hora": "17:30",
+   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-12-04-cf-concurso-plancha-ghd.mp4",
+   "titulo": "¿Cuánto crees que cuesta hoy esta plancha ghd Platinum?",
+   "numeros": [
+    557
+   ]
+  },
+  {
+   "id": "2026-12-04-cf-podio",
+   "fecha": "2026-12-04",
+   "hora": "20:30",
+   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-12-04-cf-podio.mp4",
+   "titulo": "¿Te faltan regalos de Navidad? ¿Quién gana hoy el oro?",
+   "numeros": [
+    558,
+    550,
+    544
    ]
   }
  ]
