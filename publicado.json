@@ -3517,6 +3517,13 @@
    "hora": "16:43",
    "message_id": 527,
    "asin": "B0965FRSXN"
+  },
+  {
+   "clave": "oferta-2026-12-04-543",
+   "fecha": "2026-12-04",
+   "hora": "17:03",
+   "message_id": 528,
+   "asin": "B0H28J8BYM"
   }
  ],
  "precioridiculo": [
@@ -6983,9 +6990,23 @@
  "fallos": {
   "grande:chollofino-oferta-2026-12-04-552": 1,
   "grande:precioridiculo-oferta-2026-12-04-605": 1,
-  "grande:precioridiculo-oferta-2026-12-04-604": 2
+  "grande:precioridiculo-oferta-2026-12-04-604": 2,
+  "grande:chollofino-oferta-2026-12-04-543": 1
  },
- "grande_cola": [],
+ "grande_cola": [
+  {
+   "clave": "chollofino-oferta-2026-12-04-543",
+   "fecha": "2026-12-04",
+   "hora": "17:03",
+   "metodo": "copyMessage",
+   "datos": {
+    "from_chat_id": "@chollofino",
+    "message_id": 528,
+    "caption": "🟢 <b>AMAZON</b>\n\n🔥 <b>Irrigador dental portátil Zealza</b>\n\n💶 <b>19,89 €</b>   <s>39,99 €</s>   −50 %\nIrrigador inalámbrico para limpiar entre los dientes y las encías, ideal si llevas ortodoncia o implantes. A mitad de precio.\n\n👉 <a href=\"https://www.amazon.es/dp/B0H28J8BYM?tag=chollofinotg-21\">Ver en Amazon</a>\n\nNº 543 en la web\n🏷️ <a href=\"https://chollofino.com/?d=tg\">Más chollos en chollofino.com</a>\n<i>#publi · Enlace de afiliado. Precio del 4/12, puede cambiar.</i>",
+    "parse_mode": "HTML"
+   }
+  }
+ ],
  "grande": [
   {
    "clave": "chollofino-oferta-2026-12-03-504",
