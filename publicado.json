@@ -3524,6 +3524,19 @@
    "hora": "17:03",
    "message_id": 528,
    "asin": "B0H28J8BYM"
+  },
+  {
+   "clave": "video-2026-12-04-cf-concurso-plancha-ghd",
+   "fecha": "2026-12-04",
+   "hora": "17:34",
+   "message_id": 529
+  },
+  {
+   "clave": "oferta-2026-12-04-542",
+   "fecha": "2026-12-04",
+   "hora": "17:34",
+   "message_id": 530,
+   "asin": "B0DM6GLX8J"
   }
  ],
  "precioridiculo": [
@@ -7001,20 +7014,7 @@
   "grande:chollofino-oferta-2026-12-04-543": 1,
   "grande:precioridiculo-oferta-2026-12-04-601": 1
  },
- "grande_cola": [
-  {
-   "clave": "precioridiculo-oferta-2026-12-04-601",
-   "fecha": "2026-12-04",
-   "hora": "17:24",
-   "metodo": "copyMessage",
-   "datos": {
-    "from_chat_id": "@precioridiculo",
-    "message_id": 521,
-    "caption": "🟡 <b>ALIEXPRESS</b>\n📦 <i>Envío desde el extranjero: suele tardar más que Amazon. Si es para Reyes, pídelo cuanto antes.</i>\n\n🔥 <b>Báscula digital para pesar maletas</b>\n\n💶 <b>≈10,91 €</b>   <s>≈32,09 €</s>   −66 %\nBáscula de mano con pantalla iluminada para pesar la maleta antes de ir al aeropuerto.\n\n👉 <a href=\"https://elprecioridiculo.com/?d=tg#oferta-601\">Ver la oferta en la web</a>\n\nNº 601 en la web\n🛍️ <a href=\"https://elprecioridiculo.com\">Más chollos en elprecioridiculo.com</a>\n<i>#publi · La web usa enlaces de afiliado. Precio aproximado del 4/12 (pasado de dólares); el final, en AliExpress.</i>",
-    "parse_mode": "HTML"
-   }
-  }
- ],
+ "grande_cola": [],
  "grande": [
   {
    "clave": "chollofino-oferta-2026-12-03-504",
@@ -7267,6 +7267,24 @@
    "fecha": "2026-12-04",
    "hora": "17:14",
    "message_id": 8399
+  },
+  {
+   "clave": "precioridiculo-oferta-2026-12-04-601",
+   "fecha": "2026-12-04",
+   "hora": "17:34",
+   "message_id": 8400
+  },
+  {
+   "clave": "chollofino-video-2026-12-04-cf-concurso-plancha-ghd",
+   "fecha": "2026-12-04",
+   "hora": "17:34",
+   "message_id": 8401
+  },
+  {
+   "clave": "chollofino-oferta-2026-12-04-542",
+   "fecha": "2026-12-04",
+   "hora": "17:34",
+   "message_id": 8402
   }
  ]
 }
