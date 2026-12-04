@@ -74,6 +74,7 @@ button{font:inherit}
 .bf-banner .sub{display:block;color:#C9D3CE;font-size:14.5px;margin-top:4px}
 .bf-banner .flecha{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--coral);color:#fff;font-size:22px;font-weight:900;transition:transform .2s}
 .bf-banner:hover .flecha{transform:translateX(4px)}
+.navidad-banner{background:var(--verde)}.navidad-banner::before{background:radial-gradient(closest-side,rgba(126,226,168,.40),transparent)}
 .bf-sello{display:inline-flex;align-items:center;gap:6px;background:var(--coral);color:#fff;font-weight:900;letter-spacing:.06em;font-size:12px;padding:4px 10px;border-radius:8px;text-transform:uppercase}
 .bf-portada{position:relative;background:#0B0F0D;color:var(--crema);overflow:hidden;isolation:isolate}
 .bf-portada::before{content:"";position:absolute;inset:-30% -20% auto auto;width:80vmax;height:80vmax;background:radial-gradient(closest-side,rgba(255,90,60,.30),rgba(255,90,60,0));z-index:-1}
@@ -364,6 +365,11 @@ button{font:inherit}
         <span><strong>Especial Black Friday</strong><span class="sub" id="bf-banner-sub">Lo mejor de cada categoría en una página</span></span>
         <span class="flecha" aria-hidden="true">→</span>
       </a>
+      <a class="bf-banner navidad-banner" id="navidad-banner" href="regalos-navidad/" hidden>
+        <span class="bf-sello">Navidad y Reyes</span>
+        <span><strong>Regalos con descuento, por presupuesto</strong><span class="sub">Menos de 10 €, de 10 a 25 €, de 25 a 50 € y más, y por gustos</span></span>
+        <span class="flecha" aria-hidden="true">→</span>
+      </a>
       <section class="seccion" id="bloque-destacado" aria-labelledby="titulo-destacado" hidden>
         <div class="titulo-seccion"><div><h2 id="titulo-destacado">El chollazo del momento</h2><p>El mayor descuento de la lista ahora mismo.</p></div></div>
         <div id="destacado"></div>
@@ -492,7 +498,7 @@ button{font:inherit}
     <p>Precio y disponibilidad a la fecha indicada en cada oferta; pueden cambiar. Se aplicará el precio que figure en Amazon en el momento de la compra.</p>
     <p>Amazon y el logotipo de Amazon son marcas comerciales de Amazon.com, Inc. o de sus filiales.</p>
     <p>Titular: Adrián Méndez · NIF: 42264958C · Contacto: <a href="mailto:chollofino7@gmail.com">chollofino7@gmail.com</a></p>
-    <nav class="legal" aria-label="Chollos por categoría"><a href="ofertas/tecnologia/">Tecnología</a><a href="ofertas/hogar/">Hogar</a><a href="ofertas/cocina/">Cocina</a><a href="ofertas/belleza/">Belleza</a><a href="ofertas/deporte/">Deporte</a><a href="ofertas/juguetes/">Juguetes</a><a href="ofertas/moda/">Moda</a><a href="ofertas/regalos/">Regalos</a><a href="ofertas/menos-de-10-euros/">Menos de 10 €</a><a href="ofertas/menos-de-20-euros/">Menos de 20 €</a><a href="black-friday/">Black Friday</a></nav>
+    <nav class="legal" aria-label="Chollos por categoría"><a href="ofertas/tecnologia/">Tecnología</a><a href="ofertas/hogar/">Hogar</a><a href="ofertas/cocina/">Cocina</a><a href="ofertas/belleza/">Belleza</a><a href="ofertas/deporte/">Deporte</a><a href="ofertas/juguetes/">Juguetes</a><a href="ofertas/moda/">Moda</a><a href="ofertas/regalos/">Regalos</a><a href="ofertas/menos-de-10-euros/">Menos de 10 €</a><a href="ofertas/menos-de-20-euros/">Menos de 20 €</a><a href="regalos-navidad/">Regalos de Navidad</a></nav>
     <nav class="legal" aria-label="Textos legales"><a href="aviso-legal.html#aviso">Aviso legal</a><a href="aviso-legal.html#privacidad">Privacidad</a><a href="aviso-legal.html#cookies">Cookies</a></nav>
     <p>© 2026 Chollo Fino</p>
   </div>
@@ -1001,6 +1007,10 @@ window.addEventListener("hashchange", ruta);
   relojBlackFriday(); setInterval(relojBlackFriday, 30000);
   pintarDatos(); pintarFiltros(); pintarLista(); ruta();
 })();
+// Regalos de Navidad y Reyes: el aviso de la portada sale hasta el 6 de enero (hora de Canarias)
+(function(){ var el = document.getElementById("navidad-banner"); if (!el) return;
+  try { var hoy = new Intl.DateTimeFormat("en-CA", { timeZone: "Atlantic/Canary" }).format(new Date());
+    if (hoy >= "2026-12-01" && hoy <= "2027-01-06") el.hidden = false; } catch (e) {} })();
 </script>
 </body>
 </html>

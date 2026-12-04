@@ -6,7 +6,8 @@ Lee CONFIG, OFERTAS e ICONOS de index.html (con node) y escribe:
   ofertas/index.html                     (todas las categorías)
   ofertas/<categoría>/index.html         (una por categoría de CONFIG)
   ofertas/menos-de-10-euros/index.html, ofertas/menos-de-20-euros/index.html
-  black-friday/index.html                (especial Black Friday, estático)
+  black-friday/index.html                (especial Black Friday; desde el 1 dic 2026, aviso de fin sin indexar)
+  regalos-navidad/index.html             (regalos de Navidad y Reyes por presupuesto y por gustos, hasta el 6 ene)
   assets/web/estilo.css                  (los estilos de index.html, para estas páginas)
   sitemap.xml y robots.txt
 No toca index.html. Lo ejecuta la tarea diaria de ofertas después de cambiar OFERTAS.
@@ -27,6 +28,9 @@ TRACKER = ('<script>function loadScript(a){var b=document.getElementsByTagName("
            'c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,'
            'b.appendChild(c)}loadScript(function(){beTracker.t({hash:"55207af0a8783139bf290ab2c45ab449"})});</script>')
 POSES = ["fino-4-pulgar-guino", "fino-2-sorpresa", "fino-3-senala", "fino-6-piensa", "fino-1-saludo", "fino-0-base"]
+FIN_BF = datetime.date(2026, 11, 30)      # la Semana de Black Friday de Amazon terminó el lunes 30 de noviembre
+FIN_NAVIDAD = datetime.date(2027, 1, 6)   # la página de regalos se mantiene hasta Reyes (incluido)
+MENU = []                                 # enlace de temporada de la cabecera (lo pone main)
 MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre",
          "diciembre"]
 
@@ -154,6 +158,15 @@ CSS_EXTRA = """
 @media (min-width:760px){.indice-cat{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .indice-cat a{display:flex;flex-direction:column;gap:2px;padding:16px;border-radius:18px;background:var(--blanco);border:1px solid var(--linea);box-shadow:var(--sombra);text-decoration:none;font-weight:800;font-size:17px}
 .indice-cat a small{font-weight:600;font-size:13px;color:var(--gris)}
+/* ---------- Regalos de Navidad y Reyes ---------- */
+.cabeza-cat.navidad::before{background:radial-gradient(closest-side,rgba(255,90,60,.30),transparent)}
+.cabeza-cat.navidad h1 em{font-style:normal;color:var(--menta)}
+.navidad-sello{display:inline-flex;align-items:center;gap:6px;background:var(--coral);color:#fff;font-weight:900;letter-spacing:.06em;font-size:12px;padding:4px 10px;border-radius:8px;text-transform:uppercase;margin:0 0 10px}
+.cabeza-cat .saltos{padding:16px 0 0}
+.seccion-regalo{scroll-margin-top:84px;margin-top:26px}
+.seccion-regalo .titulo-seccion{margin-bottom:4px}
+.consejo-regalo{background:var(--crema);border:1px solid var(--linea);border-radius:16px;padding:12px 16px;margin:18px 0 0;font-size:14.5px;color:var(--gris)}
+.consejo-regalo strong{color:var(--tinta)}
 """
 
 JS_TAG = ('<script>(function(){var T={ig:"chollofinoig-21",fb:"chollofinofb-21",tk:"chollofinotk-21",pin:"chollofinopin-21",tg:"chollofinotg-21"},d="";'
@@ -176,8 +189,9 @@ LOGO = ('<svg width="36" height="36" viewBox="0 0 120 120" aria-hidden="true"><p
         'stroke="#7EE2A8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"></path></svg>')
 
 
-def pagina(ruta, titulo, descripcion, cabeza, cuerpo, actual=None, enlaces=None, bf=False):
+def pagina(ruta, titulo, descripcion, cabeza, cuerpo, actual=None, enlaces=None, bf=False, clase="", noindex=False):
     url = f"{DOMINIO}/{ruta}"
+    robots = '\n<meta name="robots" content="noindex">' if noindex else ""
     nav = ""
     if enlaces:
         actual_attr = ' aria-current="page"'
@@ -190,7 +204,7 @@ def pagina(ruta, titulo, descripcion, cabeza, cuerpo, actual=None, enlaces=None,
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{E(titulo)}</title>
 <meta name="description" content="{E(descripcion)}">
-<link rel="canonical" href="{url}">
+<link rel="canonical" href="{url}">{robots}
 <meta name="theme-color" content="#0F3D2E">
 <meta property="og:type" content="website">
 <meta property="og:title" content="{E(titulo)}">
@@ -208,12 +222,12 @@ def pagina(ruta, titulo, descripcion, cabeza, cuerpo, actual=None, enlaces=None,
 <header class="cabecera">
   <div class="wrap">
     <a class="logo" href="/" aria-label="Chollo Fino, ir al inicio">{LOGO}<span>chollo <span class="fino">fino</span></span></a>
-    <nav class="menu menu-texto" aria-label="Menú"><a href="/">Chollos</a><a href="/black-friday/">Black Friday</a></nav>
+    <nav class="menu menu-texto" aria-label="Menú"><a href="/">Chollos</a>{"".join(f'<a href="/{r}">{E(t)}</a>' for r, t in MENU)}</nav>
   </div>
 </header>
 <div class="aviso-afiliado"><div class="wrap"><p>En calidad de Afiliado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos aplicables.</p></div></div>
 <main>
-  <div class="cabeza-cat{' bf' if bf else ''}"><div class="wrap">{cabeza}</div></div>
+  <div class="cabeza-cat{' bf' if bf else ''}{' ' + clase if clase else ''}"><div class="wrap">{cabeza}</div></div>
   <div class="wrap">{nav}{cuerpo}{AVISO_TG}</div>
 </main>
 <footer class="pie">
@@ -257,10 +271,13 @@ def main():
     def cuantas(n):
         return "1 chollo" if n == 1 else f"{n} chollos"
 
-    enlaces = [(f"ofertas/{slug(c)}/", c) for c in categorias] + [
-        ("ofertas/menos-de-10-euros/", "Menos de 10 €"), ("ofertas/menos-de-20-euros/", "Menos de 20 €"),
-        ("black-friday/", "Black Friday")]
+    navidad = hoy <= FIN_NAVIDAD
+    temporada = [("regalos-navidad/", "Regalos de Navidad")] if navidad else []
+    MENU[:] = temporada
+    enlaces = temporada + [(f"ofertas/{slug(c)}/", c) for c in categorias] + [
+        ("ofertas/menos-de-10-euros/", "Menos de 10 €"), ("ofertas/menos-de-20-euros/", "Menos de 20 €")]
     paginas = []
+    numeros = {}  # cuántos chollos tiene cada página, para el índice
 
     def escribir(ruta, contenido):
         destino = RAIZ / ruta / "index.html"
@@ -281,6 +298,7 @@ def main():
                   f'<p>{E(intro)} Fino revisa a mano las ofertas de Amazon.es cada día y solo deja las que merecen la pena.</p>'
                   + actualizado.format(n=cuantas(len(lista))))
         ruta = f"ofertas/{slug(c)}/"
+        numeros[ruta] = len(lista)
         escribir(ruta, pagina(ruta, f"{h1} hoy · Chollo Fino", f"{intro} Revisados a mano cada día en Chollo Fino.",
                               cabeza, rejilla(lista, iconos, categorias, f"Hoy no hay chollos de {c.lower()}.") + texto_fino,
                               ruta, enlaces))
@@ -295,11 +313,12 @@ def main():
                   f'<h1>{E(h1)}</h1><p>{E(intro)} Ordenados del más barato al más caro.</p>'
                   + actualizado.format(n=cuantas(len(lista))))
         ruta = f"ofertas/menos-de-{tope}-euros/"
+        numeros[ruta] = len(lista)
         escribir(ruta, pagina(ruta, f"{h1} · Chollo Fino", intro, cabeza,
                               rejilla(lista, iconos, categorias, f"Hoy no hay chollos de menos de {tope} €.") + texto_fino,
                               ruta, enlaces))
 
-    # Black Friday: lo mejor de cada categoría y los mayores descuentos
+    # Black Friday: lo mejor de cada categoría y los mayores descuentos (hasta el 30 nov; después, aviso de fin)
     mejor = lambda o: (-dto(o), -(o.get("numero") or 0))  # noqa: E731
     por_cat = [sorted([o for o in ofertas if o.get("categoria") == c], key=mejor)[0]
                for c in categorias if any(o.get("categoria") == c for o in ofertas)]
@@ -313,17 +332,77 @@ def main():
               + rejilla(por_cat, iconos, categorias, "Todavía no hay chollos.")
               + ('<div class="titulo-seccion"><div><h2>Los mayores descuentos</h2></div></div>'
                  + rejilla(resto, iconos, categorias, "") if resto else "") + texto_fino)
-    escribir("black-friday/", pagina("black-friday/", "Black Friday 2026 en Amazon: los mejores chollos · Chollo Fino",
-                                     "Lo mejor de la Semana de Black Friday de Amazon (19 al 30 de noviembre de 2026), "
-                                     "categoría por categoría, revisado a mano.", cabeza, cuerpo, "black-friday/",
-                                     enlaces, bf=True))
+    if hoy <= FIN_BF:
+        escribir("black-friday/", pagina("black-friday/", "Black Friday 2026 en Amazon: los mejores chollos · Chollo Fino",
+                                         "Lo mejor de la Semana de Black Friday de Amazon (19 al 30 de noviembre de 2026), "
+                                         "categoría por categoría, revisado a mano.", cabeza, cuerpo, "black-friday/",
+                                         enlaces, bf=True))
+    else:  # fuera del mapa de la web y sin indexar: solo para quien llegue por un enlace antiguo
+        ir = ('<p><a class="ir-especial" href="/regalos-navidad/">Ver los regalos de Navidad por presupuesto</a></p>'
+              if navidad else '<p><a class="ir-especial" href="/">Ver los chollos de hoy</a></p>')
+        cabeza = ('<p class="migas"><a href="/">Inicio</a> › Black Friday</p><span class="bf-sello">Black Friday 2026</span>'
+                  '<h1>El <em>Black Friday</em> ya ha terminado</h1><p>La Semana de Black Friday de Amazon acabó el lunes 30 '
+                  'de noviembre. Fino sigue buscando chollos cada mañana: estos son los de hoy con más descuento.</p>' + ir)
+        resto = sorted([o for o in ofertas if dto(o) > 0], key=mejor)[:8]
+        destino = RAIZ / "black-friday/index.html"
+        destino.parent.mkdir(parents=True, exist_ok=True)
+        destino.write_text(pagina("black-friday/", "El Black Friday ha terminado · Chollo Fino",
+                                  "La Semana de Black Friday de Amazon ha terminado. Mira los chollos de hoy en Chollo Fino.",
+                                  cabeza, rejilla(resto, iconos, categorias, "Hoy no hay chollos con descuento.") + texto_fino,
+                                  bf=True, noindex=True), encoding="utf-8")
+
+    # Regalos de Navidad y Reyes: por presupuesto y por gustos (hasta el 6 de enero)
+    if navidad:
+        regalables = [o for o in ofertas if o.get("precio") is not None and url_segura(o.get("enlace"))]
+        presupuestos = [("menos-10", "Por menos de 10 €", "Detalles, amigo invisible y relleno del calcetín.", 0, 10),
+                        ("10-25", "De 10 a 25 €", "El regalo de siempre, pero con descuento.", 10, 25),
+                        ("25-50", "De 25 a 50 €", "Para quedar bien sin pasarte.", 25, 50),
+                        ("mas-50", "Más de 50 €", "El regalo gordo de este año, rebajado.", 50, float("inf"))]
+        gustos = [("peques", "Para los peques", ["Juguetes"]), ("tecnologia", "Para los de la tecnología", ["Tecnología"]),
+                  ("cocina-casa", "Para la cocina y la casa", ["Cocina", "Hogar"]), ("cuidarse", "Para cuidarse", ["Belleza"]),
+                  ("deporte", "Para deportistas", ["Deporte"]), ("moda", "Para ir a la moda", ["Moda"]),
+                  ("detalles", "Detalles con descuento", ["Regalos"])]
+        secciones = []
+        for ancla, titulo, sub, minimo, maximo in presupuestos:
+            lista = sorted([o for o in regalables if minimo <= o["precio"] < maximo], key=mejor)[:8]
+            if lista:
+                secciones.append((ancla, titulo, sub, lista))
+        for ancla, titulo, cats in gustos:
+            lista = sorted([o for o in regalables if o.get("categoria") in cats], key=mejor)[:6]
+            if lista:
+                secciones.append((ancla, titulo, "", lista))
+        unicos = len({o.get("numero") for *_, lista in secciones for o in lista})
+        numeros["regalos-navidad/"] = unicos
+        saltos = ('<nav class="enlaces-cat saltos" aria-label="Ir a">'
+                  + "".join(f'<a href="#{a}">{E(t)}</a>' for a, t, _, _ in secciones) + "</nav>") if secciones else ""
+        cabeza = ('<p class="migas"><a href="/">Inicio</a> › Regalos de Navidad</p><span class="navidad-sello">Navidad y Reyes</span>'
+                  '<h1>Regalos de Navidad con <em>descuento real</em>, por presupuesto</h1>'
+                  '<p>Ideas para Nochebuena, el amigo invisible y Reyes sacadas de los chollos de Amazon de estos días. '
+                  'Elige cuánto quieres gastar o para quién es, y Fino te enseña lo más rebajado.</p>'
+                  + actualizado.format(n=cuantas(unicos)) + saltos)
+        consejo = ('<p class="consejo-regalo"><strong>Antes de comprar, mira la fecha de entrega en Amazon.</strong> Te dice '
+                   'cuándo llega a tu dirección, así sabes si estará antes de Nochebuena (24 de diciembre) o de Reyes '
+                   '(6 de enero). Los precios son los de la fecha de cada oferta y pueden cambiar.</p>')
+        cuerpo = consejo + "".join(
+            f'<section class="seccion-regalo" id="{a}"><div class="titulo-seccion"><div><h2>{E(t)}</h2>'
+            + (f"<p>{E(sub)}</p>" if sub else "") + "</div></div>" + rejilla(lista, iconos, categorias, "") + "</section>"
+            for a, t, sub, lista in secciones)
+        if not secciones:
+            cuerpo = consejo + rejilla([], iconos, categorias, "Hoy no hay regalos con descuento.")
+        escribir("regalos-navidad/", pagina("regalos-navidad/", "Regalos de Navidad y Reyes en Amazon por presupuesto · Chollo Fino",
+                                            "Ideas de regalo de Navidad y Reyes con descuento real en Amazon: por menos de 10 €, "
+                                            "de 10 a 25 €, de 25 a 50 € y más, revisadas cada día.", cabeza, cuerpo + texto_fino,
+                                            "regalos-navidad/", enlaces, clase="navidad"))
+    elif (RAIZ / "regalos-navidad/index.html").exists():
+        cabeza = ('<p class="migas"><a href="/">Inicio</a> › Regalos de Navidad</p><h1>Los regalos de Navidad ya pasaron</h1>'
+                  '<p>Fino sigue buscando chollos cada mañana.</p><p><a class="ir-especial" href="/">Ver los chollos de hoy</a></p>')
+        (RAIZ / "regalos-navidad/index.html").write_text(
+            pagina("regalos-navidad/", "Regalos de Navidad · Chollo Fino", "Mira los chollos de hoy en Chollo Fino.",
+                   cabeza, rejilla([], iconos, categorias, "La temporada de regalos ha terminado."), noindex=True),
+            encoding="utf-8")
 
     # Índice de categorías
-    tarjetas = "".join(
-        f'<a href="/{r}">{E(t)}<small>{cuantas(n)}</small></a>' for (r, t), n in zip(
-            enlaces, [sum(o.get("categoria") == c for o in ofertas) for c in categorias]
-            + [sum((o.get("precio") or 1e9) < 10 for o in ofertas), sum((o.get("precio") or 1e9) < 20 for o in ofertas),
-               len(por_cat) + len(resto)]))
+    tarjetas = "".join(f'<a href="/{r}">{E(t)}<small>{cuantas(numeros.get(r, 0))}</small></a>' for r, t in enlaces)
     cabeza = ('<p class="migas"><a href="/">Inicio</a> › Chollos</p><h1>Chollos de Amazon por categoría</h1>'
               '<p>Tecnología, hogar, cocina, belleza, deporte, juguetes, moda y regalos con descuento real, revisados a mano '
               'cada día.</p>' + actualizado.format(n=cuantas(len(ofertas))))

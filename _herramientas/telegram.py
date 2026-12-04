@@ -768,6 +768,121 @@ def publicar_temu(estado, ahora):
     return errores
 
 
+# Regalo del día (orden de Adrian del 4 dic 2026): de aquí a Reyes, cada tarde una oferta de hoy destacada como regalo
+# en @chollofino y en @precioridiculo (y su copia en el canal grande), con el enlace a la página de regalos de cada web.
+REGALO_DESDE, REGALO_HASTA = datetime.date(2026, 12, 4), datetime.date(2027, 1, 5)
+REGALO_HORA = "19:45"
+REGALO_PRIORIDAD_CF = {"Regalos": 20, "Juguetes": 20, "Tecnología": 10, "Deporte": 5}
+DIAS_SIN_REPETIR_REGALO = 14
+
+
+def texto_regalo_cf(o, con_descripcion=True):
+    partes = ["🎁 <b>REGALO DEL DÍA</b> · Navidad y Reyes", "", f"<b>{E(o['producto'])}</b>", "", precio_linea(o)]
+    if con_descripcion and o.get("descripcion"):
+        partes.append(E(o["descripcion"]))
+    partes += ["", f"👉 <a href=\"{E(con_tag(o['enlace']))}\">Ver en Amazon</a>", "",
+               "🎄 <a href=\"https://chollofino.com/regalos-navidad/?d=tg\">Más regalos por presupuesto</a>",
+               "🚚 Mira en Amazon la fecha de entrega antes de comprar.", "", pie_cf(o["fecha"][:10])]
+    return "\n".join(partes)
+
+
+def texto_regalo_pr(o, con_descripcion=True):
+    partes = ["🎁 <b>REGALO DEL DÍA</b> · a precio ridículo", "", f"<b>{E(o['producto'])}</b>", "", precio_linea(o)]
+    if con_descripcion and o.get("descripcion"):
+        partes.append(E(o["descripcion"]))
+    partes += ["", f"👉 <a href=\"{E(enlace_pr(o))}\">{E(boton_pr(o))}</a>", "",
+               "🎄 <a href=\"https://elprecioridiculo.com/regalos-navidad/?d=tg\">Más regalos por presupuesto</a>",
+               "📦 Viene de fuera y tarda: si es para Reyes, pídelo cuanto antes.", "",
+               pie_pr(o["fecha"][:10], o.get("aprox"), True, tienda(o))]
+    return "\n".join(partes)
+
+
+def publicar_regalo(estado, ofertas, ofertas_pr, ahora):
+    """Una vez al día, desde las 19:45 y hasta el 5 de enero: la mejor oferta de hoy para regalar en cada canal.
+    Solo ofertas de hoy de la web (nunca las solo_web de Joom) y nunca un producto destacado en los últimos 14 días."""
+    hoy_d = ahora.date()
+    minuto = ahora.hour * 60 + ahora.minute
+    if not (REGALO_DESDE <= hoy_d <= REGALO_HASTA) or ahora.strftime("%H:%M") < REGALO_HORA or minuto > FIN_OFERTAS:
+        return 0
+    hoy, clave = hoy_d.isoformat(), f"regalo-{hoy_d.isoformat()}"
+    hace = (hoy_d - datetime.timedelta(days=DIAS_SIN_REPETIR_REGALO)).isoformat()
+    errores = 0
+
+    # Chollo Fino: oferta de hoy con descuento; suben las de regalos, juguetes, tecnología y belleza
+    if not ya(estado, "chollofino", clave):
+        usados = {x.get("asin") for x in estado.get("chollofino", [])
+                  if x.get("clave", "").startswith("regalo-") and x.get("fecha", "") >= hace}
+        cand = [o for o in ofertas if not o.get("ejemplo") and str(o.get("fecha", ""))[:10] == hoy and asin(o)
+                and o.get("precio") is not None and dto(o) and asin(o) not in usados]
+        cand.sort(key=lambda o: (-(dto(o) + REGALO_PRIORIDAD_CF.get(o.get("categoria"), 0)), -(o.get("numero") or 0)))
+        if cand:
+            o = cand[0]
+            foto = PINES.format(fecha=hoy, numero=o["numero"])
+            texto = texto_regalo_cf(o)
+            if es_imagen(foto):
+                if visible(texto) > 1024:
+                    texto = texto_regalo_cf(o, con_descripcion=False)
+                r = api_archivo("sendPhoto", "photo", foto, chat_id=CANALES["chollofino"], caption=texto, parse_mode="HTML")
+                media, preview = True, None
+            else:
+                preview = {"url": con_tag(o["enlace"]), "prefer_large_media": True}
+                r = api("sendMessage", chat_id=CANALES["chollofino"], text=texto, parse_mode="HTML", link_preview_options=preview)
+                media = False
+            if r.get("ok"):
+                apuntar(estado, "chollofino", clave, ahora, r, {"asin": asin(o)})
+                print(f"✅ chollofino: regalo del día Nº {o['numero']}")
+                a_grande(estado, "chollofino", clave, ahora, r, texto_regalo_cf(o), etiqueta_grande("chollofino"),
+                         media=media, texto_corto=texto_regalo_cf(o, con_descripcion=False), preview=preview)
+            else:
+                errores += 1
+                fallo(estado, "chollofino", clave)
+                print(f"❌ chollofino: regalo del día: {r.get('description')}")
+        else:
+            print("Regalo del día (Chollo Fino): hoy no hay ofertas con descuento sin repetir.")
+
+    # Precio Ridículo: oferta de hoy (o de ayer) de menos de 10 €, la más rebajada
+    if ofertas_pr and not ya(estado, "precioridiculo", clave):
+        ayer = (hoy_d - datetime.timedelta(days=1)).isoformat()
+        pid = lambda o: str(o.get("ali_id") or o.get("joom_id") or o.get("enlace") or o.get("numero"))  # noqa: E731
+        usados = {x.get("producto_id") for x in estado.get("precioridiculo", [])
+                  if x.get("clave", "").startswith("regalo-") and x.get("fecha", "") >= hace}
+        cand = [o for o in ofertas_pr if not o.get("ejemplo") and not o.get("solo_web")
+                and str(o.get("fecha", ""))[:10] in (hoy, ayer) and str(o.get("enlace", "")).startswith("https://")
+                and o.get("precio") is not None and o["precio"] < 10 and pid(o) not in usados]
+        cand.sort(key=lambda o: (str(o.get("fecha", ""))[:10] != hoy, -dto(o), o["precio"], -(o.get("numero") or 0)))
+        if cand:
+            o = cand[0]
+            foto = ""
+            for f in dict.fromkeys((hoy, str(o.get("fecha", ""))[:10])):
+                pin = PINES_PR.format(fecha=f, numero=o["numero"])
+                if es_imagen(pin):
+                    foto = pin
+                    break
+            if not foto and str(o.get("imagen", "")).startswith("https://"):
+                foto = o["imagen"]
+            texto = texto_regalo_pr(o)
+            if foto:
+                if visible(texto) > 1024:
+                    texto = texto_regalo_pr(o, con_descripcion=False)
+                r = api_archivo("sendPhoto", "photo", foto, chat_id=CANALES["precioridiculo"], caption=texto, parse_mode="HTML")
+            else:
+                r = api("sendMessage", chat_id=CANALES["precioridiculo"], text=texto, parse_mode="HTML",
+                        link_preview_options={"is_disabled": True})
+            if r.get("ok"):
+                apuntar(estado, "precioridiculo", clave, ahora, r, {"producto_id": pid(o)})
+                print(f"✅ precioridiculo: regalo del día Nº {o['numero']}")
+                a_grande(estado, "precioridiculo", clave, ahora, r, texto_regalo_pr(o),
+                         etiqueta_grande("precioridiculo", tienda(o), ahora), media=bool(foto),
+                         texto_corto=texto_regalo_pr(o, con_descripcion=False), preview={"is_disabled": True})
+            else:
+                errores += 1
+                fallo(estado, "precioridiculo", clave)
+                print(f"❌ precioridiculo: regalo del día: {r.get('description')}")
+        else:
+            print("Regalo del día (Precio Ridículo): hoy no hay ofertas de menos de 10 € sin repetir.")
+    return errores
+
+
 def publicar(carpeta, cola_pr_ruta=None, web_pr_ruta=None):
     if not TOKEN:
         print("❌ Falta TELEGRAM_BOT_TOKEN: no se publica nada.")
@@ -798,6 +913,11 @@ def publicar(carpeta, cola_pr_ruta=None, web_pr_ruta=None):
         errores += publicar_cupones_pr(estado, Path(web_pr_ruta).parent / "cupones.json", ahora)
     errores += publicar_ofertas(estado, ofertas, cola_cf, ahora)
     errores += publicar_ofertas_pr(estado, ofertas_pr, cola_pr, ahora)
+    try:  # el regalo del día nunca debe parar lo demás
+        errores += publicar_regalo(estado, [o for o in ofertas if asin(o)], ofertas_pr, ahora)
+    except Exception as e:
+        errores += 1
+        print(f"❌ regalo del día: {type(e).__name__}: {e}")
     try:
         errores += publicar_grande(estado, ahora)
         errores += publicar_resumen_grande(estado, ofertas, ofertas_pr, ahora)
