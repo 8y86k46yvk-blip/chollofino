@@ -3503,6 +3503,13 @@
    "hora": "15:53",
    "message_id": 525,
    "asin": "B0874V8THD"
+  },
+  {
+   "clave": "oferta-2026-12-04-545",
+   "fecha": "2026-12-04",
+   "hora": "16:13",
+   "message_id": 526,
+   "asin": "B01NCXCY4L"
   }
  ],
  "precioridiculo": [
@@ -6950,20 +6957,7 @@
   "grande:chollofino-oferta-2026-12-04-552": 1,
   "grande:precioridiculo-oferta-2026-12-04-605": 1
  },
- "grande_cola": [
-  {
-   "clave": "precioridiculo-oferta-2026-12-04-605",
-   "fecha": "2026-12-04",
-   "hora": "16:03",
-   "metodo": "copyMessage",
-   "datos": {
-    "from_chat_id": "@precioridiculo",
-    "message_id": 517,
-    "caption": "🟡 <b>ALIEXPRESS</b>\n📦 <i>Envío desde el extranjero: suele tardar más que Amazon. Si es para Reyes, pídelo cuanto antes.</i>\n\n🔥 <b>Molde para cortar y sellar sándwiches</b>\n\n💶 <b>≈4,66 €</b>   <s>≈13,72 €</s>   −66 %\nMolde de plástico que corta el pan y cierra los bordes del sándwich. Para meriendas, fiambreras o galletas.\n\n👉 <a href=\"https://elprecioridiculo.com/?d=tg#oferta-605\">Ver la oferta en la web</a>\n\nNº 605 en la web\n🛍️ <a href=\"https://elprecioridiculo.com\">Más chollos en elprecioridiculo.com</a>\n<i>#publi · La web usa enlaces de afiliado. Precio aproximado del 4/12 (pasado de dólares); el final, en AliExpress.</i>",
-    "parse_mode": "HTML"
-   }
-  }
- ],
+ "grande_cola": [],
  "grande": [
   {
    "clave": "chollofino-oferta-2026-12-03-504",
@@ -7174,6 +7168,18 @@
    "fecha": "2026-12-04",
    "hora": "15:53",
    "message_id": 8392
+  },
+  {
+   "clave": "precioridiculo-oferta-2026-12-04-605",
+   "fecha": "2026-12-04",
+   "hora": "16:13",
+   "message_id": 8393
+  },
+  {
+   "clave": "chollofino-oferta-2026-12-04-545",
+   "fecha": "2026-12-04",
+   "hora": "16:13",
+   "message_id": 8394
   }
  ]
 }
