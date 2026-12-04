@@ -3558,6 +3558,13 @@
    "hora": "18:45",
    "message_id": 533,
    "asin": "B00NBR7962"
+  },
+  {
+   "clave": "oferta-2026-12-04-538",
+   "fecha": "2026-12-04",
+   "hora": "19:05",
+   "message_id": 534,
+   "asin": "B00E3862DE"
   }
  ],
  "precioridiculo": [
@@ -7047,6 +7054,12 @@
    "hora": "18:55",
    "message_id": 524,
    "producto_id": "1005013716613738"
+  },
+  {
+   "clave": "video-2026-12-04-pr-exprimidor-limon",
+   "fecha": "2026-12-04",
+   "hora": "19:05",
+   "message_id": 525
   }
  ],
  "fallos": {
@@ -7364,6 +7377,18 @@
    "fecha": "2026-12-04",
    "hora": "18:55",
    "message_id": 8408
+  },
+  {
+   "clave": "precioridiculo-video-2026-12-04-pr-exprimidor-limon",
+   "fecha": "2026-12-04",
+   "hora": "19:05",
+   "message_id": 8409
+  },
+  {
+   "clave": "chollofino-oferta-2026-12-04-538",
+   "fecha": "2026-12-04",
+   "hora": "19:05",
+   "message_id": 8410
   }
  ]
 }
