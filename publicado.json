@@ -6958,12 +6958,18 @@
    "hora": "16:23",
    "message_id": 518,
    "producto_id": "1005013742764248"
+  },
+  {
+   "clave": "video-2026-12-04-pr-pendientes-cadena",
+   "fecha": "2026-12-04",
+   "hora": "16:33",
+   "message_id": 519
   }
  ],
  "fallos": {
   "grande:chollofino-oferta-2026-12-04-552": 1,
   "grande:precioridiculo-oferta-2026-12-04-605": 1,
-  "grande:precioridiculo-oferta-2026-12-04-604": 1
+  "grande:precioridiculo-oferta-2026-12-04-604": 2
  },
  "grande_cola": [
   {
@@ -7201,6 +7207,12 @@
    "fecha": "2026-12-04",
    "hora": "16:13",
    "message_id": 8394
+  },
+  {
+   "clave": "precioridiculo-video-2026-12-04-pr-pendientes-cadena",
+   "fecha": "2026-12-04",
+   "hora": "16:33",
+   "message_id": 8395
   }
  ]
 }
