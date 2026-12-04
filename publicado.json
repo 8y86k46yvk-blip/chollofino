@@ -3455,6 +3455,12 @@
    "hora": "13:22",
    "message_id": 518,
    "asin": "B0BVKG8877"
+  },
+  {
+   "clave": "video-2026-12-04-cf-lovale-beats-studio-buds",
+   "fecha": "2026-12-04",
+   "hora": "13:32",
+   "message_id": 519
   }
  ],
  "precioridiculo": [
@@ -6859,20 +6865,7 @@
  "fallos": {
   "grande:chollofino-oferta-2026-12-04-552": 1
  },
- "grande_cola": [
-  {
-   "clave": "chollofino-oferta-2026-12-04-552",
-   "fecha": "2026-12-04",
-   "hora": "13:22",
-   "metodo": "copyMessage",
-   "datos": {
-    "from_chat_id": "@chollofino",
-    "message_id": 518,
-    "caption": "🟢 <b>AMAZON</b>\n\n🔥 <b>Gafas de sol Carrera 302/S para hombre</b>\n\n💶 <b>57,68 €</b>   <s>100,00 €</s>   −42 %\nGafas de sol de Carrera con diseño clásico de aire deportivo, un regalo de marca que siempre queda bien. Rebajadas más de un 40 %.\n\n👉 <a href=\"https://www.amazon.es/dp/B0BVKG8877?tag=chollofinotg-21\">Ver en Amazon</a>\n\nNº 552 en la web\n🏷️ <a href=\"https://chollofino.com/?d=tg\">Más chollos en chollofino.com</a>\n<i>#publi · Enlace de afiliado. Precio del 4/12, puede cambiar.</i>",
-    "parse_mode": "HTML"
-   }
-  }
- ],
+ "grande_cola": [],
  "grande": [
   {
    "clave": "chollofino-oferta-2026-12-03-504",
@@ -7005,6 +6998,18 @@
    "fecha": "2026-12-04",
    "hora": "13:12",
    "message_id": 8379
+  },
+  {
+   "clave": "chollofino-oferta-2026-12-04-552",
+   "fecha": "2026-12-04",
+   "hora": "13:32",
+   "message_id": 8380
+  },
+  {
+   "clave": "chollofino-video-2026-12-04-cf-lovale-beats-studio-buds",
+   "fecha": "2026-12-04",
+   "hora": "13:32",
+   "message_id": 8381
   }
  ]
 }
