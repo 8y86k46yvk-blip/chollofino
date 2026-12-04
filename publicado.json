@@ -3434,6 +3434,13 @@
    "hora": "12:10",
    "message_id": 515,
    "asin": "B01MS7576K"
+  },
+  {
+   "clave": "oferta-2026-12-04-554",
+   "fecha": "2026-12-04",
+   "hora": "12:30",
+   "message_id": 516,
+   "asin": "B0FTGBSY7K"
   }
  ],
  "precioridiculo": [
@@ -6806,6 +6813,13 @@
    "hora": "12:20",
    "message_id": 507,
    "producto_id": "1005013634453116"
+  },
+  {
+   "clave": "cupones-2026-12-04",
+   "fecha": "2026-12-04",
+   "hora": "12:30",
+   "message_id": 508,
+   "huella": "3 Artículos por 5,99€. Sólo disponible en la APP de AliExpress|3 Artículos por 5,99€: artículos por 0,99€ para los usuarios nuevos|Choice: 3 Artículos por 2,99 €"
   }
  ],
  "fallos": {},
@@ -6906,6 +6920,18 @@
    "fecha": "2026-12-04",
    "hora": "12:20",
    "message_id": 8373
+  },
+  {
+   "clave": "precioridiculo-cupones-2026-12-04",
+   "fecha": "2026-12-04",
+   "hora": "12:30",
+   "message_id": 8374
+  },
+  {
+   "clave": "chollofino-oferta-2026-12-04-554",
+   "fecha": "2026-12-04",
+   "hora": "12:30",
+   "message_id": 8375
   }
  ]
 }
