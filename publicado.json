@@ -3510,6 +3510,13 @@
    "hora": "16:13",
    "message_id": 526,
    "asin": "B01NCXCY4L"
+  },
+  {
+   "clave": "oferta-2026-12-04-544",
+   "fecha": "2026-12-04",
+   "hora": "16:43",
+   "message_id": 527,
+   "asin": "B0965FRSXN"
   }
  ],
  "precioridiculo": [
@@ -6971,20 +6978,7 @@
   "grande:precioridiculo-oferta-2026-12-04-605": 1,
   "grande:precioridiculo-oferta-2026-12-04-604": 2
  },
- "grande_cola": [
-  {
-   "clave": "precioridiculo-oferta-2026-12-04-604",
-   "fecha": "2026-12-04",
-   "hora": "16:23",
-   "metodo": "copyMessage",
-   "datos": {
-    "from_chat_id": "@precioridiculo",
-    "message_id": 518,
-    "caption": "🟡 <b>ALIEXPRESS</b>\n📦 <i>Envío desde el extranjero: suele tardar más que Amazon. Si es para Reyes, pídelo cuanto antes.</i>\n\n🔥 <b>Guante de dos dedos para dibujar en tableta</b>\n\n💶 <b>≈2,70 €</b>   <s>≈8,17 €</s>   −67 %\nGuante que solo cubre dos dedos para apoyar la mano en la pantalla o tableta gráfica sin marcar toques.\n\n👉 <a href=\"https://elprecioridiculo.com/?d=tg#oferta-604\">Ver la oferta en la web</a>\n\nNº 604 en la web\n🛍️ <a href=\"https://elprecioridiculo.com\">Más chollos en elprecioridiculo.com</a>\n<i>#publi · La web usa enlaces de afiliado. Precio aproximado del 4/12 (pasado de dólares); el final, en AliExpress.</i>",
-    "parse_mode": "HTML"
-   }
-  }
- ],
+ "grande_cola": [],
  "grande": [
   {
    "clave": "chollofino-oferta-2026-12-03-504",
@@ -7213,6 +7207,18 @@
    "fecha": "2026-12-04",
    "hora": "16:33",
    "message_id": 8395
+  },
+  {
+   "clave": "precioridiculo-oferta-2026-12-04-604",
+   "fecha": "2026-12-04",
+   "hora": "16:43",
+   "message_id": 8396
+  },
+  {
+   "clave": "chollofino-oferta-2026-12-04-544",
+   "fecha": "2026-12-04",
+   "hora": "16:43",
+   "message_id": 8397
   }
  ]
 }
