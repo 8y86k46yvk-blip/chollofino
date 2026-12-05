@@ -3800,6 +3800,20 @@
    "hora": "19:17",
    "message_id": 568,
    "asin": "B097C7ZPNX"
+  },
+  {
+   "clave": "oferta-2026-12-05-567",
+   "fecha": "2026-12-05",
+   "hora": "19:47",
+   "message_id": 569,
+   "asin": "B077711VXT"
+  },
+  {
+   "clave": "regalo-2026-12-05",
+   "fecha": "2026-12-05",
+   "hora": "19:47",
+   "message_id": 570,
+   "asin": "B0CYTFNG9G"
   }
  ],
  "precioridiculo": [
@@ -7509,10 +7523,37 @@
    "hora": "19:17",
    "message_id": 556,
    "producto_id": "1005013739741983"
+  },
+  {
+   "clave": "oferta-2026-12-05-626",
+   "fecha": "2026-12-05",
+   "hora": "19:47",
+   "message_id": 557,
+   "producto_id": "1005012253402968"
+  },
+  {
+   "clave": "regalo-2026-12-05",
+   "fecha": "2026-12-05",
+   "hora": "19:47",
+   "message_id": 558,
+   "producto_id": "1005013658345450"
   }
  ],
  "fallos": {},
- "grande_cola": [],
+ "grande_cola": [
+  {
+   "clave": "precioridiculo-regalo-2026-12-05",
+   "fecha": "2026-12-05",
+   "hora": "19:47",
+   "metodo": "copyMessage",
+   "datos": {
+    "from_chat_id": "@precioridiculo",
+    "message_id": 558,
+    "caption": "🟡 <b>ALIEXPRESS</b>\n📦 <i>Envío desde el extranjero: suele tardar más que Amazon. Si es para Reyes, pídelo cuanto antes.</i>\n\n🎁 <b>REGALO DEL DÍA</b> · a precio ridículo\n\n<b>5 pulseras de cadena doradas con flores de strass</b>\n\n💶 <b>≈1,93 €</b>   <s>≈7,78 €</s>   −75 %\nJuego de cinco pulseras de cadena en color dorado con colgantes de flor y brillantes, para llevar juntas o por separado.\n\n👉 <a href=\"https://elprecioridiculo.com/?d=tg#oferta-623\">Ver la oferta en la web</a>\n\n🎄 <a href=\"https://elprecioridiculo.com/regalos-navidad/?d=tg\">Más regalos por presupuesto</a>\n📦 Viene de fuera y tarda: si es para Reyes, pídelo cuanto antes.\n\n🛍️ <a href=\"https://elprecioridiculo.com\">Más chollos en elprecioridiculo.com</a>\n<i>#publi · La web usa enlaces de afiliado. Precio aproximado del 5/12 (pasado de dólares); el final, en AliExpress.</i>",
+    "parse_mode": "HTML"
+   }
+  }
+ ],
  "grande": [
   {
    "clave": "chollofino-oferta-2026-12-03-504",
@@ -8221,6 +8262,24 @@
    "fecha": "2026-12-05",
    "hora": "19:17",
    "message_id": 8475
+  },
+  {
+   "clave": "chollofino-oferta-2026-12-05-567",
+   "fecha": "2026-12-05",
+   "hora": "19:47",
+   "message_id": 8476
+  },
+  {
+   "clave": "precioridiculo-oferta-2026-12-05-626",
+   "fecha": "2026-12-05",
+   "hora": "19:47",
+   "message_id": 8477
+  },
+  {
+   "clave": "chollofino-regalo-2026-12-05",
+   "fecha": "2026-12-05",
+   "hora": "19:47",
+   "message_id": 8478
   }
  ]
 }
