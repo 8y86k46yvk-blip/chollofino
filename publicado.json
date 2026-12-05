@@ -7180,14 +7180,7 @@
    "producto_id": "1005013572833535"
   }
  ],
- "fallos": {
-  "grande:chollofino-oferta-2026-12-04-552": 1,
-  "grande:precioridiculo-oferta-2026-12-04-605": 1,
-  "grande:precioridiculo-oferta-2026-12-04-604": 2,
-  "grande:chollofino-oferta-2026-12-04-543": 1,
-  "grande:precioridiculo-oferta-2026-12-04-601": 1,
-  "precioridiculo:oferta-2026-12-04-597": 1
- },
+ "fallos": {},
  "grande_cola": [],
  "grande": [
   {
