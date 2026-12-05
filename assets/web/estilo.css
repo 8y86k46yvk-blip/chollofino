@@ -52,7 +52,7 @@ button{font:inherit}
 .bf-banner .sub{display:block;color:#C9D3CE;font-size:14.5px;margin-top:4px}
 .bf-banner .flecha{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--coral);color:#fff;font-size:22px;font-weight:900;transition:transform .2s}
 .bf-banner:hover .flecha{transform:translateX(4px)}
-.navidad-banner{background:var(--verde)}.navidad-banner::before{background:radial-gradient(closest-side,rgba(126,226,168,.40),transparent)}.navidad-banner[hidden],.bf-banner[hidden]{display:none}
+.navidad-banner{background:var(--verde)}.navidad-banner::before{background:radial-gradient(closest-side,rgba(126,226,168,.40),transparent)}
 .bf-sello{display:inline-flex;align-items:center;gap:6px;background:var(--coral);color:#fff;font-weight:900;letter-spacing:.06em;font-size:12px;padding:4px 10px;border-radius:8px;text-transform:uppercase}
 .bf-portada{position:relative;background:#0B0F0D;color:var(--crema);overflow:hidden;isolation:isolate}
 .bf-portada::before{content:"";position:absolute;inset:-30% -20% auto auto;width:80vmax;height:80vmax;background:radial-gradient(closest-side,rgba(255,90,60,.30),rgba(255,90,60,0));z-index:-1}
