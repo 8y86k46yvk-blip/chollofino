@@ -1,38 +1,6 @@
 {
  "piezas": [
   {
-   "id": "2026-11-27-cf-dia-ring-intercom-fire-tv",
-   "fecha": "2026-11-27",
-   "hora": "13:30",
-   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-11-27-cf-dia-ring-intercom-fire-tv.mp4",
-   "titulo": "¿Te levantas cada vez que llaman al portal?",
-   "numeros": [
-    380
-   ]
-  },
-  {
-   "id": "2026-11-27-cf-tarde-senor-anillos",
-   "fecha": "2026-11-27",
-   "hora": "17:30",
-   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-11-27-cf-tarde-senor-anillos.mp4",
-   "titulo": "Regálasela al fan de Frodo y Gandalf",
-   "numeros": [
-    370
-   ]
-  },
-  {
-   "id": "2026-11-27-cf-top3",
-   "fecha": "2026-11-27",
-   "hora": "20:30",
-   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-11-27-cf-top3.mp4",
-   "titulo": "¿Cuánto crees que bajan los mejores de hoy? Top 3 del Black Friday",
-   "numeros": [
-    386,
-    377,
-    383
-   ]
-  },
-  {
    "id": "2026-11-28-cf-dia-crema-cuello-medicube",
    "fecha": "2026-11-28",
    "hora": "13:30",
@@ -254,6 +222,38 @@
     558,
     550,
     544
+   ]
+  },
+  {
+   "id": "2026-12-05-cf-concurso-jbl-tune-780nc",
+   "fecha": "2026-12-05",
+   "hora": "17:30",
+   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-12-05-cf-concurso-jbl-tune-780nc.mp4",
+   "titulo": "¿A que no aciertas cuánto cuestan hoy estos JBL?",
+   "numeros": [
+    590
+   ]
+  },
+  {
+   "id": "2026-12-05-cf-duelo-lefant-m330",
+   "fecha": "2026-12-05",
+   "hora": "19:00",
+   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-12-05-cf-duelo-lefant-m330.mp4",
+   "titulo": "¿Tú pagarías trescientos euros por este robot friegasuelos?",
+   "numeros": [
+    583
+   ]
+  },
+  {
+   "id": "2026-12-05-cf-podio-menos20",
+   "fecha": "2026-12-05",
+   "hora": "20:30",
+   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-12-05-cf-podio-menos20.mp4",
+   "titulo": "¿Tres chollos por menos de veinte euros? ¿Cuál gana?",
+   "numeros": [
+    572,
+    561,
+    570
    ]
   }
  ]
