@@ -3655,6 +3655,27 @@
    "hora": "13:04",
    "message_id": 547,
    "asin": "B001BEAWXY"
+  },
+  {
+   "clave": "oferta-2026-12-05-586",
+   "fecha": "2026-12-05",
+   "hora": "13:14",
+   "message_id": 548,
+   "asin": "B0GX1B795Q"
+  },
+  {
+   "clave": "oferta-2026-12-05-585",
+   "fecha": "2026-12-05",
+   "hora": "13:14",
+   "message_id": 549,
+   "asin": "B0FR4X3S9Z"
+  },
+  {
+   "clave": "oferta-2026-12-05-584",
+   "fecha": "2026-12-05",
+   "hora": "13:14",
+   "message_id": 550,
+   "asin": "B0F9PLC1C8"
   }
  ],
  "precioridiculo": [
@@ -7259,48 +7280,6 @@
  "fallos": {},
  "grande_cola": [
   {
-   "clave": "chollofino-oferta-2026-12-05-589",
-   "fecha": "2026-12-05",
-   "hora": "13:04",
-   "metodo": "sendMessage",
-   "datos": {
-    "text": "🟢 <b>AMAZON</b>\n\n🔥 <b>Lavavajillas integrable Balay de 45 cm y 10 servicios</b>\n\n💶 <b>357,00 €</b>   <s>579,00 €</s>   −38 %\nLavavajillas estrecho y silencioso que se integra en el mueble, ideal para cocinas pequeñas. Más de 200 € de rebaja.\n\n👉 <a href=\"https://www.amazon.es/dp/B0GYX85K93?tag=chollofinotg-21\">Ver en Amazon</a>\n\nNº 589 en la web\n🏷️ <a href=\"https://chollofino.com/?d=tg\">Más chollos en chollofino.com</a>\n<i>#publi · Enlace de afiliado. Precio del 5/12, puede cambiar.</i>",
-    "parse_mode": "HTML",
-    "link_preview_options": {
-     "url": "https://www.amazon.es/dp/B0GYX85K93?tag=chollofinotg-21",
-     "prefer_large_media": true
-    }
-   }
-  },
-  {
-   "clave": "chollofino-oferta-2026-12-05-588",
-   "fecha": "2026-12-05",
-   "hora": "13:04",
-   "metodo": "sendMessage",
-   "datos": {
-    "text": "🟢 <b>AMAZON</b>\n\n🔥 <b>Depiladora eléctrica Braun Silk-épil 7</b>\n\n💶 <b>69,99 €</b>   <s>109,99 €</s>   −36 %\nDepiladora de Braun que quita el vello de raíz para olvidarse de la cuchilla durante semanas. Un regalo práctico, unos 40 € más barato.\n\n👉 <a href=\"https://www.amazon.es/dp/B0HC6M218P?tag=chollofinotg-21\">Ver en Amazon</a>\n\nNº 588 en la web\n🏷️ <a href=\"https://chollofino.com/?d=tg\">Más chollos en chollofino.com</a>\n<i>#publi · Enlace de afiliado. Precio del 5/12, puede cambiar.</i>",
-    "parse_mode": "HTML",
-    "link_preview_options": {
-     "url": "https://www.amazon.es/dp/B0HC6M218P?tag=chollofinotg-21",
-     "prefer_large_media": true
-    }
-   }
-  },
-  {
-   "clave": "chollofino-oferta-2026-12-05-587",
-   "fecha": "2026-12-05",
-   "hora": "13:04",
-   "metodo": "sendMessage",
-   "datos": {
-    "text": "🟢 <b>AMAZON</b>\n\n🔥 <b>Pack de 3 bóxers Calvin Klein Cotton Stretch</b>\n\n💶 <b>26,96 €</b>   <s>44,90 €</s>   −40 %\nLos bóxers clásicos de Calvin Klein con el logo en la cintura, de algodón elástico y muy cómodos. Un regalo seguro para Navidad, un 40 % más barato.\n\n👉 <a href=\"https://www.amazon.es/dp/B001BEAWXY?tag=chollofinotg-21\">Ver en Amazon</a>\n\nNº 587 en la web\n🏷️ <a href=\"https://chollofino.com/?d=tg\">Más chollos en chollofino.com</a>\n<i>#publi · Enlace de afiliado. Precio del 5/12, puede cambiar.</i>",
-    "parse_mode": "HTML",
-    "link_preview_options": {
-     "url": "https://www.amazon.es/dp/B001BEAWXY?tag=chollofinotg-21",
-     "prefer_large_media": true
-    }
-   }
-  },
-  {
    "clave": "precioridiculo-oferta-2026-12-05-645",
    "fecha": "2026-12-05",
    "hora": "13:04",
@@ -7322,6 +7301,48 @@
     "message_id": 540,
     "caption": "🟡 <b>ALIEXPRESS</b>\n📦 <i>Envío desde el extranjero: suele tardar más que Amazon. Si es para Reyes, pídelo cuanto antes.</i>\n\n🔥 <b>7 bolsas organizadoras para la maleta</b>\n\n💶 <b>≈7,50 €</b>   <s>≈24,99 €</s>   −70 %\nJuego de siete bolsas con malla para separar la ropa, la ropa interior, los zapatos, la ropa sucia y el neceser en la maleta.\n\n👉 <a href=\"https://elprecioridiculo.com/?d=tg#oferta-643\">Ver la oferta en la web</a>\n\nNº 643 en la web\n🛍️ <a href=\"https://elprecioridiculo.com\">Más chollos en elprecioridiculo.com</a>\n<i>#publi · La web usa enlaces de afiliado. Precio aproximado del 5/12 (pasado de dólares); el final, en AliExpress.</i>",
     "parse_mode": "HTML"
+   }
+  },
+  {
+   "clave": "chollofino-oferta-2026-12-05-586",
+   "fecha": "2026-12-05",
+   "hora": "13:14",
+   "metodo": "sendMessage",
+   "datos": {
+    "text": "🟢 <b>AMAZON</b>\n\n🔥 <b>Impresora multifunción Epson EcoTank ET-2922</b>\n\n💶 <b>199,99 €</b>   <s>249,99 €</s>   −20 %\nImpresora con depósitos de tinta recargables que imprime, copia y escanea por WiFi con un coste por página muy bajo. Pensada para casa y para estudiantes.\n\n👉 <a href=\"https://www.amazon.es/dp/B0GX1B795Q?tag=chollofinotg-21\">Ver en Amazon</a>\n\nNº 586 en la web\n🏷️ <a href=\"https://chollofino.com/?d=tg\">Más chollos en chollofino.com</a>\n<i>#publi · Enlace de afiliado. Precio del 5/12, puede cambiar.</i>",
+    "parse_mode": "HTML",
+    "link_preview_options": {
+     "url": "https://www.amazon.es/dp/B0GX1B795Q?tag=chollofinotg-21",
+     "prefer_large_media": true
+    }
+   }
+  },
+  {
+   "clave": "chollofino-oferta-2026-12-05-585",
+   "fecha": "2026-12-05",
+   "hora": "13:14",
+   "metodo": "sendMessage",
+   "datos": {
+    "text": "🟢 <b>AMAZON</b>\n\n🔥 <b>Olla a presión Tefal Secure 5 Neo de 8 litros</b>\n\n💶 <b>63,99 €</b>   <s>89,99 €</s>   −29 %\nOlla rápida grande con cierre seguro para hacer guisos, legumbres y caldos en mucho menos tiempo. Ideal para familias, casi un 30 % más barata.\n\n👉 <a href=\"https://www.amazon.es/dp/B0FR4X3S9Z?tag=chollofinotg-21\">Ver en Amazon</a>\n\nNº 585 en la web\n🏷️ <a href=\"https://chollofino.com/?d=tg\">Más chollos en chollofino.com</a>\n<i>#publi · Enlace de afiliado. Precio del 5/12, puede cambiar.</i>",
+    "parse_mode": "HTML",
+    "link_preview_options": {
+     "url": "https://www.amazon.es/dp/B0FR4X3S9Z?tag=chollofinotg-21",
+     "prefer_large_media": true
+    }
+   }
+  },
+  {
+   "clave": "chollofino-oferta-2026-12-05-584",
+   "fecha": "2026-12-05",
+   "hora": "13:14",
+   "metodo": "sendMessage",
+   "datos": {
+    "text": "🟢 <b>AMAZON</b>\n\n🔥 <b>Chaqueta Nike Park 26 Fall para hombre</b>\n\n💶 <b>54,71 €</b>   <s>109,99 €</s>   −50 %\nChaqueta deportiva de Nike para entrenar o salir con frío en otoño e invierno. A mitad de precio; el precio puede variar según la talla.\n\n👉 <a href=\"https://www.amazon.es/dp/B0F9PLC1C8?tag=chollofinotg-21\">Ver en Amazon</a>\n\nNº 584 en la web\n🏷️ <a href=\"https://chollofino.com/?d=tg\">Más chollos en chollofino.com</a>\n<i>#publi · Enlace de afiliado. Precio del 5/12, puede cambiar.</i>",
+    "parse_mode": "HTML",
+    "link_preview_options": {
+     "url": "https://www.amazon.es/dp/B0F9PLC1C8?tag=chollofinotg-21",
+     "prefer_large_media": true
+    }
    }
   }
  ],
@@ -7781,6 +7802,24 @@
    "fecha": "2026-12-05",
    "hora": "13:04",
    "message_id": 8433
+  },
+  {
+   "clave": "chollofino-oferta-2026-12-05-589",
+   "fecha": "2026-12-05",
+   "hora": "13:14",
+   "message_id": 8434
+  },
+  {
+   "clave": "chollofino-oferta-2026-12-05-588",
+   "fecha": "2026-12-05",
+   "hora": "13:14",
+   "message_id": 8435
+  },
+  {
+   "clave": "chollofino-oferta-2026-12-05-587",
+   "fecha": "2026-12-05",
+   "hora": "13:14",
+   "message_id": 8436
   }
  ]
 }
