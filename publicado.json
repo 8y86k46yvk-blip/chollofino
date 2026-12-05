@@ -7280,44 +7280,6 @@
  "fallos": {},
  "grande_cola": [
   {
-   "clave": "precioridiculo-oferta-2026-12-05-645",
-   "fecha": "2026-12-05",
-   "hora": "13:04",
-   "metodo": "copyMessage",
-   "datos": {
-    "from_chat_id": "@precioridiculo",
-    "message_id": 539,
-    "caption": "🟡 <b>ALIEXPRESS</b>\n📦 <i>Envío desde el extranjero: suele tardar más que Amazon. Si es para Reyes, pídelo cuanto antes.</i>\n\n🔥 <b>Diadema con corona de estrellas para fiestas</b>\n\n💶 <b>≈13,22 €</b>   <s>≈37,78 €</s>   −65 %\nDiadema con forma de corona de estrellas para disfraces, carnaval, Halloween o cualquier fiesta temática.\n\n👉 <a href=\"https://elprecioridiculo.com/?d=tg#oferta-645\">Ver la oferta en la web</a>\n\nNº 645 en la web\n🛍️ <a href=\"https://elprecioridiculo.com\">Más chollos en elprecioridiculo.com</a>\n<i>#publi · La web usa enlaces de afiliado. Precio aproximado del 5/12 (pasado de dólares); el final, en AliExpress.</i>",
-    "parse_mode": "HTML"
-   }
-  },
-  {
-   "clave": "precioridiculo-oferta-2026-12-05-643",
-   "fecha": "2026-12-05",
-   "hora": "13:04",
-   "metodo": "copyMessage",
-   "datos": {
-    "from_chat_id": "@precioridiculo",
-    "message_id": 540,
-    "caption": "🟡 <b>ALIEXPRESS</b>\n📦 <i>Envío desde el extranjero: suele tardar más que Amazon. Si es para Reyes, pídelo cuanto antes.</i>\n\n🔥 <b>7 bolsas organizadoras para la maleta</b>\n\n💶 <b>≈7,50 €</b>   <s>≈24,99 €</s>   −70 %\nJuego de siete bolsas con malla para separar la ropa, la ropa interior, los zapatos, la ropa sucia y el neceser en la maleta.\n\n👉 <a href=\"https://elprecioridiculo.com/?d=tg#oferta-643\">Ver la oferta en la web</a>\n\nNº 643 en la web\n🛍️ <a href=\"https://elprecioridiculo.com\">Más chollos en elprecioridiculo.com</a>\n<i>#publi · La web usa enlaces de afiliado. Precio aproximado del 5/12 (pasado de dólares); el final, en AliExpress.</i>",
-    "parse_mode": "HTML"
-   }
-  },
-  {
-   "clave": "chollofino-oferta-2026-12-05-586",
-   "fecha": "2026-12-05",
-   "hora": "13:14",
-   "metodo": "sendMessage",
-   "datos": {
-    "text": "🟢 <b>AMAZON</b>\n\n🔥 <b>Impresora multifunción Epson EcoTank ET-2922</b>\n\n💶 <b>199,99 €</b>   <s>249,99 €</s>   −20 %\nImpresora con depósitos de tinta recargables que imprime, copia y escanea por WiFi con un coste por página muy bajo. Pensada para casa y para estudiantes.\n\n👉 <a href=\"https://www.amazon.es/dp/B0GX1B795Q?tag=chollofinotg-21\">Ver en Amazon</a>\n\nNº 586 en la web\n🏷️ <a href=\"https://chollofino.com/?d=tg\">Más chollos en chollofino.com</a>\n<i>#publi · Enlace de afiliado. Precio del 5/12, puede cambiar.</i>",
-    "parse_mode": "HTML",
-    "link_preview_options": {
-     "url": "https://www.amazon.es/dp/B0GX1B795Q?tag=chollofinotg-21",
-     "prefer_large_media": true
-    }
-   }
-  },
-  {
    "clave": "chollofino-oferta-2026-12-05-585",
    "fecha": "2026-12-05",
    "hora": "13:14",
@@ -7820,6 +7782,24 @@
    "fecha": "2026-12-05",
    "hora": "13:14",
    "message_id": 8436
+  },
+  {
+   "clave": "precioridiculo-oferta-2026-12-05-645",
+   "fecha": "2026-12-05",
+   "hora": "13:24",
+   "message_id": 8437
+  },
+  {
+   "clave": "precioridiculo-oferta-2026-12-05-643",
+   "fecha": "2026-12-05",
+   "hora": "13:24",
+   "message_id": 8438
+  },
+  {
+   "clave": "chollofino-oferta-2026-12-05-586",
+   "fecha": "2026-12-05",
+   "hora": "13:24",
+   "message_id": 8439
   }
  ]
 }
