@@ -3627,6 +3627,34 @@
    "hora": "21:56",
    "message_id": 543,
    "asin": "B09DQ6CY4R"
+  },
+  {
+   "clave": "oferta-2026-12-05-590",
+   "fecha": "2026-12-05",
+   "hora": "13:04",
+   "message_id": 544,
+   "asin": "B0FV3R6NLQ"
+  },
+  {
+   "clave": "oferta-2026-12-05-589",
+   "fecha": "2026-12-05",
+   "hora": "13:04",
+   "message_id": 545,
+   "asin": "B0GYX85K93"
+  },
+  {
+   "clave": "oferta-2026-12-05-588",
+   "fecha": "2026-12-05",
+   "hora": "13:04",
+   "message_id": 546,
+   "asin": "B0HC6M218P"
+  },
+  {
+   "clave": "oferta-2026-12-05-587",
+   "fecha": "2026-12-05",
+   "hora": "13:04",
+   "message_id": 547,
+   "asin": "B001BEAWXY"
   }
  ],
  "precioridiculo": [
@@ -7206,19 +7234,93 @@
    "hora": "12:54",
    "message_id": 537,
    "producto_id": "1005012971029867"
+  },
+  {
+   "clave": "video-2026-12-05-pr-funda-modelo",
+   "fecha": "2026-12-05",
+   "hora": "13:04",
+   "message_id": 538
+  },
+  {
+   "clave": "oferta-2026-12-05-645",
+   "fecha": "2026-12-05",
+   "hora": "13:04",
+   "message_id": 539,
+   "producto_id": "1005012247823129"
+  },
+  {
+   "clave": "oferta-2026-12-05-643",
+   "fecha": "2026-12-05",
+   "hora": "13:04",
+   "message_id": 540,
+   "producto_id": "1005013725457176"
   }
  ],
  "fallos": {},
  "grande_cola": [
   {
-   "clave": "precioridiculo-oferta-2026-12-05-646",
+   "clave": "chollofino-oferta-2026-12-05-589",
    "fecha": "2026-12-05",
-   "hora": "12:54",
+   "hora": "13:04",
+   "metodo": "sendMessage",
+   "datos": {
+    "text": "🟢 <b>AMAZON</b>\n\n🔥 <b>Lavavajillas integrable Balay de 45 cm y 10 servicios</b>\n\n💶 <b>357,00 €</b>   <s>579,00 €</s>   −38 %\nLavavajillas estrecho y silencioso que se integra en el mueble, ideal para cocinas pequeñas. Más de 200 € de rebaja.\n\n👉 <a href=\"https://www.amazon.es/dp/B0GYX85K93?tag=chollofinotg-21\">Ver en Amazon</a>\n\nNº 589 en la web\n🏷️ <a href=\"https://chollofino.com/?d=tg\">Más chollos en chollofino.com</a>\n<i>#publi · Enlace de afiliado. Precio del 5/12, puede cambiar.</i>",
+    "parse_mode": "HTML",
+    "link_preview_options": {
+     "url": "https://www.amazon.es/dp/B0GYX85K93?tag=chollofinotg-21",
+     "prefer_large_media": true
+    }
+   }
+  },
+  {
+   "clave": "chollofino-oferta-2026-12-05-588",
+   "fecha": "2026-12-05",
+   "hora": "13:04",
+   "metodo": "sendMessage",
+   "datos": {
+    "text": "🟢 <b>AMAZON</b>\n\n🔥 <b>Depiladora eléctrica Braun Silk-épil 7</b>\n\n💶 <b>69,99 €</b>   <s>109,99 €</s>   −36 %\nDepiladora de Braun que quita el vello de raíz para olvidarse de la cuchilla durante semanas. Un regalo práctico, unos 40 € más barato.\n\n👉 <a href=\"https://www.amazon.es/dp/B0HC6M218P?tag=chollofinotg-21\">Ver en Amazon</a>\n\nNº 588 en la web\n🏷️ <a href=\"https://chollofino.com/?d=tg\">Más chollos en chollofino.com</a>\n<i>#publi · Enlace de afiliado. Precio del 5/12, puede cambiar.</i>",
+    "parse_mode": "HTML",
+    "link_preview_options": {
+     "url": "https://www.amazon.es/dp/B0HC6M218P?tag=chollofinotg-21",
+     "prefer_large_media": true
+    }
+   }
+  },
+  {
+   "clave": "chollofino-oferta-2026-12-05-587",
+   "fecha": "2026-12-05",
+   "hora": "13:04",
+   "metodo": "sendMessage",
+   "datos": {
+    "text": "🟢 <b>AMAZON</b>\n\n🔥 <b>Pack de 3 bóxers Calvin Klein Cotton Stretch</b>\n\n💶 <b>26,96 €</b>   <s>44,90 €</s>   −40 %\nLos bóxers clásicos de Calvin Klein con el logo en la cintura, de algodón elástico y muy cómodos. Un regalo seguro para Navidad, un 40 % más barato.\n\n👉 <a href=\"https://www.amazon.es/dp/B001BEAWXY?tag=chollofinotg-21\">Ver en Amazon</a>\n\nNº 587 en la web\n🏷️ <a href=\"https://chollofino.com/?d=tg\">Más chollos en chollofino.com</a>\n<i>#publi · Enlace de afiliado. Precio del 5/12, puede cambiar.</i>",
+    "parse_mode": "HTML",
+    "link_preview_options": {
+     "url": "https://www.amazon.es/dp/B001BEAWXY?tag=chollofinotg-21",
+     "prefer_large_media": true
+    }
+   }
+  },
+  {
+   "clave": "precioridiculo-oferta-2026-12-05-645",
+   "fecha": "2026-12-05",
+   "hora": "13:04",
    "metodo": "copyMessage",
    "datos": {
     "from_chat_id": "@precioridiculo",
-    "message_id": 537,
-    "caption": "🟡 <b>ALIEXPRESS</b>\n📦 <i>Envío desde el extranjero: suele tardar más que Amazon. Si es para Reyes, pídelo cuanto antes.</i>\n\n🔥 <b>Portavasos de pinza para el reposabrazos del sofá</b>\n\n💶 <b>≈11,87 €</b>   <s>≈23,74 €</s>   −50 %\nSoporte que se engancha al brazo del sofá para dejar la taza o el vaso a mano sin tener que buscar una mesa.\n\n👉 <a href=\"https://elprecioridiculo.com/?d=tg#oferta-646\">Ver la oferta en la web</a>\n\nNº 646 en la web\n🛍️ <a href=\"https://elprecioridiculo.com\">Más chollos en elprecioridiculo.com</a>\n<i>#publi · La web usa enlaces de afiliado. Precio aproximado del 5/12 (pasado de dólares); el final, en AliExpress.</i>",
+    "message_id": 539,
+    "caption": "🟡 <b>ALIEXPRESS</b>\n📦 <i>Envío desde el extranjero: suele tardar más que Amazon. Si es para Reyes, pídelo cuanto antes.</i>\n\n🔥 <b>Diadema con corona de estrellas para fiestas</b>\n\n💶 <b>≈13,22 €</b>   <s>≈37,78 €</s>   −65 %\nDiadema con forma de corona de estrellas para disfraces, carnaval, Halloween o cualquier fiesta temática.\n\n👉 <a href=\"https://elprecioridiculo.com/?d=tg#oferta-645\">Ver la oferta en la web</a>\n\nNº 645 en la web\n🛍️ <a href=\"https://elprecioridiculo.com\">Más chollos en elprecioridiculo.com</a>\n<i>#publi · La web usa enlaces de afiliado. Precio aproximado del 5/12 (pasado de dólares); el final, en AliExpress.</i>",
+    "parse_mode": "HTML"
+   }
+  },
+  {
+   "clave": "precioridiculo-oferta-2026-12-05-643",
+   "fecha": "2026-12-05",
+   "hora": "13:04",
+   "metodo": "copyMessage",
+   "datos": {
+    "from_chat_id": "@precioridiculo",
+    "message_id": 540,
+    "caption": "🟡 <b>ALIEXPRESS</b>\n📦 <i>Envío desde el extranjero: suele tardar más que Amazon. Si es para Reyes, pídelo cuanto antes.</i>\n\n🔥 <b>7 bolsas organizadoras para la maleta</b>\n\n💶 <b>≈7,50 €</b>   <s>≈24,99 €</s>   −70 %\nJuego de siete bolsas con malla para separar la ropa, la ropa interior, los zapatos, la ropa sucia y el neceser en la maleta.\n\n👉 <a href=\"https://elprecioridiculo.com/?d=tg#oferta-643\">Ver la oferta en la web</a>\n\nNº 643 en la web\n🛍️ <a href=\"https://elprecioridiculo.com\">Más chollos en elprecioridiculo.com</a>\n<i>#publi · La web usa enlaces de afiliado. Precio aproximado del 5/12 (pasado de dólares); el final, en AliExpress.</i>",
     "parse_mode": "HTML"
    }
   }
@@ -7661,6 +7763,24 @@
    "fecha": "2026-12-05",
    "hora": "12:54",
    "message_id": 8430
+  },
+  {
+   "clave": "precioridiculo-oferta-2026-12-05-646",
+   "fecha": "2026-12-05",
+   "hora": "13:04",
+   "message_id": 8431
+  },
+  {
+   "clave": "precioridiculo-video-2026-12-05-pr-funda-modelo",
+   "fecha": "2026-12-05",
+   "hora": "13:04",
+   "message_id": 8432
+  },
+  {
+   "clave": "chollofino-oferta-2026-12-05-590",
+   "fecha": "2026-12-05",
+   "hora": "13:04",
+   "message_id": 8433
   }
  ]
 }
