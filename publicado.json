@@ -7540,20 +7540,7 @@
   }
  ],
  "fallos": {},
- "grande_cola": [
-  {
-   "clave": "precioridiculo-regalo-2026-12-05",
-   "fecha": "2026-12-05",
-   "hora": "19:47",
-   "metodo": "copyMessage",
-   "datos": {
-    "from_chat_id": "@precioridiculo",
-    "message_id": 558,
-    "caption": "🟡 <b>ALIEXPRESS</b>\n📦 <i>Envío desde el extranjero: suele tardar más que Amazon. Si es para Reyes, pídelo cuanto antes.</i>\n\n🎁 <b>REGALO DEL DÍA</b> · a precio ridículo\n\n<b>5 pulseras de cadena doradas con flores de strass</b>\n\n💶 <b>≈1,93 €</b>   <s>≈7,78 €</s>   −75 %\nJuego de cinco pulseras de cadena en color dorado con colgantes de flor y brillantes, para llevar juntas o por separado.\n\n👉 <a href=\"https://elprecioridiculo.com/?d=tg#oferta-623\">Ver la oferta en la web</a>\n\n🎄 <a href=\"https://elprecioridiculo.com/regalos-navidad/?d=tg\">Más regalos por presupuesto</a>\n📦 Viene de fuera y tarda: si es para Reyes, pídelo cuanto antes.\n\n🛍️ <a href=\"https://elprecioridiculo.com\">Más chollos en elprecioridiculo.com</a>\n<i>#publi · La web usa enlaces de afiliado. Precio aproximado del 5/12 (pasado de dólares); el final, en AliExpress.</i>",
-    "parse_mode": "HTML"
-   }
-  }
- ],
+ "grande_cola": [],
  "grande": [
   {
    "clave": "chollofino-oferta-2026-12-03-504",
@@ -8280,6 +8267,12 @@
    "fecha": "2026-12-05",
    "hora": "19:47",
    "message_id": 8478
+  },
+  {
+   "clave": "precioridiculo-regalo-2026-12-05",
+   "fecha": "2026-12-05",
+   "hora": "19:57",
+   "message_id": 8479
   }
  ]
 }
