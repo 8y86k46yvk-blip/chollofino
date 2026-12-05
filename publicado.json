@@ -7178,10 +7178,51 @@
    "hora": "21:56",
    "message_id": 533,
    "producto_id": "1005013572833535"
+  },
+  {
+   "clave": "oferta-2026-12-05-649",
+   "fecha": "2026-12-05",
+   "hora": "12:54",
+   "message_id": 534,
+   "producto_id": "1005013709258029"
+  },
+  {
+   "clave": "oferta-2026-12-05-648",
+   "fecha": "2026-12-05",
+   "hora": "12:54",
+   "message_id": 535,
+   "producto_id": "1005013630701646"
+  },
+  {
+   "clave": "oferta-2026-12-05-647",
+   "fecha": "2026-12-05",
+   "hora": "12:54",
+   "message_id": 536,
+   "producto_id": "1005013726547695"
+  },
+  {
+   "clave": "oferta-2026-12-05-646",
+   "fecha": "2026-12-05",
+   "hora": "12:54",
+   "message_id": 537,
+   "producto_id": "1005012971029867"
   }
  ],
  "fallos": {},
- "grande_cola": [],
+ "grande_cola": [
+  {
+   "clave": "precioridiculo-oferta-2026-12-05-646",
+   "fecha": "2026-12-05",
+   "hora": "12:54",
+   "metodo": "copyMessage",
+   "datos": {
+    "from_chat_id": "@precioridiculo",
+    "message_id": 537,
+    "caption": "🟡 <b>ALIEXPRESS</b>\n📦 <i>Envío desde el extranjero: suele tardar más que Amazon. Si es para Reyes, pídelo cuanto antes.</i>\n\n🔥 <b>Portavasos de pinza para el reposabrazos del sofá</b>\n\n💶 <b>≈11,87 €</b>   <s>≈23,74 €</s>   −50 %\nSoporte que se engancha al brazo del sofá para dejar la taza o el vaso a mano sin tener que buscar una mesa.\n\n👉 <a href=\"https://elprecioridiculo.com/?d=tg#oferta-646\">Ver la oferta en la web</a>\n\nNº 646 en la web\n🛍️ <a href=\"https://elprecioridiculo.com\">Más chollos en elprecioridiculo.com</a>\n<i>#publi · La web usa enlaces de afiliado. Precio aproximado del 5/12 (pasado de dólares); el final, en AliExpress.</i>",
+    "parse_mode": "HTML"
+   }
+  }
+ ],
  "grande": [
   {
    "clave": "chollofino-oferta-2026-12-03-504",
@@ -7602,6 +7643,24 @@
    "fecha": "2026-12-04",
    "hora": "21:56",
    "message_id": 8427
+  },
+  {
+   "clave": "precioridiculo-oferta-2026-12-05-649",
+   "fecha": "2026-12-05",
+   "hora": "12:54",
+   "message_id": 8428
+  },
+  {
+   "clave": "precioridiculo-oferta-2026-12-05-648",
+   "fecha": "2026-12-05",
+   "hora": "12:54",
+   "message_id": 8429
+  },
+  {
+   "clave": "precioridiculo-oferta-2026-12-05-647",
+   "fecha": "2026-12-05",
+   "hora": "12:54",
+   "message_id": 8430
   }
  ]
 }
