@@ -3787,6 +3787,12 @@
    "hora": "18:57",
    "message_id": 566,
    "asin": "B07M69276N"
+  },
+  {
+   "clave": "video-2026-12-05-cf-duelo-lefant-m330",
+   "fecha": "2026-12-05",
+   "hora": "19:07",
+   "message_id": 567
   }
  ],
  "precioridiculo": [
@@ -7483,6 +7489,12 @@
    "hora": "18:57",
    "message_id": 554,
    "producto_id": "1005013721451153"
+  },
+  {
+   "clave": "video-2026-12-05-pr-pulseras-flores",
+   "fecha": "2026-12-05",
+   "hora": "19:07",
+   "message_id": 555
   }
  ],
  "fallos": {},
@@ -8171,6 +8183,18 @@
    "fecha": "2026-12-05",
    "hora": "18:57",
    "message_id": 8471
+  },
+  {
+   "clave": "chollofino-video-2026-12-05-cf-duelo-lefant-m330",
+   "fecha": "2026-12-05",
+   "hora": "19:07",
+   "message_id": 8472
+  },
+  {
+   "clave": "precioridiculo-video-2026-12-05-pr-pulseras-flores",
+   "fecha": "2026-12-05",
+   "hora": "19:07",
+   "message_id": 8473
   }
  ]
 }
