@@ -7292,20 +7292,7 @@
   }
  ],
  "fallos": {},
- "grande_cola": [
-  {
-   "clave": "precioridiculo-oferta-2026-12-05-642",
-   "fecha": "2026-12-05",
-   "hora": "13:34",
-   "metodo": "copyMessage",
-   "datos": {
-    "from_chat_id": "@precioridiculo",
-    "message_id": 541,
-    "caption": "🟡 <b>ALIEXPRESS</b>\n📦 <i>Envío desde el extranjero: suele tardar más que Amazon. Si es para Reyes, pídelo cuanto antes.</i>\n\n🔥 <b>Despertador digital USB con luz y temperatura</b>\n\n💶 <b>≈9,20 €</b>   <s>≈14,84 €</s>   −38 %\nReloj de mesa LED que se alimenta por USB, con dos alarmas, luz ambiental blanca, temperatura y tres niveles de brillo.\n\n👉 <a href=\"https://elprecioridiculo.com/?d=tg#oferta-642\">Ver la oferta en la web</a>\n\nNº 642 en la web\n🛍️ <a href=\"https://elprecioridiculo.com\">Más chollos en elprecioridiculo.com</a>\n<i>#publi · La web usa enlaces de afiliado. Precio aproximado del 5/12 (pasado de dólares); el final, en AliExpress.</i>",
-    "parse_mode": "HTML"
-   }
-  }
- ],
+ "grande_cola": [],
  "grande": [
   {
    "clave": "chollofino-oferta-2026-12-03-504",
@@ -7816,6 +7803,12 @@
    "fecha": "2026-12-05",
    "hora": "13:34",
    "message_id": 8442
+  },
+  {
+   "clave": "precioridiculo-oferta-2026-12-05-642",
+   "fecha": "2026-12-05",
+   "hora": "13:44",
+   "message_id": 8443
   }
  ]
 }
