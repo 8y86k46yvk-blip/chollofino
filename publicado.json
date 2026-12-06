@@ -7896,6 +7896,12 @@
    "hora": "18:57",
    "message_id": 582,
    "producto_id": "1005013609410088"
+  },
+  {
+   "clave": "video-2026-12-06-pr-atril-acrilico",
+   "fecha": "2026-12-06",
+   "hora": "19:07",
+   "message_id": 583
   }
  ],
  "fallos": {
@@ -8947,6 +8953,12 @@
    "fecha": "2026-12-06",
    "hora": "18:57",
    "message_id": 8531
+  },
+  {
+   "clave": "precioridiculo-video-2026-12-06-pr-atril-acrilico",
+   "fecha": "2026-12-06",
+   "hora": "19:07",
+   "message_id": 8532
   }
  ]
 }
