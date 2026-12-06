@@ -3897,6 +3897,13 @@
    "hora": "12:34",
    "message_id": 582,
    "asin": "B0BJVRCTHB"
+  },
+  {
+   "clave": "oferta-2026-12-06-612",
+   "fecha": "2026-12-06",
+   "hora": "13:04",
+   "message_id": 583,
+   "asin": "B08XZ7CVCJ"
   }
  ],
  "precioridiculo": [
@@ -7690,6 +7697,12 @@
    "hora": "12:54",
    "message_id": 568,
    "producto_id": "1005013706961865"
+  },
+  {
+   "clave": "video-2026-12-06-pr-cargador-ce",
+   "fecha": "2026-12-06",
+   "hora": "13:04",
+   "message_id": 569
   }
  ],
  "fallos": {
@@ -8560,6 +8573,18 @@
    "fecha": "2026-12-06",
    "hora": "12:54",
    "message_id": 8501
+  },
+  {
+   "clave": "precioridiculo-video-2026-12-06-pr-cargador-ce",
+   "fecha": "2026-12-06",
+   "hora": "13:04",
+   "message_id": 8502
+  },
+  {
+   "clave": "chollofino-oferta-2026-12-06-612",
+   "fecha": "2026-12-06",
+   "hora": "13:04",
+   "message_id": 8503
   }
  ]
 }
