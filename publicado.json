@@ -3973,6 +3973,19 @@
    "hora": "17:16",
    "message_id": 593,
    "asin": "B0CLR12V59"
+  },
+  {
+   "clave": "video-2026-12-06-cf-concurso-sennheiser-sport",
+   "fecha": "2026-12-06",
+   "hora": "17:36",
+   "message_id": 594
+  },
+  {
+   "clave": "oferta-2026-12-06-601",
+   "fecha": "2026-12-06",
+   "hora": "17:36",
+   "message_id": 595,
+   "asin": "B0B4Y639SN"
   }
  ],
  "precioridiculo": [
@@ -8844,6 +8857,18 @@
    "fecha": "2026-12-06",
    "hora": "17:26",
    "message_id": 8523
+  },
+  {
+   "clave": "chollofino-video-2026-12-06-cf-concurso-sennheiser-sport",
+   "fecha": "2026-12-06",
+   "hora": "17:36",
+   "message_id": 8524
+  },
+  {
+   "clave": "chollofino-oferta-2026-12-06-601",
+   "fecha": "2026-12-06",
+   "hora": "17:36",
+   "message_id": 8525
   }
  ]
 }
