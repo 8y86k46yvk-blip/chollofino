@@ -1,38 +1,6 @@
 {
  "piezas": [
   {
-   "id": "2026-11-28-cf-dia-crema-cuello-medicube",
-   "fecha": "2026-11-28",
-   "hora": "13:30",
-   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-11-28-cf-dia-crema-cuello-medicube.mp4",
-   "titulo": "¿Te cuidas el cuello? ¿Por menos de 20 €?",
-   "numeros": [
-    387
-   ]
-  },
-  {
-   "id": "2026-11-28-cf-tarde-echo-show-8",
-   "fecha": "2026-11-28",
-   "hora": "17:30",
-   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-11-28-cf-tarde-echo-show-8.mp4",
-   "titulo": "¿Cuánto crees que cuesta esta pantalla con Alexa?",
-   "numeros": [
-    384
-   ]
-  },
-  {
-   "id": "2026-11-28-cf-top3",
-   "fecha": "2026-11-28",
-   "hora": "20:30",
-   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-11-28-cf-top3.mp4",
-   "titulo": "¿Buscas regalo? 3 chollos por menos de 20 €",
-   "numeros": [
-    385,
-    363,
-    372
-   ]
-  },
-  {
    "id": "2026-11-29-cf-dia-ninja-crispi",
    "fecha": "2026-11-29",
    "hora": "13:30",
@@ -254,6 +222,38 @@
     572,
     561,
     570
+   ]
+  },
+  {
+   "id": "2026-12-06-cf-lovale-roomba-105-combo",
+   "fecha": "2026-12-06",
+   "hora": "13:30",
+   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-12-06-cf-lovale-roomba-105-combo.mp4",
+   "titulo": "¿A ti también te toca fregar cada día?",
+   "numeros": [
+    615
+   ]
+  },
+  {
+   "id": "2026-12-06-cf-concurso-sennheiser-sport",
+   "fecha": "2026-12-06",
+   "hora": "17:30",
+   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-12-06-cf-concurso-sennheiser-sport.mp4",
+   "titulo": "Si corres con música, ¿cuánto pagarías por estos Sennheiser?",
+   "numeros": [
+    620
+   ]
+  },
+  {
+   "id": "2026-12-06-cf-podio",
+   "fecha": "2026-12-06",
+   "hora": "20:30",
+   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-12-06-cf-podio.mp4",
+   "titulo": "¿Te falta un regalo? ¿Quién gana hoy el oro?",
+   "numeros": [
+    616,
+    613,
+    601
    ]
   }
  ]
