@@ -7814,6 +7814,12 @@
    "hora": "16:26",
    "message_id": 576,
    "producto_id": "1005013213712658"
+  },
+  {
+   "clave": "video-2026-12-06-pr-hamaca-pies-avion",
+   "fecha": "2026-12-06",
+   "hora": "16:36",
+   "message_id": 577
   }
  ],
  "fallos": {
@@ -8792,6 +8798,12 @@
    "fecha": "2026-12-06",
    "hora": "16:26",
    "message_id": 8519
+  },
+  {
+   "clave": "precioridiculo-video-2026-12-06-pr-hamaca-pies-avion",
+   "fecha": "2026-12-06",
+   "hora": "16:36",
+   "message_id": 8520
   }
  ]
 }
