@@ -3911,6 +3911,12 @@
    "hora": "13:25",
    "message_id": 584,
    "asin": "B0FVXFXDL6"
+  },
+  {
+   "clave": "video-2026-12-06-cf-lovale-roomba-105-combo",
+   "fecha": "2026-12-06",
+   "hora": "13:35",
+   "message_id": 585
   }
  ],
  "precioridiculo": [
@@ -8611,6 +8617,12 @@
    "fecha": "2026-12-06",
    "hora": "13:25",
    "message_id": 8505
+  },
+  {
+   "clave": "chollofino-video-2026-12-06-cf-lovale-roomba-105-combo",
+   "fecha": "2026-12-06",
+   "hora": "13:35",
+   "message_id": 8506
   }
  ]
 }
