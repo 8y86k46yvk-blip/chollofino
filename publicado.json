@@ -7664,7 +7664,9 @@
    "producto_id": "1005013571603862"
   }
  ],
- "fallos": {},
+ "fallos": {
+  "chollofino:oferta-2026-12-06-614": 1
+ },
  "grande_cola": [],
  "grande": [
   {
