@@ -3966,6 +3966,13 @@
    "hora": "16:26",
    "message_id": 592,
    "asin": "B09Q16HQB5"
+  },
+  {
+   "clave": "oferta-2026-12-06-602",
+   "fecha": "2026-12-06",
+   "hora": "17:16",
+   "message_id": 593,
+   "asin": "B0CLR12V59"
   }
  ],
  "precioridiculo": [
@@ -7831,7 +7838,7 @@
  ],
  "fallos": {
   "chollofino:oferta-2026-12-06-614": 1,
-  "chollofino:oferta-2026-12-06-603": 2
+  "chollofino:oferta-2026-12-06-603": 3
  },
  "grande_cola": [],
  "grande": [
@@ -8818,6 +8825,12 @@
    "fecha": "2026-12-06",
    "hora": "16:56",
    "message_id": 8521
+  },
+  {
+   "clave": "chollofino-oferta-2026-12-06-602",
+   "fecha": "2026-12-06",
+   "hora": "17:16",
+   "message_id": 8522
   }
  ]
 }
