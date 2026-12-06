@@ -7820,10 +7820,18 @@
    "fecha": "2026-12-06",
    "hora": "16:36",
    "message_id": 577
+  },
+  {
+   "clave": "oferta-2026-12-06-664",
+   "fecha": "2026-12-06",
+   "hora": "16:56",
+   "message_id": 578,
+   "producto_id": "1005012756591316"
   }
  ],
  "fallos": {
-  "chollofino:oferta-2026-12-06-614": 1
+  "chollofino:oferta-2026-12-06-614": 1,
+  "chollofino:oferta-2026-12-06-603": 1
  },
  "grande_cola": [],
  "grande": [
@@ -8804,6 +8812,12 @@
    "fecha": "2026-12-06",
    "hora": "16:36",
    "message_id": 8520
+  },
+  {
+   "clave": "precioridiculo-oferta-2026-12-06-664",
+   "fecha": "2026-12-06",
+   "hora": "16:56",
+   "message_id": 8521
   }
  ]
 }
