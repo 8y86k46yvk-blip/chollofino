@@ -8186,6 +8186,12 @@
    "hora": "16:22",
    "message_id": 603,
    "producto_id": "1005013735662262"
+  },
+  {
+   "clave": "video-2026-12-07-pr-camiseta-navidad",
+   "fecha": "2026-12-07",
+   "hora": "16:32",
+   "message_id": 604
   }
  ],
  "fallos": {
@@ -9494,6 +9500,12 @@
    "fecha": "2026-12-07",
    "hora": "16:22",
    "message_id": 8574
+  },
+  {
+   "clave": "precioridiculo-video-2026-12-07-pr-camiseta-navidad",
+   "fecha": "2026-12-07",
+   "hora": "16:32",
+   "message_id": 8575
   }
  ]
 }
