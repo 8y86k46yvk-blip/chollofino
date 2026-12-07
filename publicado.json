@@ -4104,6 +4104,19 @@
    "hora": "13:00",
    "message_id": 612,
    "asin": "B0F944PXKK"
+  },
+  {
+   "clave": "video-2026-12-07-cf-duelo-polar-grit-x-pro",
+   "fecha": "2026-12-07",
+   "hora": "13:30",
+   "message_id": 613
+  },
+  {
+   "clave": "oferta-2026-12-07-639",
+   "fecha": "2026-12-07",
+   "hora": "13:30",
+   "message_id": 614,
+   "asin": "B08DHQCGH9"
   }
  ],
  "precioridiculo": [
@@ -9311,6 +9324,18 @@
    "fecha": "2026-12-07",
    "hora": "13:10",
    "message_id": 8560
+  },
+  {
+   "clave": "chollofino-video-2026-12-07-cf-duelo-polar-grit-x-pro",
+   "fecha": "2026-12-07",
+   "hora": "13:30",
+   "message_id": 8561
+  },
+  {
+   "clave": "chollofino-oferta-2026-12-07-639",
+   "fecha": "2026-12-07",
+   "hora": "13:30",
+   "message_id": 8562
   }
  ]
 }
