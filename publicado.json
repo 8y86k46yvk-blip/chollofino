@@ -4166,6 +4166,12 @@
    "hora": "17:12",
    "message_id": 621,
    "asin": "B0B9RQB3NQ"
+  },
+  {
+   "clave": "video-2026-12-07-cf-concurso-smoby-baby-care",
+   "fecha": "2026-12-07",
+   "hora": "17:33",
+   "message_id": 622
   }
  ],
  "precioridiculo": [
@@ -9559,6 +9565,12 @@
    "fecha": "2026-12-07",
    "hora": "17:23",
    "message_id": 8579
+  },
+  {
+   "clave": "chollofino-video-2026-12-07-cf-concurso-smoby-baby-care",
+   "fecha": "2026-12-07",
+   "hora": "17:33",
+   "message_id": 8580
   }
  ]
 }
