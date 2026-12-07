@@ -4193,6 +4193,13 @@
    "hora": "18:43",
    "message_id": 625,
    "asin": "B0F7RM7JNY"
+  },
+  {
+   "clave": "oferta-2026-12-07-626",
+   "fecha": "2026-12-07",
+   "hora": "19:14",
+   "message_id": 626,
+   "asin": "B077YNHBSL"
   }
  ],
  "precioridiculo": [
@@ -8274,6 +8281,13 @@
    "fecha": "2026-12-07",
    "hora": "19:03",
    "message_id": 610
+  },
+  {
+   "clave": "oferta-2026-12-07-685",
+   "fecha": "2026-12-07",
+   "hora": "19:14",
+   "message_id": 611,
+   "producto_id": "1005012566232955"
   }
  ],
  "fallos": {
@@ -8282,20 +8296,7 @@
   "grande:precioridiculo-oferta-2026-12-07-689": 1,
   "grande:precioridiculo-video-2026-12-07-pr-taza-temperatura": 1
  },
- "grande_cola": [
-  {
-   "clave": "precioridiculo-video-2026-12-07-pr-taza-temperatura",
-   "fecha": "2026-12-07",
-   "hora": "19:03",
-   "metodo": "copyMessage",
-   "datos": {
-    "from_chat_id": "@precioridiculo",
-    "message_id": 610,
-    "caption": "🟡 <b>ALIEXPRESS</b>\n📦 <i>Envío desde el extranjero: suele tardar más que Amazon. Si es para Reyes, pídelo cuanto antes.</i>\n\n🎬 <b>¿Taza con termómetro por menos de treinta euros?</b>\n\nTaza térmica de acero inoxidable con una pantalla que te dice la temperatura de la bebida. Buena idea para regalar.\n\n🔥 <b>Taza térmica de acero con pantalla de temperatura</b>\n💶 <b>≈3,70 €</b>   <s>≈10,67 €</s>   −65 %\n👉 <a href=\"https://elprecioridiculo.com/?d=tg#oferta-701\">Ver la oferta en la web</a> · Nº 701\n\n🛍️ <a href=\"https://elprecioridiculo.com\">Más chollos en elprecioridiculo.com</a>\n<i>#publi · La web usa enlaces de afiliado. Precio aproximado del 7/12 (pasado de dólares); el final, en AliExpress.</i>",
-    "parse_mode": "HTML"
-   }
-  }
- ],
+ "grande_cola": [],
  "grande": [
   {
    "clave": "chollofino-oferta-2026-12-03-504",
@@ -9670,6 +9671,24 @@
    "fecha": "2026-12-07",
    "hora": "18:43",
    "message_id": 8586
+  },
+  {
+   "clave": "precioridiculo-video-2026-12-07-pr-taza-temperatura",
+   "fecha": "2026-12-07",
+   "hora": "19:14",
+   "message_id": 8587
+  },
+  {
+   "clave": "chollofino-oferta-2026-12-07-626",
+   "fecha": "2026-12-07",
+   "hora": "19:14",
+   "message_id": 8588
+  },
+  {
+   "clave": "precioridiculo-oferta-2026-12-07-685",
+   "fecha": "2026-12-07",
+   "hora": "19:14",
+   "message_id": 8589
   }
  ]
 }
