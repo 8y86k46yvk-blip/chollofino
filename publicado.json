@@ -4221,6 +4221,12 @@
    "hora": "20:24",
    "message_id": 629,
    "asin": "B00DMAWP94"
+  },
+  {
+   "clave": "video-2026-12-07-cf-podio",
+   "fecha": "2026-12-07",
+   "hora": "20:34",
+   "message_id": 630
   }
  ],
  "precioridiculo": [
@@ -8336,7 +8342,8 @@
   "grande:chollofino-oferta-2026-12-07-632": 1,
   "grande:precioridiculo-oferta-2026-12-07-691": 1,
   "grande:precioridiculo-oferta-2026-12-07-689": 1,
-  "grande:precioridiculo-video-2026-12-07-pr-taza-temperatura": 1
+  "grande:precioridiculo-video-2026-12-07-pr-taza-temperatura": 1,
+  "precioridiculo:oferta-2026-12-07-681": 1
  },
  "grande_cola": [],
  "grande": [
@@ -9767,6 +9774,12 @@
    "fecha": "2026-12-07",
    "hora": "20:24",
    "message_id": 8595
+  },
+  {
+   "clave": "chollofino-video-2026-12-07-cf-podio",
+   "fecha": "2026-12-07",
+   "hora": "20:34",
+   "message_id": 8596
   }
  ]
 }
