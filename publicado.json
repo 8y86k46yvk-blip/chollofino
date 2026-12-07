@@ -4145,6 +4145,13 @@
    "hora": "15:41",
    "message_id": 618,
    "asin": "B0F9X85T5C"
+  },
+  {
+   "clave": "oferta-2026-12-07-632",
+   "fecha": "2026-12-07",
+   "hora": "16:12",
+   "message_id": 619,
+   "asin": "B079GXT43N"
   }
  ],
  "precioridiculo": [
@@ -8174,8 +8181,23 @@
    "producto_id": "1005013728955380"
   }
  ],
- "fallos": {},
- "grande_cola": [],
+ "fallos": {
+  "grande:chollofino-oferta-2026-12-07-632": 1
+ },
+ "grande_cola": [
+  {
+   "clave": "chollofino-oferta-2026-12-07-632",
+   "fecha": "2026-12-07",
+   "hora": "16:12",
+   "metodo": "copyMessage",
+   "datos": {
+    "from_chat_id": "@chollofino",
+    "message_id": 619,
+    "caption": "🟢 <b>AMAZON</b>\n\n🔥 <b>Zapatillas Converse para mujer</b>\n\n💶 <b>44,53 €</b>   <s>89,90 €</s>   −50 %\nLas zapatillas clásicas de Converse que combinan con todo, del vaquero al vestido. A mitad de precio; el precio puede variar según la talla.\n\n👉 <a href=\"https://www.amazon.es/dp/B079GXT43N?tag=chollofinotg-21\">Ver en Amazon</a>\n\nNº 632 en la web\n🏷️ <a href=\"https://chollofino.com/?d=tg\">Más chollos en chollofino.com</a>\n<i>#publi · Enlace de afiliado. Precio del 7/12, puede cambiar.</i>",
+    "parse_mode": "HTML"
+   }
+  }
+ ],
  "grande": [
   {
    "clave": "chollofino-oferta-2026-12-03-504",
