@@ -8008,10 +8008,7 @@
    "producto_id": "1005010553366192"
   }
  ],
- "fallos": {
-  "chollofino:oferta-2026-12-06-614": 1,
-  "chollofino:oferta-2026-12-06-603": 3
- },
+ "fallos": {},
  "grande_cola": [],
  "grande": [
   {
