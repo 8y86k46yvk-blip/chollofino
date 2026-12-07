@@ -8268,14 +8268,34 @@
    "hora": "18:43",
    "message_id": 609,
    "producto_id": "1005008041400803"
+  },
+  {
+   "clave": "video-2026-12-07-pr-taza-temperatura",
+   "fecha": "2026-12-07",
+   "hora": "19:03",
+   "message_id": 610
   }
  ],
  "fallos": {
   "grande:chollofino-oferta-2026-12-07-632": 1,
   "grande:precioridiculo-oferta-2026-12-07-691": 1,
-  "grande:precioridiculo-oferta-2026-12-07-689": 1
+  "grande:precioridiculo-oferta-2026-12-07-689": 1,
+  "grande:precioridiculo-video-2026-12-07-pr-taza-temperatura": 1
  },
- "grande_cola": [],
+ "grande_cola": [
+  {
+   "clave": "precioridiculo-video-2026-12-07-pr-taza-temperatura",
+   "fecha": "2026-12-07",
+   "hora": "19:03",
+   "metodo": "copyMessage",
+   "datos": {
+    "from_chat_id": "@precioridiculo",
+    "message_id": 610,
+    "caption": "🟡 <b>ALIEXPRESS</b>\n📦 <i>Envío desde el extranjero: suele tardar más que Amazon. Si es para Reyes, pídelo cuanto antes.</i>\n\n🎬 <b>¿Taza con termómetro por menos de treinta euros?</b>\n\nTaza térmica de acero inoxidable con una pantalla que te dice la temperatura de la bebida. Buena idea para regalar.\n\n🔥 <b>Taza térmica de acero con pantalla de temperatura</b>\n💶 <b>≈3,70 €</b>   <s>≈10,67 €</s>   −65 %\n👉 <a href=\"https://elprecioridiculo.com/?d=tg#oferta-701\">Ver la oferta en la web</a> · Nº 701\n\n🛍️ <a href=\"https://elprecioridiculo.com\">Más chollos en elprecioridiculo.com</a>\n<i>#publi · La web usa enlaces de afiliado. Precio aproximado del 7/12 (pasado de dólares); el final, en AliExpress.</i>",
+    "parse_mode": "HTML"
+   }
+  }
+ ],
  "grande": [
   {
    "clave": "chollofino-oferta-2026-12-03-504",
