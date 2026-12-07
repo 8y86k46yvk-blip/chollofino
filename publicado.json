@@ -4097,6 +4097,13 @@
    "hora": "12:30",
    "message_id": 611,
    "asin": "B0FNWCYLZN"
+  },
+  {
+   "clave": "oferta-2026-12-07-640",
+   "fecha": "2026-12-07",
+   "hora": "13:00",
+   "message_id": 612,
+   "asin": "B0F944PXKK"
   }
  ],
  "precioridiculo": [
@@ -8069,6 +8076,12 @@
    "hora": "12:50",
    "message_id": 594,
    "producto_id": "1005012534289985"
+  },
+  {
+   "clave": "video-2026-12-07-pr-cosmetica-ingredientes",
+   "fecha": "2026-12-07",
+   "hora": "13:00",
+   "message_id": 595
   }
  ],
  "fallos": {},
@@ -9273,6 +9286,18 @@
    "fecha": "2026-12-07",
    "hora": "12:50",
    "message_id": 8557
+  },
+  {
+   "clave": "precioridiculo-video-2026-12-07-pr-cosmetica-ingredientes",
+   "fecha": "2026-12-07",
+   "hora": "13:00",
+   "message_id": 8558
+  },
+  {
+   "clave": "chollofino-oferta-2026-12-07-640",
+   "fecha": "2026-12-07",
+   "hora": "13:00",
+   "message_id": 8559
   }
  ]
 }
