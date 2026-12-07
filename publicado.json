@@ -8233,13 +8233,34 @@
    "hora": "17:23",
    "message_id": 606,
    "producto_id": "1005013720188614"
+  },
+  {
+   "clave": "oferta-2026-12-07-689",
+   "fecha": "2026-12-07",
+   "hora": "17:53",
+   "message_id": 607,
+   "producto_id": "1005012722701063"
   }
  ],
  "fallos": {
   "grande:chollofino-oferta-2026-12-07-632": 1,
-  "grande:precioridiculo-oferta-2026-12-07-691": 1
+  "grande:precioridiculo-oferta-2026-12-07-691": 1,
+  "grande:precioridiculo-oferta-2026-12-07-689": 1
  },
- "grande_cola": [],
+ "grande_cola": [
+  {
+   "clave": "precioridiculo-oferta-2026-12-07-689",
+   "fecha": "2026-12-07",
+   "hora": "17:53",
+   "metodo": "copyMessage",
+   "datos": {
+    "from_chat_id": "@precioridiculo",
+    "message_id": 607,
+    "caption": "🟡 <b>ALIEXPRESS</b>\n📦 <i>Envío desde el extranjero: suele tardar más que Amazon. Si es para Reyes, pídelo cuanto antes.</i>\n\n🔥 <b>Bandeja de horno de acero con rejilla para asar</b>\n\n💶 <b>≈11,07 €</b>   <s>≈19,09 €</s>   −42 %\nBandeja rectangular de acero inoxidable con rejilla para asar pollo, pavo o jamón en el horno; también sirve para bizcochos.\n\n👉 <a href=\"https://elprecioridiculo.com/?d=tg#oferta-689\">Ver la oferta en la web</a>\n\nNº 689 en la web\n🛍️ <a href=\"https://elprecioridiculo.com\">Más chollos en elprecioridiculo.com</a>\n<i>#publi · La web usa enlaces de afiliado. Precio aproximado del 7/12 (pasado de dólares); el final, en AliExpress.</i>",
+    "parse_mode": "HTML"
+   }
+  }
+ ],
  "grande": [
   {
    "clave": "chollofino-oferta-2026-12-03-504",
