@@ -4414,6 +4414,13 @@
    "hora": "19:31",
    "message_id": 657,
    "asin": "B0GFYDJ6R7"
+  },
+  {
+   "clave": "regalo-2026-12-08",
+   "fecha": "2026-12-08",
+   "hora": "19:52",
+   "message_id": 658,
+   "asin": "B0009OAISQ"
   }
  ],
  "precioridiculo": [
@@ -8716,6 +8723,13 @@
    "hora": "19:41",
    "message_id": 642,
    "producto_id": "1005013734682021"
+  },
+  {
+   "clave": "regalo-2026-12-08",
+   "fecha": "2026-12-08",
+   "hora": "19:52",
+   "message_id": 643,
+   "producto_id": "1005013738570424"
   }
  ],
  "fallos": {},
@@ -10484,6 +10498,18 @@
    "fecha": "2026-12-08",
    "hora": "19:41",
    "message_id": 8651
+  },
+  {
+   "clave": "chollofino-regalo-2026-12-08",
+   "fecha": "2026-12-08",
+   "hora": "19:52",
+   "message_id": 8652
+  },
+  {
+   "clave": "precioridiculo-regalo-2026-12-08",
+   "fecha": "2026-12-08",
+   "hora": "19:52",
+   "message_id": 8653
   }
  ]
 }
