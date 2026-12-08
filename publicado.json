@@ -4262,6 +4262,13 @@
    "hora": "11:37",
    "message_id": 635,
    "asin": "B0HBRFPTFB"
+  },
+  {
+   "clave": "oferta-2026-12-08-659",
+   "fecha": "2026-12-08",
+   "hora": "12:18",
+   "message_id": 636,
+   "asin": "B09PZ8P9LK"
   }
  ],
  "precioridiculo": [
@@ -8420,6 +8427,13 @@
    "hora": "11:47",
    "message_id": 621,
    "producto_id": "1005013659969445"
+  },
+  {
+   "clave": "oferta-2026-12-08-735",
+   "fecha": "2026-12-08",
+   "hora": "12:18",
+   "message_id": 622,
+   "producto_id": "1005013618048219"
   }
  ],
  "fallos": {},
@@ -9930,6 +9944,18 @@
    "fecha": "2026-12-08",
    "hora": "11:47",
    "message_id": 8608
+  },
+  {
+   "clave": "chollofino-oferta-2026-12-08-659",
+   "fecha": "2026-12-08",
+   "hora": "12:18",
+   "message_id": 8609
+  },
+  {
+   "clave": "precioridiculo-oferta-2026-12-08-735",
+   "fecha": "2026-12-08",
+   "hora": "12:18",
+   "message_id": 8610
   }
  ]
 }
