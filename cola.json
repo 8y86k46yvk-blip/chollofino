@@ -1,38 +1,6 @@
 {
  "piezas": [
   {
-   "id": "2026-11-30-cf-dia-lefant-m3-max",
-   "fecha": "2026-11-30",
-   "hora": "13:30",
-   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-11-30-cf-dia-lefant-m3-max.mp4",
-   "titulo": "¿Un robot friegasuelos por menos de 300 €? ¿Lo pillarías?",
-   "numeros": [
-    444
-   ]
-  },
-  {
-   "id": "2026-11-30-cf-tarde-chaqueta-helly-hansen",
-   "fecha": "2026-11-30",
-   "hora": "17:30",
-   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-11-30-cf-tarde-chaqueta-helly-hansen.mp4",
-   "titulo": "¿Tienes a alguien que siempre pasa frío?",
-   "numeros": [
-    443
-   ]
-  },
-  {
-   "id": "2026-11-30-cf-top3",
-   "fecha": "2026-11-30",
-   "hora": "20:30",
-   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-11-30-cf-top3.mp4",
-   "titulo": "¿Pagarías 499,90 € por este Xiaomi? Top 3 del Cyber Monday",
-   "numeros": [
-    441,
-    434,
-    437
-   ]
-  },
-  {
    "id": "2026-12-01-cf-dia-haier-lavasecadora",
    "fecha": "2026-12-01",
    "hora": "13:30",
@@ -254,6 +222,38 @@
     642,
     633,
     626
+   ]
+  },
+  {
+   "id": "2026-12-08-cf-lovale-echo-show-8",
+   "fecha": "2026-12-08",
+   "hora": "13:30",
+   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-12-08-cf-lovale-echo-show-8.mp4",
+   "titulo": "¿Miras recetas en el móvil con las manos sucias?",
+   "numeros": [
+    661
+   ]
+  },
+  {
+   "id": "2026-12-08-cf-concurso-philips-5400",
+   "fecha": "2026-12-08",
+   "hora": "17:30",
+   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-12-08-cf-concurso-philips-5400.mp4",
+   "titulo": "¿Una cafetera Philips que muele el grano? ¿Cuánto pagarías?",
+   "numeros": [
+    662
+   ]
+  },
+  {
+   "id": "2026-12-08-cf-podio-menos20",
+   "fecha": "2026-12-08",
+   "hora": "20:30",
+   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-12-08-cf-podio-menos20.mp4",
+   "titulo": "¿Amigo invisible? ¿Tres regalos por menos de veinte euros?",
+   "numeros": [
+    657,
+    653,
+    656
    ]
   }
  ]
