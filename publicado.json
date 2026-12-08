@@ -8682,6 +8682,12 @@
    "hora": "18:41",
    "message_id": 639,
    "producto_id": "1005012798660883"
+  },
+  {
+   "clave": "video-2026-12-08-pr-soporte-metal",
+   "fecha": "2026-12-08",
+   "hora": "19:01",
+   "message_id": 640
   }
  ],
  "fallos": {},
@@ -10420,6 +10426,12 @@
    "fecha": "2026-12-08",
    "hora": "18:41",
    "message_id": 8646
+  },
+  {
+   "clave": "precioridiculo-video-2026-12-08-pr-soporte-metal",
+   "fecha": "2026-12-08",
+   "hora": "19:01",
+   "message_id": 8647
   }
  ]
 }
