@@ -4290,6 +4290,13 @@
    "hora": "13:08",
    "message_id": 639,
    "asin": "B0009OAISQ"
+  },
+  {
+   "clave": "oferta-2026-12-08-671",
+   "fecha": "2026-12-08",
+   "hora": "13:18",
+   "message_id": 640,
+   "asin": "B08QJR6SFY"
   }
  ],
  "precioridiculo": [
@@ -8475,25 +8482,17 @@
    "fecha": "2026-12-08",
    "hora": "13:08",
    "message_id": 625
+  },
+  {
+   "clave": "oferta-2026-12-08-732",
+   "fecha": "2026-12-08",
+   "hora": "13:18",
+   "message_id": 626,
+   "producto_id": "1005013740390034"
   }
  ],
  "fallos": {},
- "grande_cola": [
-  {
-   "clave": "chollofino-oferta-2026-12-08-672",
-   "fecha": "2026-12-08",
-   "hora": "13:08",
-   "metodo": "sendMessage",
-   "datos": {
-    "text": "🟢 <b>AMAZON</b>\n\n🔥 <b>Eau de toilette Elizabeth Arden True Love (100 ml)</b>\n\n💶 <b>8,80 €</b>   <s>50,00 €</s>   −82 %\nPerfume floral y fresco de mujer en frasco grande, un detalle de Navidad muy agradecido que cuesta menos de 10 €.\n\n👉 <a href=\"https://www.amazon.es/dp/B0009OAISQ?tag=chollofinotg-21\">Ver en Amazon</a>\n\nNº 672 en la web\n🏷️ <a href=\"https://chollofino.com/?d=tg\">Más chollos en chollofino.com</a>\n<i>#publi · Enlace de afiliado. Precio del 8/12, puede cambiar.</i>",
-    "parse_mode": "HTML",
-    "link_preview_options": {
-     "url": "https://www.amazon.es/dp/B0009OAISQ?tag=chollofinotg-21",
-     "prefer_large_media": true
-    }
-   }
-  }
- ],
+ "grande_cola": [],
  "grande": [
   {
    "clave": "chollofino-oferta-2026-12-03-504",
@@ -10042,6 +10041,24 @@
    "fecha": "2026-12-08",
    "hora": "13:08",
    "message_id": 8615
+  },
+  {
+   "clave": "chollofino-oferta-2026-12-08-672",
+   "fecha": "2026-12-08",
+   "hora": "13:18",
+   "message_id": 8616
+  },
+  {
+   "clave": "chollofino-oferta-2026-12-08-671",
+   "fecha": "2026-12-08",
+   "hora": "13:18",
+   "message_id": 8617
+  },
+  {
+   "clave": "precioridiculo-oferta-2026-12-08-732",
+   "fecha": "2026-12-08",
+   "hora": "13:18",
+   "message_id": 8618
   }
  ]
 }
