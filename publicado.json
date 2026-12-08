@@ -8387,13 +8387,7 @@
    "producto_id": "1005013584964438"
   }
  ],
- "fallos": {
-  "grande:chollofino-oferta-2026-12-07-632": 1,
-  "grande:precioridiculo-oferta-2026-12-07-691": 1,
-  "grande:precioridiculo-oferta-2026-12-07-689": 1,
-  "grande:precioridiculo-video-2026-12-07-pr-taza-temperatura": 1,
-  "precioridiculo:oferta-2026-12-07-681": 1
- },
+ "fallos": {},
  "grande_cola": [],
  "grande": [
   {
