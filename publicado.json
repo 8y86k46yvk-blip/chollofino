@@ -4269,6 +4269,27 @@
    "hora": "12:18",
    "message_id": 636,
    "asin": "B09PZ8P9LK"
+  },
+  {
+   "clave": "oferta-2026-12-08-674",
+   "fecha": "2026-12-08",
+   "hora": "13:08",
+   "message_id": 637,
+   "asin": "B08GQ8LGTV"
+  },
+  {
+   "clave": "oferta-2026-12-08-673",
+   "fecha": "2026-12-08",
+   "hora": "13:08",
+   "message_id": 638,
+   "asin": "B0F5BPTNST"
+  },
+  {
+   "clave": "oferta-2026-12-08-672",
+   "fecha": "2026-12-08",
+   "hora": "13:08",
+   "message_id": 639,
+   "asin": "B0009OAISQ"
   }
  ],
  "precioridiculo": [
@@ -8448,10 +8469,31 @@
    "hora": "12:48",
    "message_id": 624,
    "producto_id": "1005013651743845"
+  },
+  {
+   "clave": "video-2026-12-08-pr-navidad-parece-cara",
+   "fecha": "2026-12-08",
+   "hora": "13:08",
+   "message_id": 625
   }
  ],
  "fallos": {},
- "grande_cola": [],
+ "grande_cola": [
+  {
+   "clave": "chollofino-oferta-2026-12-08-672",
+   "fecha": "2026-12-08",
+   "hora": "13:08",
+   "metodo": "sendMessage",
+   "datos": {
+    "text": "🟢 <b>AMAZON</b>\n\n🔥 <b>Eau de toilette Elizabeth Arden True Love (100 ml)</b>\n\n💶 <b>8,80 €</b>   <s>50,00 €</s>   −82 %\nPerfume floral y fresco de mujer en frasco grande, un detalle de Navidad muy agradecido que cuesta menos de 10 €.\n\n👉 <a href=\"https://www.amazon.es/dp/B0009OAISQ?tag=chollofinotg-21\">Ver en Amazon</a>\n\nNº 672 en la web\n🏷️ <a href=\"https://chollofino.com/?d=tg\">Más chollos en chollofino.com</a>\n<i>#publi · Enlace de afiliado. Precio del 8/12, puede cambiar.</i>",
+    "parse_mode": "HTML",
+    "link_preview_options": {
+     "url": "https://www.amazon.es/dp/B0009OAISQ?tag=chollofinotg-21",
+     "prefer_large_media": true
+    }
+   }
+  }
+ ],
  "grande": [
   {
    "clave": "chollofino-oferta-2026-12-03-504",
@@ -9982,6 +10024,24 @@
    "fecha": "2026-12-08",
    "hora": "12:48",
    "message_id": 8612
+  },
+  {
+   "clave": "precioridiculo-video-2026-12-08-pr-navidad-parece-cara",
+   "fecha": "2026-12-08",
+   "hora": "13:08",
+   "message_id": 8613
+  },
+  {
+   "clave": "chollofino-oferta-2026-12-08-674",
+   "fecha": "2026-12-08",
+   "hora": "13:08",
+   "message_id": 8614
+  },
+  {
+   "clave": "chollofino-oferta-2026-12-08-673",
+   "fecha": "2026-12-08",
+   "hora": "13:08",
+   "message_id": 8615
   }
  ]
 }
