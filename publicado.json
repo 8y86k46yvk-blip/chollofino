@@ -8434,6 +8434,13 @@
    "hora": "12:18",
    "message_id": 622,
    "producto_id": "1005013618048219"
+  },
+  {
+   "clave": "cupones-2026-12-08",
+   "fecha": "2026-12-08",
+   "hora": "12:38",
+   "message_id": 623,
+   "huella": "3 Artículos por 5,99€. Sólo disponible en la APP de AliExpress|3 Artículos por 5,99€: artículos por 0,99€ para los usuarios nuevos|Choice: 3 Artículos por 2,99 €|ESCS02|ESCS04|ESCS09|ESCS14|ESCS28|ESCS50"
   }
  ],
  "fallos": {},
@@ -9956,6 +9963,12 @@
    "fecha": "2026-12-08",
    "hora": "12:18",
    "message_id": 8610
+  },
+  {
+   "clave": "precioridiculo-cupones-2026-12-08",
+   "fecha": "2026-12-08",
+   "hora": "12:38",
+   "message_id": 8611
   }
  ]
 }
