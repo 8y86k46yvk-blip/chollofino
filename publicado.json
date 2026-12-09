@@ -4511,6 +4511,12 @@
    "hora": "13:20",
    "message_id": 671,
    "asin": "B0GDYHP1NH"
+  },
+  {
+   "clave": "video-2026-12-09-cf-duelo-echo-spot",
+   "fecha": "2026-12-09",
+   "hora": "13:30",
+   "message_id": 672
   }
  ],
  "precioridiculo": [
@@ -10820,6 +10826,12 @@
    "fecha": "2026-12-09",
    "hora": "13:20",
    "message_id": 8677
+  },
+  {
+   "clave": "chollofino-video-2026-12-09-cf-duelo-echo-spot",
+   "fecha": "2026-12-09",
+   "hora": "13:30",
+   "message_id": 8678
   }
  ]
 }
