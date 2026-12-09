@@ -9081,6 +9081,12 @@
    "hora": "19:03",
    "message_id": 667,
    "producto_id": "1005013746133320"
+  },
+  {
+   "clave": "video-2026-12-09-pr-elevador-pantalla",
+   "fecha": "2026-12-09",
+   "hora": "19:13",
+   "message_id": 668
   }
  ],
  "fallos": {
@@ -11170,6 +11176,12 @@
    "fecha": "2026-12-09",
    "hora": "19:03",
    "message_id": 8704
+  },
+  {
+   "clave": "precioridiculo-video-2026-12-09-pr-elevador-pantalla",
+   "fecha": "2026-12-09",
+   "hora": "19:13",
+   "message_id": 8705
   }
  ]
 }
