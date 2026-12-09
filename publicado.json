@@ -8986,6 +8986,12 @@
    "hora": "16:22",
    "message_id": 660,
    "producto_id": "1005012762078446"
+  },
+  {
+   "clave": "video-2026-12-09-pr-chihuahua-reto",
+   "fecha": "2026-12-09",
+   "hora": "16:32",
+   "message_id": 661
   }
  ],
  "fallos": {},
@@ -10988,6 +10994,12 @@
    "fecha": "2026-12-09",
    "hora": "16:22",
    "message_id": 8690
+  },
+  {
+   "clave": "precioridiculo-video-2026-12-09-pr-chihuahua-reto",
+   "fecha": "2026-12-09",
+   "hora": "16:32",
+   "message_id": 8691
   }
  ]
 }
