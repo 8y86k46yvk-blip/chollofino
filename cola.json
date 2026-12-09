@@ -1,38 +1,6 @@
 {
  "piezas": [
   {
-   "id": "2026-12-01-cf-dia-haier-lavasecadora",
-   "fecha": "2026-12-01",
-   "hora": "13:30",
-   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-12-01-cf-dia-haier-lavasecadora.mp4",
-   "titulo": "¿No tienes sitio para una secadora?",
-   "numeros": [
-    457
-   ]
-  },
-  {
-   "id": "2026-12-01-cf-tarde-serum-olay",
-   "fecha": "2026-12-01",
-   "hora": "17:30",
-   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-12-01-cf-tarde-serum-olay.mp4",
-   "titulo": "¿Pagarías 26,90 € por este sérum?",
-   "numeros": [
-    448
-   ]
-  },
-  {
-   "id": "2026-12-01-cf-top3",
-   "fecha": "2026-12-01",
-   "hora": "20:30",
-   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-12-01-cf-top3.mp4",
-   "titulo": "¿Amigo invisible? 3 chollos por menos de 20 €",
-   "numeros": [
-    447,
-    450,
-    449
-   ]
-  },
-  {
    "id": "2026-12-02-cf-dia-lefant-m210",
    "fecha": "2026-12-02",
    "hora": "13:30",
@@ -254,6 +222,38 @@
     657,
     653,
     656
+   ]
+  },
+  {
+   "id": "2026-12-09-cf-duelo-echo-spot",
+   "fecha": "2026-12-09",
+   "hora": "13:30",
+   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-12-09-cf-duelo-echo-spot.mp4",
+   "titulo": "¿Tienes a alguien que odia su despertador?",
+   "numeros": [
+    700
+   ]
+  },
+  {
+   "id": "2026-12-09-cf-concurso-helly-hansen",
+   "fecha": "2026-12-09",
+   "hora": "17:30",
+   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-12-09-cf-concurso-helly-hansen.mp4",
+   "titulo": "¿A que no aciertas cuánto cuesta hoy esta Helly Hansen?",
+   "numeros": [
+    698
+   ]
+  },
+  {
+   "id": "2026-12-09-cf-podio",
+   "fecha": "2026-12-09",
+   "hora": "20:30",
+   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-12-09-cf-podio.mp4",
+   "titulo": "¿Mr. Wonderful, Logitech o Rowenta? ¿Quién gana hoy el oro?",
+   "numeros": [
+    695,
+    697,
+    693
    ]
   }
  ]
