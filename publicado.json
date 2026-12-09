@@ -8999,25 +8999,19 @@
    "fecha": "2026-12-09",
    "hora": "16:32",
    "message_id": 661
+  },
+  {
+   "clave": "oferta-2026-12-09-751",
+   "fecha": "2026-12-09",
+   "hora": "16:52",
+   "message_id": 662,
+   "producto_id": "1005008758228918"
   }
  ],
  "fallos": {
   "grande:chollofino-oferta-2026-12-09-686": 1
  },
- "grande_cola": [
-  {
-   "clave": "chollofino-oferta-2026-12-09-686",
-   "fecha": "2026-12-09",
-   "hora": "16:42",
-   "metodo": "copyMessage",
-   "datos": {
-    "from_chat_id": "@chollofino",
-    "message_id": 679,
-    "caption": "🟢 <b>AMAZON</b>\n\n🔥 <b>Zapatillas de running Puma Tazon 6 FM para hombre</b>\n\n💶 <b>35,97 €</b>   <s>64,95 €</s>   −45 %\nZapatillas de Puma para salir a correr o ir al gimnasio sin gastar mucho. Casi a mitad de precio.\n\n👉 <a href=\"https://www.amazon.es/dp/B01H4CWG9E?tag=chollofinotg-21\">Ver en Amazon</a>\n\nNº 686 en la web\n🏷️ <a href=\"https://chollofino.com/?d=tg\">Más chollos en chollofino.com</a>\n<i>#publi · Enlace de afiliado. Precio del 9/12, puede cambiar.</i>",
-    "parse_mode": "HTML"
-   }
-  }
- ],
+ "grande_cola": [],
  "grande": [
   {
    "clave": "chollofino-oferta-2026-12-03-504",
@@ -11022,6 +11016,18 @@
    "fecha": "2026-12-09",
    "hora": "16:32",
    "message_id": 8691
+  },
+  {
+   "clave": "chollofino-oferta-2026-12-09-686",
+   "fecha": "2026-12-09",
+   "hora": "16:52",
+   "message_id": 8692
+  },
+  {
+   "clave": "precioridiculo-oferta-2026-12-09-751",
+   "fecha": "2026-12-09",
+   "hora": "16:52",
+   "message_id": 8693
   }
  ]
 }
