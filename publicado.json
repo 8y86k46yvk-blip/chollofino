@@ -8876,6 +8876,12 @@
    "hora": "12:30",
    "message_id": 652,
    "producto_id": "1005003008545836"
+  },
+  {
+   "clave": "video-2026-12-09-pr-foto-realidad",
+   "fecha": "2026-12-09",
+   "hora": "13:00",
+   "message_id": 653
   }
  ],
  "fallos": {},
@@ -10782,6 +10788,12 @@
    "fecha": "2026-12-09",
    "hora": "12:50",
    "message_id": 8674
+  },
+  {
+   "clave": "precioridiculo-video-2026-12-09-pr-foto-realidad",
+   "fecha": "2026-12-09",
+   "hora": "13:00",
+   "message_id": 8675
   }
  ]
 }
