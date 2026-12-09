@@ -4628,6 +4628,19 @@
    "hora": "20:03",
    "message_id": 688,
    "asin": "B0CSZ9P3TM"
+  },
+  {
+   "clave": "video-2026-12-09-cf-podio",
+   "fecha": "2026-12-09",
+   "hora": "20:33",
+   "message_id": 689
+  },
+  {
+   "clave": "oferta-2026-12-09-678",
+   "fecha": "2026-12-09",
+   "hora": "20:33",
+   "message_id": 690,
+   "asin": "B07CHZYYXS"
   }
  ],
  "precioridiculo": [
@@ -11260,6 +11273,18 @@
    "fecha": "2026-12-09",
    "hora": "20:13",
    "message_id": 8711
+  },
+  {
+   "clave": "chollofino-video-2026-12-09-cf-podio",
+   "fecha": "2026-12-09",
+   "hora": "20:33",
+   "message_id": 8712
+  },
+  {
+   "clave": "chollofino-oferta-2026-12-09-678",
+   "fecha": "2026-12-09",
+   "hora": "20:33",
+   "message_id": 8713
   }
  ]
 }
