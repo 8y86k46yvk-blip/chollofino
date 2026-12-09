@@ -4573,6 +4573,12 @@
    "hora": "17:12",
    "message_id": 680,
    "asin": "B08LYNL8M5"
+  },
+  {
+   "clave": "video-2026-12-09-cf-concurso-helly-hansen",
+   "fecha": "2026-12-09",
+   "hora": "17:32",
+   "message_id": 681
   }
  ],
  "precioridiculo": [
@@ -9013,6 +9019,13 @@
    "hora": "16:52",
    "message_id": 662,
    "producto_id": "1005008758228918"
+  },
+  {
+   "clave": "oferta-2026-12-09-750",
+   "fecha": "2026-12-09",
+   "hora": "17:32",
+   "message_id": 663,
+   "producto_id": "1005013566579484"
   }
  ],
  "fallos": {
@@ -11041,6 +11054,18 @@
    "fecha": "2026-12-09",
    "hora": "17:12",
    "message_id": 8694
+  },
+  {
+   "clave": "chollofino-video-2026-12-09-cf-concurso-helly-hansen",
+   "fecha": "2026-12-09",
+   "hora": "17:32",
+   "message_id": 8695
+  },
+  {
+   "clave": "precioridiculo-oferta-2026-12-09-750",
+   "fecha": "2026-12-09",
+   "hora": "17:32",
+   "message_id": 8696
   }
  ]
 }
