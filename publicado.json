@@ -4759,6 +4759,13 @@
    "hora": "16:00",
    "message_id": 707,
    "asin": "B00BHZPO3K"
+  },
+  {
+   "clave": "oferta-2026-12-10-715",
+   "fecha": "2026-12-10",
+   "hora": "16:30",
+   "message_id": 708,
+   "asin": "B0CRSS3BF7"
   }
  ],
  "precioridiculo": [
@@ -9371,6 +9378,19 @@
    "hora": "16:00",
    "message_id": 687,
    "producto_id": "1005013667882598"
+  },
+  {
+   "clave": "video-2026-12-10-pr-pendientes-ovalados",
+   "fecha": "2026-12-10",
+   "hora": "16:30",
+   "message_id": 688
+  },
+  {
+   "clave": "oferta-2026-12-10-781",
+   "fecha": "2026-12-10",
+   "hora": "16:30",
+   "message_id": 689,
+   "producto_id": "1005013749122617"
   }
  ],
  "fallos": {},
@@ -11709,6 +11729,24 @@
    "fecha": "2026-12-10",
    "hora": "16:00",
    "message_id": 8746
+  },
+  {
+   "clave": "precioridiculo-video-2026-12-10-pr-pendientes-ovalados",
+   "fecha": "2026-12-10",
+   "hora": "16:30",
+   "message_id": 8747
+  },
+  {
+   "clave": "chollofino-oferta-2026-12-10-715",
+   "fecha": "2026-12-10",
+   "hora": "16:30",
+   "message_id": 8748
+  },
+  {
+   "clave": "precioridiculo-oferta-2026-12-10-781",
+   "fecha": "2026-12-10",
+   "hora": "16:30",
+   "message_id": 8749
   }
  ]
 }
