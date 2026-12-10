@@ -9186,10 +9186,7 @@
    "producto_id": "1005012610353993"
   }
  ],
- "fallos": {
-  "grande:chollofino-oferta-2026-12-09-686": 1,
-  "precioridiculo:video-2026-12-09-pr-elevador-pantalla": 1
- },
+ "fallos": {},
  "grande_cola": [],
  "grande": [
   {
