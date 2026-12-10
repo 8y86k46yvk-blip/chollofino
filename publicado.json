@@ -4780,6 +4780,12 @@
    "hora": "17:20",
    "message_id": 710,
    "asin": "B000Q6KKSA"
+  },
+  {
+   "clave": "video-2026-12-10-cf-concurso-boss-in-motion",
+   "fecha": "2026-12-10",
+   "hora": "17:31",
+   "message_id": 711
   }
  ],
  "precioridiculo": [
@@ -11799,6 +11805,12 @@
    "fecha": "2026-12-10",
    "hora": "17:20",
    "message_id": 8753
+  },
+  {
+   "clave": "chollofino-video-2026-12-10-cf-concurso-boss-in-motion",
+   "fecha": "2026-12-10",
+   "hora": "17:31",
+   "message_id": 8754
   }
  ]
 }
