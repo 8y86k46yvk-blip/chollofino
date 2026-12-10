@@ -4711,6 +4711,12 @@
    "hora": "13:29",
    "message_id": 700,
    "asin": "B0D3VDV73J"
+  },
+  {
+   "clave": "video-2026-12-10-cf-lovale-fire-tv-stick-4k",
+   "fecha": "2026-12-10",
+   "hora": "13:39",
+   "message_id": 701
   }
  ],
  "precioridiculo": [
@@ -9281,6 +9287,13 @@
    "hora": "13:18",
    "message_id": 681,
    "producto_id": "1005013590084544"
+  },
+  {
+   "clave": "oferta-2026-12-10-789",
+   "fecha": "2026-12-10",
+   "hora": "13:39",
+   "message_id": 682,
+   "producto_id": "1005013716827033"
   }
  ],
  "fallos": {},
@@ -11541,6 +11554,18 @@
    "fecha": "2026-12-10",
    "hora": "13:29",
    "message_id": 8733
+  },
+  {
+   "clave": "chollofino-video-2026-12-10-cf-lovale-fire-tv-stick-4k",
+   "fecha": "2026-12-10",
+   "hora": "13:39",
+   "message_id": 8734
+  },
+  {
+   "clave": "precioridiculo-oferta-2026-12-10-789",
+   "fecha": "2026-12-10",
+   "hora": "13:39",
+   "message_id": 8735
   }
  ]
 }
