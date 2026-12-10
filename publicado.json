@@ -4807,6 +4807,13 @@
    "hora": "18:31",
    "message_id": 714,
    "asin": "B0CPJGRKD5"
+  },
+  {
+   "clave": "oferta-2026-12-10-708",
+   "fecha": "2026-12-10",
+   "hora": "19:01",
+   "message_id": 715,
+   "asin": "B0C5YXL6QX"
   }
  ],
  "precioridiculo": [
@@ -9467,6 +9474,12 @@
    "hora": "18:41",
    "message_id": 694,
    "producto_id": "1005013417851274"
+  },
+  {
+   "clave": "video-2026-12-10-pr-huevo-dragon",
+   "fecha": "2026-12-10",
+   "hora": "19:01",
+   "message_id": 695
   }
  ],
  "fallos": {},
@@ -11889,6 +11902,18 @@
    "fecha": "2026-12-10",
    "hora": "18:41",
    "message_id": 8760
+  },
+  {
+   "clave": "precioridiculo-video-2026-12-10-pr-huevo-dragon",
+   "fecha": "2026-12-10",
+   "hora": "19:01",
+   "message_id": 8761
+  },
+  {
+   "clave": "chollofino-oferta-2026-12-10-708",
+   "fecha": "2026-12-10",
+   "hora": "19:01",
+   "message_id": 8762
   }
  ]
 }
