@@ -9261,6 +9261,12 @@
    "hora": "12:48",
    "message_id": 679,
    "producto_id": "1005012750603841"
+  },
+  {
+   "clave": "video-2026-12-10-pr-devolver-regalo",
+   "fecha": "2026-12-10",
+   "hora": "13:08",
+   "message_id": 680
   }
  ],
  "fallos": {},
@@ -11503,6 +11509,12 @@
    "fecha": "2026-12-10",
    "hora": "12:58",
    "message_id": 8730
+  },
+  {
+   "clave": "precioridiculo-video-2026-12-10-pr-devolver-regalo",
+   "fecha": "2026-12-10",
+   "hora": "13:08",
+   "message_id": 8731
   }
  ]
 }
