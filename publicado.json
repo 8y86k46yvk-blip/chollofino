@@ -4788,6 +4788,19 @@
    "hora": "13:00",
    "message_id": 729,
    "asin": "B08X7B3GCD"
+  },
+  {
+   "clave": "video-2026-12-11-cf-duelo-roborock-q10-s5",
+   "fecha": "2026-12-11",
+   "hora": "13:31",
+   "message_id": 730
+  },
+  {
+   "clave": "oferta-2026-12-11-747",
+   "fecha": "2026-12-11",
+   "hora": "13:31",
+   "message_id": 731,
+   "asin": "B07VFSRVMS"
   }
  ],
  "precioridiculo": [
@@ -12064,6 +12077,18 @@
    "fecha": "2026-12-11",
    "hora": "13:11",
    "message_id": 8791
+  },
+  {
+   "clave": "chollofino-video-2026-12-11-cf-duelo-roborock-q10-s5",
+   "fecha": "2026-12-11",
+   "hora": "13:31",
+   "message_id": 8792
+  },
+  {
+   "clave": "chollofino-oferta-2026-12-11-747",
+   "fecha": "2026-12-11",
+   "hora": "13:31",
+   "message_id": 8793
   }
  ]
 }
