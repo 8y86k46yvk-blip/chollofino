@@ -9553,6 +9553,12 @@
    "hora": "16:22",
    "message_id": 717,
    "producto_id": "1005013755279633"
+  },
+  {
+   "clave": "video-2026-12-11-pr-enhebrador-cordon",
+   "fecha": "2026-12-11",
+   "hora": "16:32",
+   "message_id": 718
   }
  ],
  "fallos": {},
@@ -12245,6 +12251,12 @@
    "fecha": "2026-12-11",
    "hora": "16:22",
    "message_id": 8805
+  },
+  {
+   "clave": "precioridiculo-video-2026-12-11-pr-enhebrador-cordon",
+   "fecha": "2026-12-11",
+   "hora": "16:32",
+   "message_id": 8806
   }
  ]
 }
