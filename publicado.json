@@ -4850,6 +4850,12 @@
    "hora": "17:12",
    "message_id": 738,
    "asin": "B0FWD91KBC"
+  },
+  {
+   "clave": "video-2026-12-11-cf-concurso-sonicare-9000",
+   "fecha": "2026-12-11",
+   "hora": "17:32",
+   "message_id": 739
   }
  ],
  "precioridiculo": [
@@ -12309,6 +12315,12 @@
    "fecha": "2026-12-11",
    "hora": "17:22",
    "message_id": 8810
+  },
+  {
+   "clave": "chollofino-video-2026-12-11-cf-concurso-sonicare-9000",
+   "fecha": "2026-12-11",
+   "hora": "17:32",
+   "message_id": 8811
   }
  ]
 }
