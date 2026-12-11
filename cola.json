@@ -1,38 +1,6 @@
 {
  "piezas": [
   {
-   "id": "2026-12-03-cf-dia-freidora-doble-cesta",
-   "fecha": "2026-12-03",
-   "hora": "13:30",
-   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-12-03-cf-dia-freidora-doble-cesta.mp4",
-   "titulo": "¿Haces la cena por turnos en la freidora?",
-   "numeros": [
-    524
-   ]
-  },
-  {
-   "id": "2026-12-03-cf-tarde-echo-dot-max",
-   "fecha": "2026-12-03",
-   "hora": "17:30",
-   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-12-03-cf-tarde-echo-dot-max.mp4",
-   "titulo": "¿A que no sabes qué más hace este altavoz?",
-   "numeros": [
-    530
-   ]
-  },
-  {
-   "id": "2026-12-03-cf-top3",
-   "fecha": "2026-12-03",
-   "hora": "20:30",
-   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-12-03-cf-top3.mp4",
-   "titulo": "Si odias pagar de más, ¿conoces estos tres?",
-   "numeros": [
-    526,
-    529,
-    510
-   ]
-  },
-  {
    "id": "2026-12-04-cf-lovale-beats-studio-buds",
    "fecha": "2026-12-04",
    "hora": "13:30",
@@ -254,6 +222,38 @@
     729,
     707,
     702
+   ]
+  },
+  {
+   "id": "2026-12-11-cf-duelo-roborock-q10-s5",
+   "fecha": "2026-12-11",
+   "hora": "13:30",
+   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-12-11-cf-duelo-roborock-q10-s5.mp4",
+   "titulo": "¿Tienes a alguien en casa que odia fregar?",
+   "numeros": [
+    754
+   ]
+  },
+  {
+   "id": "2026-12-11-cf-concurso-sonicare-9000",
+   "fecha": "2026-12-11",
+   "hora": "17:30",
+   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-12-11-cf-concurso-sonicare-9000.mp4",
+   "titulo": "¿A que no aciertas cuánto cuesta hoy este Sonicare?",
+   "numeros": [
+    753
+   ]
+  },
+  {
+   "id": "2026-12-11-cf-podio",
+   "fecha": "2026-12-11",
+   "hora": "20:30",
+   "url": "https://shorts.todo-picks-academy.pages.dev/chollofino/shorts/2026-12-11-cf-podio.mp4",
+   "titulo": "¿Razer, Star Wars o Tommy Hilfiger? ¿Quién gana el oro?",
+   "numeros": [
+    743,
+    738,
+    737
    ]
   }
  ]
