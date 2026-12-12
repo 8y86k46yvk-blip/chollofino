@@ -4901,6 +4901,13 @@
    "hora": "12:31",
    "message_id": 755,
    "asin": "B0B7K88MBF"
+  },
+  {
+   "clave": "oferta-2026-12-12-777",
+   "fecha": "2026-12-12",
+   "hora": "13:01",
+   "message_id": 756,
+   "asin": "B01CGNWX6W"
   }
  ],
  "precioridiculo": [
@@ -9641,6 +9648,12 @@
    "hora": "12:41",
    "message_id": 737,
    "producto_id": "1005009640557117"
+  },
+  {
+   "clave": "video-2026-12-12-pr-regalo-profe",
+   "fecha": "2026-12-12",
+   "hora": "13:01",
+   "message_id": 738
   }
  ],
  "fallos": {},
@@ -12567,6 +12580,18 @@
    "fecha": "2026-12-12",
    "hora": "12:41",
    "message_id": 8844
+  },
+  {
+   "clave": "precioridiculo-video-2026-12-12-pr-regalo-profe",
+   "fecha": "2026-12-12",
+   "hora": "13:01",
+   "message_id": 8845
+  },
+  {
+   "clave": "chollofino-oferta-2026-12-12-777",
+   "fecha": "2026-12-12",
+   "hora": "13:01",
+   "message_id": 8846
   }
  ]
 }
