@@ -9772,6 +9772,12 @@
    "hora": "16:22",
    "message_id": 746,
    "producto_id": "1005013756964715"
+  },
+  {
+   "clave": "video-2026-12-12-pr-caja-menos5",
+   "fecha": "2026-12-12",
+   "hora": "16:32",
+   "message_id": 747
   }
  ],
  "fallos": {},
@@ -12812,6 +12818,12 @@
    "fecha": "2026-12-12",
    "hora": "16:22",
    "message_id": 8863
+  },
+  {
+   "clave": "precioridiculo-video-2026-12-12-pr-caja-menos5",
+   "fecha": "2026-12-12",
+   "hora": "16:32",
+   "message_id": 8864
   }
  ]
 }
