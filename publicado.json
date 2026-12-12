@@ -5018,6 +5018,13 @@
    "hora": "18:43",
    "message_id": 772,
    "asin": "B0CTH5826C"
+  },
+  {
+   "clave": "oferta-2026-12-12-762",
+   "fecha": "2026-12-12",
+   "hora": "19:03",
+   "message_id": 773,
+   "asin": "B078HDCWXM"
   }
  ],
  "precioridiculo": [
@@ -9861,6 +9868,12 @@
    "hora": "18:43",
    "message_id": 752,
    "producto_id": "1005004078464582"
+  },
+  {
+   "clave": "video-2026-12-12-pr-toalla-microfibra",
+   "fecha": "2026-12-12",
+   "hora": "19:03",
+   "message_id": 753
   }
  ],
  "fallos": {},
@@ -12979,6 +12992,18 @@
    "fecha": "2026-12-12",
    "hora": "18:43",
    "message_id": 8876
+  },
+  {
+   "clave": "precioridiculo-video-2026-12-12-pr-toalla-microfibra",
+   "fecha": "2026-12-12",
+   "hora": "19:03",
+   "message_id": 8877
+  },
+  {
+   "clave": "chollofino-oferta-2026-12-12-762",
+   "fecha": "2026-12-12",
+   "hora": "19:03",
+   "message_id": 8878
   }
  ]
 }
