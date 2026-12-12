@@ -4970,6 +4970,13 @@
    "hora": "16:12",
    "message_id": 765,
    "asin": "B0DQNXJV99"
+  },
+  {
+   "clave": "oferta-2026-12-12-768",
+   "fecha": "2026-12-12",
+   "hora": "16:42",
+   "message_id": 766,
+   "asin": "B0D4MDBTKD"
   }
  ],
  "precioridiculo": [
@@ -12824,6 +12831,12 @@
    "fecha": "2026-12-12",
    "hora": "16:32",
    "message_id": 8864
+  },
+  {
+   "clave": "chollofino-oferta-2026-12-12-768",
+   "fecha": "2026-12-12",
+   "hora": "16:42",
+   "message_id": 8865
   }
  ]
 }
