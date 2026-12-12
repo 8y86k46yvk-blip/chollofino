@@ -4984,6 +4984,19 @@
    "hora": "17:03",
    "message_id": 767,
    "asin": "B0BZ4XJQFD"
+  },
+  {
+   "clave": "video-2026-12-12-cf-concurso-lego-dragon",
+   "fecha": "2026-12-12",
+   "hora": "17:33",
+   "message_id": 768
+  },
+  {
+   "clave": "oferta-2026-12-12-766",
+   "fecha": "2026-12-12",
+   "hora": "17:33",
+   "message_id": 769,
+   "asin": "B0CB248XMV"
   }
  ],
  "precioridiculo": [
@@ -12876,6 +12889,18 @@
    "fecha": "2026-12-12",
    "hora": "17:23",
    "message_id": 8868
+  },
+  {
+   "clave": "chollofino-video-2026-12-12-cf-concurso-lego-dragon",
+   "fecha": "2026-12-12",
+   "hora": "17:33",
+   "message_id": 8869
+  },
+  {
+   "clave": "chollofino-oferta-2026-12-12-766",
+   "fecha": "2026-12-12",
+   "hora": "17:33",
+   "message_id": 8870
   }
  ]
 }
