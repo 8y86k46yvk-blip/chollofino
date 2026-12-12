@@ -9950,6 +9950,13 @@
    "hora": "20:34",
    "message_id": 758,
    "producto_id": "1005012796353715"
+  },
+  {
+   "clave": "oferta-2026-12-12-829",
+   "fecha": "2026-12-12",
+   "hora": "21:04",
+   "message_id": 759,
+   "producto_id": "1005012496704297"
   }
  ],
  "fallos": {},
@@ -13146,6 +13153,12 @@
    "fecha": "2026-12-12",
    "hora": "20:44",
    "message_id": 8889
+  },
+  {
+   "clave": "precioridiculo-oferta-2026-12-12-829",
+   "fecha": "2026-12-12",
+   "hora": "21:04",
+   "message_id": 8890
   }
  ]
 }
