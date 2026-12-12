@@ -4915,6 +4915,12 @@
    "hora": "13:21",
    "message_id": 757,
    "asin": "B0G2DWG7QF"
+  },
+  {
+   "clave": "video-2026-12-12-cf-lovale-aferiy-800w",
+   "fecha": "2026-12-12",
+   "hora": "13:31",
+   "message_id": 758
   }
  ],
  "precioridiculo": [
@@ -12618,6 +12624,12 @@
    "fecha": "2026-12-12",
    "hora": "13:21",
    "message_id": 8848
+  },
+  {
+   "clave": "chollofino-video-2026-12-12-cf-lovale-aferiy-800w",
+   "fecha": "2026-12-12",
+   "hora": "13:31",
+   "message_id": 8849
   }
  ]
 }
